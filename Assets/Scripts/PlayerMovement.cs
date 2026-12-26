@@ -20,10 +20,12 @@ public sealed class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
-        bool left = Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow);
-        bool right = Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow);
+        bool left = Input.GetKey(GameControls.Left) ||
+                    (GameControls.AltLeft != KeyCode.None && Input.GetKey(GameControls.AltLeft));
+        bool right = Input.GetKey(GameControls.Right) ||
+                     (GameControls.AltRight != KeyCode.None && Input.GetKey(GameControls.AltRight));
         direction = (right ? 1 : 0) - (left ? 1 : 0);
-        jumpRequested |= Input.GetKeyDown(KeyCode.Space);
+        jumpRequested |= Input.GetKeyDown(GameControls.Jump);
     }
 
     private void FixedUpdate()

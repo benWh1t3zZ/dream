@@ -15,7 +15,7 @@ public sealed class SceneDoor : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.W))
+        if (Input.GetKeyDown(GameControls.Interact))
             TryEnter();
     }
 

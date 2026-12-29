@@ -32,18 +32,13 @@ namespace MoonTrial
         [Min(0f), Tooltip("跳跃、闪避和攻击提前按下时，保留最近一次输入，能执行时立即触发。填 0 关闭预输入。")]
         public float inputBufferTime = 0.12f;
 
-        [Header("闪避   ·   距离按身位计算，无敌按物理帧计算")]
-        [Min(0), InspectorName("闪避距离（身位）"), Tooltip("1 身位为角色碰撞体的高度。遇到墙壁会提前停下。")]
-        public float dashDistance = 2.5f;
-        [Min(0), InspectorName("无敌时间（帧）"), Tooltip("从闪避第一帧开始，最长持续到闪避结束。当前每帧 0.02 秒，填 0 可关闭。")]
-        public int dashInvincibleFrames = 15;
-        [Min(0.02f), InspectorName("闪避时长（秒）")] public float dashDuration = 0.48f;
-        [Min(0.02f), InspectorName("闪避冷却（秒）"), Tooltip("闪避结束后开始计时，落地时清除剩余冷却。")]
-        public float dashCooldown = 0.325f;
+        [Header("棱镜闪避 · 冷却按秒，无敌按物理步")]
+        [Min(0)] public int dashInvincibleFrames = 15;
+        [Min(0)] public float dashCooldown = 0.325f;
         public bool allowAirDash = true;
         public bool showDebug = true;
 
-        // 编辑器和运行时共用这些参数名，运行时不按状态名播放。
+        // 保留旧版编辑器工具依赖的常量。
         public const string Speed = "Speed", Ground = "IsGrounded";
         public const string Vertical = "VerticalVelocity", Jump = "Jump";
         public const string Dash = "IsDashing", Attack = "IsAttacking";
@@ -71,14 +66,13 @@ namespace MoonTrial
         double? pressedAt;
         double bufferedAt;
         double dashReady;
-        int dashFrame, dashFrames;
-        float dashVelocity;
+        int dashFrame;
+        
         float? gravityBeforeAirDash;
         CapsuleCollider2D terrainCollider;
         float normalX;
         readonly ContactPoint2D[] contacts = new ContactPoint2D[16];
-        RuntimeAnimatorController cachedController;
-        AnimatorControllerParameter[] parameters;
+
 
         Vector2 Velocity
         {
@@ -101,11 +95,15 @@ namespace MoonTrial
             gameCamera = Camera.main;
             if (animator) animator.applyRootMotion = false;
             Face(1);
-            if (!body || !bodyCollider || !feet || groundLayer.value == 0)
+            if (!body || !bodyCollider || !feet || !art || groundLayer.value == 0)
             {
                 Debug.LogError("请绑定刚体、碰撞体、Feet 和 Ground Layer。", this);
                 enabled = false;
             }
+            view = new PrismPlayback(art);
+            if(!view.Ready){enabled=false;return;}
+            if(animator) animator.enabled=false;
+            body.collisionDetectionMode=CollisionDetectionMode2D.Continuous;
 #if !ENABLE_LEGACY_INPUT_MANAGER
             Debug.LogWarning("请将 Active Input Handling 设为 Input Manager (Old) 或 Both。", this);
 #endif
@@ -124,15 +122,10 @@ namespace MoonTrial
             // 仅在新按下时覆盖上一次输入。长按不会反复续期。
             jumpKey = jump;
             dashKey = dash;
-            attackKey = strike && !IsAttacking;
+            attackKey = strike;
             pressedAt = Time.timeAsDouble;
             jumpPressX = jump ? feet.position.x : (float?)null;
-            if (strike && IsAttacking)
-            {
-                // 连招仍由攻击组件处理，同一次按键不再触发新的普攻。
-                bufferedAction = ActionInput.None;
-                attack.QueueNext();
-            }
+
 #endif
         }
 
@@ -225,17 +218,55 @@ namespace MoonTrial
             }
         }
 
+        PrismPlayback view;
+        bool air,runExit,second,dead,interrupted;
+        float DashEnd => air?21:(runExit?36:48)-(interrupted?8:0);
+        double dashStart,deathStart;
+        float savedY;
+        float Units => Mathf.Abs(art.transform.lossyScale.x)/120f;
+        float RunRate => Mathf.Max(.1f,moveSpeed/Mathf.Max(.01f,390*Units));
+        public bool IsDead => dead;
+        public bool DeathFinished => dead && Time.timeAsDouble-deathStart>=6;
+        [ContextMenu("Prism/Preview Death")]
+        public void Die()
+        {
+            if(!Application.isPlaying || dead || view==null)return;
+            dead=true;deathStart=Time.timeAsDouble;
+            if(attack)attack.Cancel();
+            IsDashing=false;RestoreDashGravity();SetInvulnerable(false);
+            ClearKeyPresses();bufferedAction=ActionInput.None;axis=0;normalX=0;
+            Velocity=Vector2.zero;view.Clear();view.Play("Death",deathStart);
+        }
+        [ContextMenu("Prism/Revive")]
+        public void Revive()
+        {
+            if(!Application.isPlaying || !dead)return;
+            dead=false;dashReady=0;second=false;
+            ClearKeyPresses();bufferedAction=ActionInput.None;
+            view.Clear();view.Play("Idle",Time.timeAsDouble);
+        }
         void StartDash(double now)
         {
-            IsDashing = true;
-            if (!IsGrounded) airDashUsed = true;
-            dashFrame = 0;
-            dashFrames = Mathf.Max(1, Mathf.RoundToInt(dashDuration / Time.fixedDeltaTime));
-            float duration = dashFrames * Time.fixedDeltaTime;
-            dashVelocity = Facing * dashDistance * bodyCollider.bounds.size.y / duration;
-            dashReady = now + duration + dashCooldown;
+            air=!IsGrounded;
+            runExit=axis!=0;
+            if(air)airDashUsed=true;
+            interrupted=IsAttacking;
+            if(interrupted || air)view.Snapshot(now,air);
+            if(attack)attack.Cancel();
+            Face(axis);
+            view.SyncFx();
+            dashStart=now;
+            IsDashing=true;dashFrame=0;
+            dashReady=now+DashEnd/60.0+dashCooldown;
+            if(air){savedY=Velocity.y;gravityBeforeAirDash=body.gravityScale;body.gravityScale=0;}
+            bufferedAction=ActionInput.None;
         }
-
+        float Travel(float f)
+        {
+            float d=Mathf.SmoothStep(0,468,Mathf.InverseLerp(!air&&interrupted?0:8,!air&&interrupted?13:21,f))*Units;
+            if(!air&&runExit)d+=moveSpeed*Mathf.Clamp(f,0,DashEnd)/60;
+            return d;
+        }
         void RestoreDashGravity()
         {
             if (!gravityBeforeAirDash.HasValue) return;
@@ -269,99 +300,88 @@ namespace MoonTrial
 
         void FixedUpdate()
         {
-            if (!body || !bodyCollider || !feet) return;
-            double now = Time.fixedTimeAsDouble;
-            Vector2 v = Velocity;
-            UpdateJumpBudget(v.y, now);
-
-            if (IsDashing && ++dashFrame >= dashFrames) IsDashing = false;
-            if (attack && attack.isActiveAndEnabled) attack.Tick(now);
+            if(!body || !bodyCollider || !feet || view==null || !view.Ready)return;
+            if(dead){Velocity=new Vector2(0,Velocity.y);ClearKeyPresses();return;}
+            double now=Time.fixedTimeAsDouble;float dt=Time.fixedDeltaTime;
+            Vector2 v=Velocity;
+            bool before=IsGrounded;
+            UpdateJumpBudget(v.y,now);
+            if(!before && IsGrounded)landPending=true;
+            if(IsDashing && (now-dashStart)*60+.0001 >=DashEnd)
+            {
+                IsDashing=false; SetInvulnerable(false);
+                if(air){RestoreDashGravity();v.y=savedY;}
+                else view.Play(runExit?"Run":"Idle",now,runExit?36:0,runExit?RunRate:1);
+            }
             ReadActionBuffer(now);
-            bool jumped = false;
-            if (!IsDashing && !IsAttacking)
-            {
+            // A dodge requested on the damage tick is processed before the hit.
+            if(!IsDashing && dashKey && now+.00001>=dashReady && (IsGrounded || (allowAirDash && !airDashUsed)))
+                StartDash(now);
+            bool wantsJump=jumpKey && (GroundJumpAvailable||AirJumpAvailable);
+            if(IsDashing){
+                float f=(float)((now-dashStart)*60);
+                SetInvulnerable(dashFrame++ < dashInvincibleFrames);
+                v.x=Facing*(Travel(f+60*dt)-Travel(f))/dt;
+                if(air)v.y=0;
+                Velocity=v;ClearKeyPresses();return;
+            }
+            bool held=IsAttacking;
+            if(held){
+                attack.Tick(now,axis,IsGrounded,attackKey);
+                if(attackKey)bufferedAction=ActionInput.None;
+                if(!IsAttacking) view.Play(attack.IntoRun?"Run":"Idle",now,attack.IntoRun?1:attack.IdleResume,attack.IntoRun?RunRate:1);
+            }
+            if(!IsAttacking){
                 Face(axis);
-                // 关闭空中控制时才保留起跳时的水平速度。
-                if (IsGrounded || allowAirControl) normalX = axis * moveSpeed;
-                if (dashKey && now + 0.00001 >= dashReady &&
-                    (IsGrounded || (allowAirDash && !airDashUsed)))
-                {
-                    StartDash(now);
+                if(IsGrounded||allowAirControl)normalX=axis*moveSpeed;
+                if(wantsJump){
+                    second=!GroundJumpAvailable;
+                    if(second)airJumpUsed=true;
+                    GroundJumpAvailable=false;JumpCount++;IsGrounded=false;landPending=false;
+                    v.y=jumpSpeed; view.Play(second?"DoubleJump":"Jump",now,second?0:14);
+                    bufferedAction=ActionInput.None;
                 }
-                else if (jumpKey && (GroundJumpAvailable || AirJumpAvailable))
-                {
-                    // 宽限内优先用地面跳。直接走下平台也始终保留一次空跳。
-                    if (!GroundJumpAvailable) airJumpUsed = true;
-                    GroundJumpAvailable = false;
-                    JumpCount++;
-                    jumped = true;
-                    IsGrounded = false;
-                    v.y = jumpSpeed;
+                else if(!held && attackKey && attack && attack.isActiveAndEnabled){
+                    attack.TryStart(now,Facing);
+                    if(IsAttacking)bufferedAction=ActionInput.None;
                 }
-                else if (attackKey && attack && attack.isActiveAndEnabled)
-                    attack.TryStart(now, Facing);
-
-                if (jumped || IsDashing || IsAttacking) bufferedAction = ActionInput.None;
             }
-
-            ClearKeyPresses();
-            SetInvulnerable(IsDashing && dashFrame < dashInvincibleFrames);
-            v.x = IsDashing ? dashVelocity : IsAttacking ? 0f : normalX;
-            if (IsDashing && !IsGrounded)
-            {
-                // 上升和下落时都沿水平方向闪避，结束后从当前高度自然下落。
-                gravityBeforeAirDash ??= body.gravityScale;
-                body.gravityScale = 0f;
-                v.y = 0f;
+            if(IsAttacking){
+                Face(attack.Direction);
+                v.x=attack.HorizontalSpeed(now,dt,Units);
             }
-            else RestoreDashGravity();
-
-            if (!IsDashing && !IsGrounded && v.y <= 0f)
-            {
-                // 相同高度差下速度与重力的平方根成正比。Unity 在本步末尾再施加一次基础重力。
-                float gravityStep = Physics2D.gravity.y * body.gravityScale * Time.fixedDeltaTime;
-                v.y += gravityStep * (fallSpeedMultiplier * fallSpeedMultiplier - 1f);
-                v.y = Mathf.Max(v.y, -jumpSpeed * fallSpeedMultiplier - gravityStep);
+            else v.x=normalX;
+            if(!IsGrounded && v.y<=0){
+                float step=Physics2D.gravity.y*body.gravityScale*dt;
+                v.y+=step*(fallSpeedMultiplier*fallSpeedMultiplier-1);
+                v.y=Mathf.Max(v.y,-jumpSpeed*fallSpeedMultiplier-step);
             }
-            Velocity = v;
-            Animate(v, jumped);
+            Velocity=v;ClearKeyPresses();
         }
-
-        bool Has(string key, AnimatorControllerParameterType type)
+        bool landPending;
+        void LateUpdate()
         {
-            foreach (var p in parameters)
-                if (p.name == key && p.type == type) return true;
-            return false;
-        }
-
-        void SetFlag(string key, bool value)
-        {
-            if (Has(key, AnimatorControllerParameterType.Bool)) animator.SetBool(key, value);
-        }
-
-        void Animate(Vector2 v, bool jumped)
-        {
-            if (!animator || !animator.isActiveAndEnabled ||
-                !animator.runtimeAnimatorController || !animator.isInitialized) return;
-            if (cachedController != animator.runtimeAnimatorController || parameters == null)
-            {
-                cachedController = animator.runtimeAnimatorController;
-                parameters = animator.parameters;
+            if(view==null || !view.Ready)return;
+            double now=Time.timeAsDouble;
+            view.Effects(now);
+            if(dead){view.Show("Death",view.Elapsed(now));return;}
+            if(IsDashing){
+                float f=(float)((now-dashStart)*60);
+                if(!air){
+                    int i=Mathf.Max(0,(int)f)+(interrupted?8:0);
+                    view.Show(interrupted && i<16?"AirDodgeFX":runExit?"DodgeRun":"Dodge",i);
+                }
+                return;
             }
-            if (Has(Speed, AnimatorControllerParameterType.Float)) animator.SetFloat(Speed, Mathf.Abs(v.x));
-            if (Has(Vertical, AnimatorControllerParameterType.Float)) animator.SetFloat(Vertical, v.y);
-            SetFlag(Ground, IsGrounded);
-            SetFlag(Dash, IsDashing);
-            SetFlag(Attack, IsAttacking);
-            if (Has(Jump, AnimatorControllerParameterType.Trigger))
-            {
-                if (jumped) animator.SetTrigger(Jump);
-                else if (IsGrounded || IsDashing || IsAttacking) animator.ResetTrigger(Jump);
-            }
+            if(IsAttacking){view.Show(attack.Clip,attack.Frame(now));landPending=false;return;}
+            view.Locomotion(now,IsGrounded,axis!=0,Velocity.y,second,landPending,RunRate);
+            if(IsGrounded)second=false;
+            landPending=false;
         }
-
         void OnDisable()
         {
+            if(view!=null && art)view.Clear();
+            if(attack)attack.Cancel();
             RestoreDashGravity();
             SetInvulnerable(false);
             if (IsDashing && body) Velocity = new Vector2(0f, Velocity.y);
@@ -395,6 +415,124 @@ namespace MoonTrial
             Collider2D active = IsInvulnerable ? terrainCollider : bodyCollider;
             if (IsDashing && active)
                 Gizmos.DrawWireCube(active.bounds.center, active.bounds.size);
+        }
+    }
+    // No Animator or second motion controller writes to this renderer.
+    internal sealed class PrismPlayback
+    {
+        readonly SpriteRenderer art;
+        readonly System.Collections.Generic.Dictionary<string,Sprite[]> bank =
+            new System.Collections.Generic.Dictionary<string,Sprite[]>();
+        SpriteRenderer echo, fx;
+        Color original;
+        double echoStart, fxStart=-100;
+        string state;
+        double start;
+        float rate=1;
+        public bool Ready=true;
+        public bool Dead => state=="Death";
+        public PrismPlayback(SpriteRenderer sr)
+        {
+            art=sr; original=art.color;
+            string[] names={"Idle","Run","Jump","DoubleJump","FallToRun","SecondToRun","AirDodgeFX","Dodge","DodgeRun",
+                "A1","A2","A3","Exit1","Exit2","Exit3","AttackToRun1","AttackToRun2","AttackToRun3",
+                "Stop_021","Stop_042","Stop_063","Stop_084","Stop_105","Stop_126","Stop_147","Stop_168","Death"};
+            int[] counts={180,168,87,76,13,13,28,48,36,26,32,36,24,26,30,24,26,30,39,39,39,39,39,39,39,39,360};
+            for(int j=0;j<names.Length;j++){
+                string name=names[j];
+                Sprite[] frames=Resources.LoadAll<Sprite>("PrismFollow/"+name);
+                ArraySort(frames);
+                if(frames.Length!=counts[j]){Debug.LogError("PrismFollow: "+name+" needs "+counts[j]+" frames.");Ready=false;}
+                bank[name]=frames;
+            }
+            if(Ready) art.sprite=bank["Idle"][0];
+        }
+        static void ArraySort(Sprite[] a){System.Array.Sort(a,(l,r)=>string.CompareOrdinal(l.name,r.name));}
+        SpriteRenderer Copy(string name,bool moving)
+        {
+            var r=new GameObject(name).AddComponent<SpriteRenderer>();
+            r.gameObject.layer=art.gameObject.layer;
+            if(moving)r.transform.SetParent(art.transform,false);
+            else{
+                r.transform.SetPositionAndRotation(art.transform.position,art.transform.rotation);
+                r.transform.localScale=art.transform.lossyScale;
+            }
+            r.sharedMaterial=art.sharedMaterial;
+            r.flipX=art.flipX; r.flipY=art.flipY;
+            r.sortingLayerID=art.sortingLayerID;
+            r.sortingOrder=art.sortingOrder+(moving?1:-1);
+            return r;
+        }
+        public void Clear()
+        {
+            if(echo)Object.Destroy(echo.gameObject);
+            if(fx)Object.Destroy(fx.gameObject);
+            echo=fx=null;fxStart=-100;art.color=original;state=null;
+        }
+        public void SyncFx(){if(fx)fx.flipX=art.flipX;}
+        public void Snapshot(double now,bool air)
+        {
+            if(echo)Object.Destroy(echo.gameObject);
+            echo=Copy("Prism afterimage",false);
+            echoStart=now;echo.sprite=art.sprite;echo.color=original;
+            if(air){if(!fx)fx=Copy("Air meteor",true);fxStart=now;}
+        }
+        public void Play(string name,double now,float offset=0,float speed=1)
+        {
+            state=name;rate=speed;start=now-offset/(60*rate);
+        }
+        public void Show(string name,float u){
+            var a=bank[name];
+            art.sprite=a[Mathf.Clamp((int)u,0,a.Length-1)];
+        }
+        public float Elapsed(double now)=>Mathf.Max(0,(float)((now-start)*60*rate));
+        public void Effects(double now)
+        {
+            if(echo){
+                float u=(float)((now-echoStart)*60);
+                var c=Color.Lerp(original,new Color(.64f,.75f,1,original.a),Mathf.Clamp01(u/4));
+                c.a*=1-Mathf.SmoothStep(0,1,u/16);
+                echo.color=c;
+                if(u>=16){Object.Destroy(echo.gameObject);echo=null;}
+            }
+            float f=(float)((now-fxStart)*60);
+            if(fx && f<28){
+                fx.sprite=bank["AirDodgeFX"][Mathf.Clamp((int)f,0,27)];
+                var c=original;c.a*=1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(3,10,f))+Mathf.SmoothStep(0,1,Mathf.InverseLerp(17,23,f));
+                art.color=c;
+            }else if(fx){fx.enabled=false;Object.Destroy(fx.gameObject);fx=null;art.color=original;}
+        }
+        public void Locomotion(double now,bool ground,bool moving,float vy,bool second,bool landed,float runRate)
+        {
+            if(!ground){
+                if(state!="Jump" && state!="DoubleJump")Play(second?"DoubleJump":"Jump",now,second?0:15);
+                float phase=Elapsed(now);
+                int apex=second?20:38,contact=second?51:62;
+                if(vy>0) Show(state,Mathf.Min(apex,phase));
+                else{
+                    float t=Mathf.Clamp01(-vy/16f);
+                    if(moving && t>.58f) Show(second?"SecondToRun":"FallToRun",Mathf.InverseLerp(.58f,1,t)*11);
+                    else Show(state,apex+(contact-apex-2)*t);
+                }
+                return;
+            }
+            if(landed){
+                if(moving)Play("Run",now,0,runRate);
+                else Play(second?"DoubleJump":"Jump",now,second?51:62);
+            }
+            if(moving){
+                if(state!="Run")Play("Run",now,0,runRate);
+                Show("Run",Elapsed(now)%168);return;
+            }
+            if(state=="Run"){
+                int k=(Mathf.RoundToInt((Elapsed(now)%168)/21f)*21)%168;
+                Play("Stop_"+(k==0?168:k).ToString("D3"),now);
+            }
+            if(state!=null && (state.StartsWith("Stop_")||state=="DoubleJump"||state=="Jump") && Elapsed(now)<bank[state].Length){
+                Show(state,Elapsed(now));return;
+            }
+            if(state!="Idle")Play("Idle",now);
+            Show("Idle",Elapsed(now)%180);
         }
     }
 }

@@ -2,6 +2,7 @@ using UnityEngine;
 
 namespace MoonTrial
 {
+    public interface IGroundingHealth { int CurrentHP {get;} int MaxHP {get;} void RestoreHP(int amount); }
     [DisallowMultipleComponent, RequireComponent(typeof(Rigidbody2D))]
     public sealed class PlayerController2D : MonoBehaviour
     {
@@ -55,8 +56,9 @@ namespace MoonTrial
         float ChangeFrame(double now)=>Mathf.Max(0,(float)((now-changeTime)*changeRate));
         public bool ChangingForm => targetForm>=0;
         void SelectForm(int n){
-            if(dead||IsAttacking||IsDashing||ChangingForm||view==null||!IsGrounded||form==n)return;
+            if(GroundingLocked||dead||IsAttacking||IsDashing||ChangingForm||view==null||!IsGrounded||form==n)return;
             transition=Forms[form]+"To"+Forms[n];
+            if(gallery)gallery.Play("Change"+transition,.75f);
             targetForm=n;changeTime=Time.timeAsDouble;
             runningChange=axis!=0 && n==(form+1)%3;
             if(runningChange){
@@ -117,12 +119,104 @@ namespace MoonTrial
 #endif
         }
 
+        [Header("感官着地 · U · 棱镜形态")]
+        public MonoBehaviour groundingHealth;
+        public bool useTestHealth=true;
+        [Min(1)] public int testMaxHP=100;
+        public int testHP=57;
+        public enum Footing { Dust, Metal, Water }
+        public Footing footing;
+        readonly AudioClip[] groundSounds=new AudioClip[3];
+        public int GroundingCharges {get;private set;}=2;
+        public bool GroundingActive {get;private set;}
+        public event System.Action<int,int> GroundingLanded;
+        public bool GroundingLocked => GroundingActive && !loadedFoot;
+        bool loadedFoot,stepIn,runOut;
+        double groundStart,refillAt;
+        AudioSource groundAudio;
+        Sprite[][] skillArt;
+        SpriteRenderer groundEffect;
+        double fxAt;
+        int surfaceIndex;
+        readonly string[] keysGround={"Plant","Stride","StrideRun","PlantRun","Dust","Metal","Water"};
+        IGroundingHealth Health => groundingHealth ? groundingHealth as IGroundingHealth : null;
+        int HP => Health!=null?Health.CurrentHP:(!groundingHealth && useTestHealth?testHP:0);
+        int Cap => Health!=null?Health.MaxHP:testMaxHP;
+        void LoadGrounding(){
+            skillArt=new Sprite[7][];
+            for(int i=0;i<7;i++){
+                var a=Resources.LoadAll<Sprite>("SensoryGrounding/"+keysGround[i]);
+                System.Array.Sort(a,(l,r)=>string.CompareOrdinal(l.name,r.name));
+                if(a.Length!=(i<4?45:24)){Debug.LogError("Missing SensoryGrounding/"+keysGround[i]);skillArt=null;return;}
+                skillArt[i]=a;
+            }
+            groundAudio=gameObject.AddComponent<AudioSource>();groundAudio.playOnAwake=false;
+            groundAudio.spatialBlend=0;
+            for(int i=0;i<3;i++)
+                groundSounds[i]=Resources.Load<AudioClip>("SensoryGrounding/Sound/Plant"+keysGround[i+4]);
+        }
+        public void InterruptGrounding(){
+            GroundingActive=false;
+        }
+        void TryGrounding(double now){
+            if(skillArt==null || GroundingActive || dead || ChangingForm || IsAttacking || IsDashing || form!=0 ||
+               !IsGrounded || HP<=0 || HP>=Cap || GroundingCharges<1 || Time.timeScale<=0)return;
+            stepIn=axis==Facing && Velocity.x*Facing>.05f;
+            GroundingActive=true;loadedFoot=runOut=false;
+            groundStart=now;normalX=0;ClearKeyPresses();bufferedAction=ActionInput.None;
+        }
+        void TickGrounding(double now,bool dodgePressed,bool jumpPressed,bool strikePressed){
+            while(GroundingCharges<2 && now>=refillAt){GroundingCharges++;refillAt+=18;}
+            if(!GroundingActive)return;
+            if(dead || !IsGrounded || HP<=0){InterruptGrounding();return;}
+            double elapsed=now-groundStart;
+            if(!loadedFoot && elapsed<.5 && dodgePressed && now>=dashReady){InterruptGrounding();return;}
+            if(!loadedFoot && elapsed>=.5){
+                int before=HP;
+                if(before>=Cap){InterruptGrounding();return;}
+                int amount=Mathf.Clamp(Mathf.RoundToInt(Cap*.15f),1,Cap-before);
+                if(Health!=null)Health.RestoreHP(amount);else testHP+=amount;
+                if(HP<=before){InterruptGrounding();return;}
+                loadedFoot=true;
+                if(GroundingCharges==2)refillAt=now+18;
+                GroundingCharges--;
+                runOut=axis==Facing;
+                int material=Mathf.Clamp((int)footing,0,2);
+                if(groundAudio && groundSounds[material])groundAudio.PlayOneShot(groundSounds[material]);
+                {
+                    if(!groundEffect)groundEffect=new GameObject("Grounding contact").AddComponent<SpriteRenderer>();
+                    groundEffect.gameObject.layer=art.gameObject.layer;
+                    groundEffect.sortingLayerID=art.sortingLayerID;groundEffect.sortingOrder=art.sortingOrder+1;
+                    groundEffect.transform.position=feet.position+new Vector3(Facing*33*Units,0,0);
+                    groundEffect.transform.localScale=new Vector3(120*Units,120*Units,1);
+                    surfaceIndex=4+material;fxAt=now;groundEffect.enabled=true;
+                }
+                GroundingLanded?.Invoke(before,HP);
+            }
+            if(loadedFoot && (elapsed>=.75 || jumpPressed || strikePressed || dodgePressed || ChangingForm ||
+                (axis!=0 && (!runOut || axis!=Facing)) || (runOut && axis==0))){
+                GroundingActive=false;
+                view.Play(axis==0?"Idle":"Run",now,axis==0?45:runOut?10:0,axis==0?1:RunRate);
+            }
+        }
+        bool ShowGrounding(double now){
+            if(groundEffect && groundEffect.enabled){
+                int i=(int)((now-fxAt)*60);
+                if(i>=24)groundEffect.enabled=false;else groundEffect.sprite=skillArt[surfaceIndex][Mathf.Max(i,0)];
+            }
+            if(!GroundingActive)return false;
+            int j=stepIn?(runOut?2:1):runOut?3:0;
+            int f=Mathf.Clamp((int)((now-groundStart)*60+.00001),0,loadedFoot?44:29);
+            art.sprite=skillArt[j][f];return true;
+        }
+        GalleryFeedback gallery;
         void Awake()
         {
             if (!body) body = GetComponent<Rigidbody2D>();
             if (!bodyCollider) bodyCollider = GetComponent<CapsuleCollider2D>();
             if (!animator) animator = GetComponentInChildren<Animator>();
             if (!art) art = GetComponentInChildren<SpriteRenderer>();
+            gallery=GetComponent<GalleryFeedback>();
             attack = GetComponent<PlayerAttack2D>();
             gameCamera = Camera.main;
             if (animator) animator.applyRootMotion = false;
@@ -133,7 +227,7 @@ namespace MoonTrial
                 enabled = false;
             }
             view = new PrismPlayback(art);
-            view.Prepare();
+            view.Prepare();LoadGrounding();
             form=Mathf.Clamp(startingForm,0,2);view.Weapon=Weapon;
             if(!view.Ready){enabled=false;return;}
             if(animator) animator.enabled=false;
@@ -156,7 +250,10 @@ namespace MoonTrial
             bool jump = Input.GetKeyDown(GameControls.Jump);
             bool dash = Input.GetKeyDown(GameControls.Dash);
             bool strike = IsGrounded && Input.GetKeyDown(GameControls.Attack);
-            if (!jump && !dash && !strike) return;
+            double skillNow=Time.timeAsDouble;
+            TickGrounding(skillNow,dash,jump,strike);
+            if(!dash && !jump && !strike && Input.GetKeyDown(KeyCode.U))TryGrounding(skillNow);
+            if(GroundingLocked || (!jump && !dash && !strike)) return;
 
             // 仅在新按下时覆盖上一次输入。长按不会反复续期。
             jumpKey = jump;
@@ -281,10 +378,11 @@ namespace MoonTrial
         public void Die()
         {
             if(!Application.isPlaying || dead || view==null)return;
-            targetForm=-1;dead=true;deathStart=Time.timeAsDouble;
+            InterruptGrounding();targetForm=-1;dead=true;deathStart=Time.timeAsDouble;
             if(attack)attack.Cancel();
             IsDashing=false;RestoreDashGravity();SetInvulnerable(false);
             ClearKeyPresses();bufferedAction=ActionInput.None;axis=0;normalX=0;
+            if(gallery)gallery.Play("Dissolve");
             Velocity=Vector2.zero;view.Clear();view.Play("Death",deathStart);
         }
         [ContextMenu("Prism/Revive")]
@@ -301,6 +399,7 @@ namespace MoonTrial
             runExit=axis!=0;
             if(air)airDashUsed=true;
             interrupted=IsAttacking;
+            if(gallery)gallery.Play("Meteor");
             view.Snapshot(now,air);
             if(attack)attack.Cancel();
             Face(axis);
@@ -356,7 +455,14 @@ namespace MoonTrial
             Vector2 v=Velocity;
             bool before=IsGrounded;
             UpdateJumpBudget(v.y,now);
-            if(!before && IsGrounded)landPending=true;
+            if(!before && IsGrounded){landPending=true;if(gallery && v.y<-.5f)gallery.Play("Land",.75f);}
+            if(gallery)gallery.Steps(IsGrounded && !IsAttacking && !IsDashing && !GroundingLocked?Mathf.Abs(v.x):0,form==2);
+            if(GroundingActive && !IsGrounded)InterruptGrounding();
+            if(GroundingLocked){
+                float fraction=Mathf.Clamp01((float)((now-groundStart+dt*.5)*2));
+                v.x=stepIn?Facing*moveSpeed*(1-fraction):0;
+                Velocity=v;ClearKeyPresses();return;
+            }
             if(ChangingForm){
                 if(!IsGrounded||dashKey||jumpKey){targetForm=-1;}
                 else if(ChangeFrame(now)>=(runningChange?42:72))CompleteForm(now);
@@ -374,6 +480,10 @@ namespace MoonTrial
             UpdateExit();
             if(IsDashing && (now-dashStart)*60+.0001 >=DashEnd)
             {
+                if(gallery){
+                    gallery.Play("Return");
+                    gallery.BurstAt(2,transform.position+new Vector3(0,122*Units,0),Facing);
+                }
                 IsDashing=false; SetInvulnerable(false);
                 if(air){RestoreDashGravity();v.y=savedY;}
                 if(IsGrounded && axis!=0){
@@ -412,6 +522,7 @@ namespace MoonTrial
                     second=!GroundJumpAvailable;
                     if(second)airJumpUsed=true;
                     GroundJumpAvailable=false;JumpCount++;IsGrounded=false;landPending=false;
+                    if(gallery)gallery.Play(second?"DoubleJump":"Jump");
                     v.y=jumpSpeed; view.Play(second?"DoubleJump":"Jump",now,second?0:14);
                     bufferedAction=ActionInput.None;
                 }
@@ -437,8 +548,9 @@ namespace MoonTrial
         {
             if(view==null || !view.Ready)return;
             double now=Time.timeAsDouble;
-            view.UpdateOrbit(now,prismOrbit && form==0 && !dead && !ChangingForm,IsAttacking,IsDashing,IsGrounded,Velocity.x,Velocity.y,Units,orbitDelay,orbitPeriod);
+            view.UpdateOrbit(now,prismOrbit && !GroundingActive && form==0 && !dead && !ChangingForm,IsAttacking,IsDashing,IsGrounded,Velocity.x,Velocity.y,Units,orbitDelay,orbitPeriod);
             view.Effects(now);
+            if(ShowGrounding(now))return;
             if(ChangingForm){view.Show(transition,ChangeFrame(now));return;}
             if(dead){view.Show("Death",view.Elapsed(now));return;}
             if(IsDashing){
@@ -464,6 +576,7 @@ namespace MoonTrial
         }
         void OnDisable()
         {
+            InterruptGrounding();if(groundEffect)Object.Destroy(groundEffect.gameObject);
             targetForm=-1;if(view!=null && art)view.Clear();
             if(attack)attack.Cancel();
             RestoreDashGravity();
@@ -480,6 +593,7 @@ namespace MoonTrial
         void OnGUI()
         {
             if (!showDebug || view==null) return;
+            GUI.Box(new Rect(12,106,380,28),$"U   HP {HP}/{Cap}   Charges {GroundingCharges}/2   {(GroundingLocked ? "PRESS" : GroundingActive ? "PLANTED" : "")}");
             GUI.Box(new Rect(12, 12, 510, 68),
                 $"Ground {IsGrounded}   Ground jump {(GroundJumpAvailable ? 1 : 0)}   Air jump {(AirJumpAvailable ? 1 : 0)}   Vertical {VerticalInput}\n" +
                 $"Dash {IsDashing}   Invincible {IsInvulnerable}   Attack {IsAttacking}   Facing {Facing}\n2.7.1   {Forms[form]}   Orbit {view.OrbitInfo}   R switch");

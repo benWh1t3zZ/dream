@@ -56,6 +56,7 @@ namespace MoonTrial
             if(Step==2)return exit?"HammerReverseExit":"HammerReverse";
             return (exit?"HammerExit":"HammerA")+(Step==3?2:1);
         }
+        bool polePlayed,vaultPlayed;
         bool pending;
         double start, ready, freezeUntil;
         [Min(0)] public int hammerSweepPause = 2;
@@ -75,7 +76,7 @@ namespace MoonTrial
         }
         void Begin(double now, int n)
         {
-            Step=n; freezeUntil=0;start=now; pending=IsAttacking=true;RunStart=1;
+            polePlayed=vaultPlayed=false;Step=n; freezeUntil=0;start=now; pending=IsAttacking=true;RunStart=1;
             Recovering=IntoRun=false; Clip=weapon==2?HammerClip(false):prefix+"A"+n;
         }
         public void TryStart(double now,int facing)
@@ -95,6 +96,11 @@ namespace MoonTrial
             if(pressed && !Recovering) QueueNext(axis);
             if(!Recovering)
             {
+                if(weapon==2 && Step==3){
+                    var cue=GetComponent<GalleryFeedback>();
+                    if(cue && !polePlayed && Frame(now)>=9){polePlayed=true;cue.Play("Pole");}
+                    if(cue && !vaultPlayed && Frame(now)>=21){vaultPlayed=true;cue.Play("Vault");}
+                }
                 if(pending && Frame(now)+.0001f>=hitFrame[Step]) {
                     pending=false; Strike();
                     // Freeze only this swing on contact. Never gate dodge or game time.
@@ -176,6 +182,14 @@ namespace MoonTrial
                 range=vaultRadius*120*unit;
             }
             else if(weapon==2)center+=new Vector2((Step==2?.81f:.67f)*Direction,Step==2?.31f:.43f);
+            var fx=GetComponent<GalleryFeedback>();
+            if(fx){
+                if(weapon==0)fx.Play("Facet"+Step);
+                else if(Step==3){
+                    fx.Play("Crush");
+                    fx.BurstAt(1,new Vector3(center.x,transform.position.y,transform.position.z),Direction);
+                }else fx.Play(Step==1?"Sweep":"Reverse");
+            }
             Physics2D.OverlapCircle(center,range,filter,hits);
             victims.Clear();
             foreach(var hit in hits)
@@ -213,6 +227,11 @@ namespace MoonTrial
             float pitch=
                 (Step==1?0:Step==2?.14f:Step==3?-.14f:Step==4?.08f:-.035f);
             bool heavy=Step==5;
+            var fx=GetComponent<GalleryFeedback>();
+            if(fx){
+                fx.Play("Bow"+Step);
+                fx.BurstAt(0,transform.TransformPoint(new Vector3(Direction*.92f,elevation,0)),Direction,heavy?1.24f:1);
+            }
             var volley=new HashSet<IDamageable>();
             if(!normalArt)normalArt=Resources.Load<Sprite>("PrismBolts/Light");
             if(!heavyArt)heavyArt=Resources.Load<Sprite>("PrismBolts/Heavy");

@@ -6,12 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 2cda990e2423bbf4892e6590ba056729
-  - enabled: 1
-    path: Assets/Scenes/BlueScene.unity
-    guid: 2cc2f5816520c734ca401e0bbba181bb
-  - enabled: 1
-    path: Assets/MoonTrial/Level/MoonTrial.unity
-    guid: 4b9a3c1b931589c43b5f5e3edd43754d
+    path: Assets/NightGallery/NightGallery.unity
+    guid: fb172318b0c55b12a6a49daed401c3c1
   m_configObjects: {}

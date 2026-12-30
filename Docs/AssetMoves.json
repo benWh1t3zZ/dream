@@ -1,0 +1,9 @@
+{
+  "Assets/NightGallery/NightGallery.unity": "Assets/Scenes/NightGallery/NightGallery.unity",
+  "Assets/MoonTrial/Scripts": "Assets/Scripts/MoonTrial",
+  "Assets/NightGallery/GalleryFeedback.cs": "Assets/Scripts/NightGallery/GalleryFeedback.cs",
+  "Assets/NightGallery/GalleryParallax.cs": "Assets/Scripts/NightGallery/GalleryParallax.cs",
+  "Assets/NightGallery/Shared/Target.png": "Assets/NightGallery/Art/Target.png",
+  "Assets/NightGallery/Shared": "Assets/NightGallery/LevelAssets",
+  "Assets/MoonTrial.meta": "Assets/Scenes.meta"
+}

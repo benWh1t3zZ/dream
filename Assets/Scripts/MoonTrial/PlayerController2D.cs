@@ -8,7 +8,10 @@ namespace MoonTrial
     {
         [Header("角色引用")]
         public Rigidbody2D body;
-        public CapsuleCollider2D bodyCollider;
+        [Tooltip("常驻地形碰撞体。底部水平边决定可以站立的范围。")]
+        public PolygonCollider2D bodyCollider;
+        [Tooltip("独立受击触发器。无敌期间屏蔽受击，不参与地形支撑。")]
+        public CapsuleCollider2D hurtbox;
         public Animator animator;
         public SpriteRenderer art;
         public Transform feet;
@@ -22,7 +25,7 @@ namespace MoonTrial
         [UnityEngine.Serialization.FormerlySerializedAs("allowDoubleJump")]
         public bool allowAirJump = true;
         public bool allowAirControl = true;
-        [Min(0f), Tooltip("脚底中心离开平台后，仍可使用地面跳的最大水平距离（游戏画面像素）")]
+        [Min(0f), Tooltip("脚底平面完全离开平台后，仍可使用地面跳的最大水平距离（游戏画面像素）")]
         public float coyotePixels = 4f;
         [Min(0f), Tooltip("地面跳宽限的最长秒数，防止贴着边缘下落时一直可用")]
         public float coyoteTime = 0.1f;
@@ -45,6 +48,7 @@ namespace MoonTrial
         [Min(0)] public float orbitDelay=3f;
         [Min(.8f)] public float orbitPeriod=3.8f;
         int form;
+        internal bool UsingPrism => (Application.isPlaying ? form : startingForm) == 0;
         string Weapon => form==1?"Bow":form==2?"Hammer":"";
         static readonly string[] Forms={"Prism","Bow","Hammer"};
         int targetForm=-1;
@@ -103,7 +107,9 @@ namespace MoonTrial
         int dashFrame;
         
         float? gravityBeforeAirDash;
-        CapsuleCollider2D terrainCollider;
+        float soleHalfWidth;
+        int hurtboxLayer;
+        int ignoredLayer;
         float normalX;
         readonly ContactPoint2D[] contacts = new ContactPoint2D[16];
 
@@ -213,7 +219,8 @@ namespace MoonTrial
         void Awake()
         {
             if (!body) body = GetComponent<Rigidbody2D>();
-            if (!bodyCollider) bodyCollider = GetComponent<CapsuleCollider2D>();
+            if (!bodyCollider) bodyCollider = GetComponentInChildren<PolygonCollider2D>();
+            if (!hurtbox) hurtbox = GetComponentInChildren<CapsuleCollider2D>();
             if (!animator) animator = GetComponentInChildren<Animator>();
             if (!art) art = GetComponentInChildren<SpriteRenderer>();
             gallery=GetComponent<GalleryFeedback>();
@@ -221,11 +228,20 @@ namespace MoonTrial
             gameCamera = Camera.main;
             if (animator) animator.applyRootMotion = false;
             Face(1);
-            if (!body || !bodyCollider || !feet || !art || groundLayer.value == 0)
+            if (!body || !bodyCollider || !hurtbox || !feet || !art || groundLayer.value == 0 ||
+                bodyCollider.attachedRigidbody != body || hurtbox.attachedRigidbody != body ||
+                bodyCollider.isTrigger || !hurtbox.isTrigger || hurtbox.transform == transform ||
+                hurtbox.gameObject == bodyCollider.gameObject)
             {
-                Debug.LogError("请绑定刚体、碰撞体、Feet 和 Ground Layer。", this);
+                Debug.LogError("请检查 Player 的刚体、地形碰撞体、受击触发器、Feet、Art 和 Ground Layer。", this);
                 enabled = false;
+                return;
             }
+
+            bodyCollider.excludeLayers = ~groundLayer.value;
+            hurtboxLayer = hurtbox.gameObject.layer;
+            ignoredLayer = LayerMask.NameToLayer("Ignore Raycast");
+            CacheSoleWidth();
             view = new PrismPlayback(art);
             view.Prepare();LoadGrounding();
             form=Mathf.Clamp(startingForm,0,2);view.Weapon=Weapon;
@@ -306,24 +322,38 @@ namespace MoonTrial
             if (art) art.flipX = artFacesLeft == (Facing > 0);
         }
 
+        // 从实体的水平底边读取支撑宽度，不把两侧倒角算进站立区域。
+        void CacheSoleWidth()
+        {
+            var points = bodyCollider.points;
+            float bottom = float.PositiveInfinity;
+            foreach (var point in points) bottom = Mathf.Min(bottom, point.y);
+            float left = float.PositiveInfinity, right = float.NegativeInfinity;
+            foreach (var point in points)
+            {
+                if (!Mathf.Approximately(point.y, bottom)) continue;
+                left = Mathf.Min(left, point.x);
+                right = Mathf.Max(right, point.x);
+            }
+            soleHalfWidth = (right - left) * 0.5f * Mathf.Abs(bodyCollider.transform.lossyScale.x);
+        }
+
         bool OnFloor(float vy, Vector2 foot)
         {
             // 只认脚底圆内、法线朝上的真实接触，排除擦墙和顶头。
             if (vy > 0.05f) return false;
             var filter = new ContactFilter2D { useTriggers = false };
             filter.SetLayerMask(groundLayer);
-            Collider2D activeCollider = IsInvulnerable ? terrainCollider : bodyCollider;
-            int count = activeCollider.GetContacts(filter, contacts);
+            int count = bodyCollider.GetContacts(filter, contacts);
             for (int i = 0; i < count; i++)
             {
                 var contact = contacts[i];
-                if (contact.normal.y <= 0.65f || Vector2.Distance(contact.point, foot) > groundRadius)
+                if (contact.normal.y <= 0.75f || (contact.point - foot).sqrMagnitude > groundRadius * groundRadius)
                     continue;
-                // 胶囊圆角仍可能接触平台，按脚底中心越过边缘的时刻开始宽限。
-                var platform = contact.collider == activeCollider ? contact.otherCollider : contact.collider;
-                Bounds bounds = platform.bounds;
-                if (foot.x < bounds.min.x || foot.x > bounds.max.x) continue;
-                lastPlatform = bounds;
+
+                // 以物理引擎的支撑接触为准，避免几何边界与接触容差不一致而误判离地。
+                var platform = contact.collider == bodyCollider ? contact.otherCollider : contact.collider;
+                lastPlatform = platform.bounds;
                 return true;
             }
             return false;
@@ -346,7 +376,7 @@ namespace MoonTrial
             else if (GroundJumpAvailable)
             {
                 float x = jumpPressX ?? foot.x;
-                float overhang = Mathf.Max(lastPlatform.min.x - x, x - lastPlatform.max.x);
+                float overhang = Mathf.Max(lastPlatform.min.x - x, x - lastPlatform.max.x) - soleHalfWidth;
                 float pixelSize = gameCamera && gameCamera.orthographic && gameCamera.pixelHeight > 0
                     ? 2f * gameCamera.orthographicSize / gameCamera.pixelHeight : 0f;
                 GroundJumpAvailable = now <= groundJumpUntil && coyotePixels > 0f &&
@@ -390,6 +420,7 @@ namespace MoonTrial
         {
             if(!Application.isPlaying || !dead)return;
             dead=false;dashReady=0;second=false;
+            SetInvulnerable(false);
             ClearKeyPresses();bufferedAction=ActionInput.None;
             view.Clear();view.Play("Idle",Time.timeAsDouble);
         }
@@ -425,27 +456,19 @@ namespace MoonTrial
 
         void SetInvulnerable(bool active)
         {
-            if (active == IsInvulnerable) return;
-            if (active)
-            {
-                // 暂停角色碰撞箱，独立的地形胶囊只与地板、平台和边界交互。
-                if (!terrainCollider)
-                {
-                    var terrain = new GameObject("闪避 · 仅地形碰撞");
-                    terrain.layer = LayerMask.NameToLayer("Ignore Raycast");
-                    terrain.transform.SetParent(bodyCollider.transform, false);
-                    terrainCollider = terrain.AddComponent<CapsuleCollider2D>();
-                }
-                terrainCollider.direction = bodyCollider.direction;
-                terrainCollider.size = bodyCollider.size;
-                terrainCollider.offset = bodyCollider.offset;
-                terrainCollider.sharedMaterial = bodyCollider.sharedMaterial;
-                terrainCollider.excludeLayers = ~groundLayer.value;
-            }
             IsInvulnerable = active;
-            if (terrainCollider) terrainCollider.enabled = active;
-            if (bodyCollider) bodyCollider.enabled = !active;
+            if (!hurtbox) return;
+
+            // 不增删刚体的碰撞形状，避免在平台边缘丢失接触。
+            // 层过滤攻击查询，excludeLayers 过滤触发器接触。
+            bool hittable = !active && !dead && isActiveAndEnabled;
+            int layer = hittable ? hurtboxLayer : ignoredLayer;
+            int excluded = hittable ? groundLayer.value : ~0;
+            if (hurtbox.gameObject.layer != layer) hurtbox.gameObject.layer = layer;
+            if (hurtbox.excludeLayers.value != excluded) hurtbox.excludeLayers = excluded;
         }
+
+        void OnEnable() => SetInvulnerable(false);
 
         void FixedUpdate()
         {
@@ -610,9 +633,11 @@ namespace MoonTrial
             Gizmos.DrawLine(p, p + d);
             Gizmos.DrawLine(p + d, p + d * 0.8f + Vector3.up * 0.12f);
             Gizmos.DrawLine(p + d, p + d * 0.8f - Vector3.up * 0.12f);
-            Collider2D active = IsInvulnerable ? terrainCollider : bodyCollider;
-            if (IsDashing && active)
-                Gizmos.DrawWireCube(active.bounds.center, active.bounds.size);
+            if (feet && soleHalfWidth > 0f)
+            {
+                Vector3 half = Vector3.right * soleHalfWidth;
+                Gizmos.DrawLine(feet.position - half, feet.position + half);
+            }
         }
     }
     // No Animator or second motion controller writes to this renderer.

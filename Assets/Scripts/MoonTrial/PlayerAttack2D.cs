@@ -6,9 +6,10 @@ namespace MoonTrial
     [DisallowMultipleComponent]
     public sealed class PlayerAttack2D : MonoBehaviour
     {
+        [Tooltip("重锤的基础定位点。棱镜使用各段独立的判定框。")]
         public Transform attackPoint;
         public LayerMask hitLayers = 1;
-        [Min(.01f)] public float radius = .78f;
+        [HideInInspector] public float radius = .78f; // 仅保留其他形态原有的调试圆。
         [Min(1)] public int damage = 25;
         [Min(0)] public float cooldown = .28f;
         [Min(0)] public float comboWindow = .22f;
@@ -64,6 +65,41 @@ namespace MoonTrial
         [Min(0)] public int vaultPause = 5;
         [Min(1)] public int vaultDamage = 64;
         [Min(.1f)] public float vaultRadius = 2.45f;
+
+        [System.Serializable]
+        public struct PrismHitbox
+        {
+            [Tooltip("以角色脚底为原点，X 向前、Y 向上，转身时自动镜像。")]
+            public Vector2 center;
+            [Tooltip("判定框的宽度和高度，单位与角色局部坐标一致。")]
+            public Vector2 size;
+
+            public PrismHitbox(float x, float y, float width, float height)
+            {
+                center = new Vector2(x, y);
+                size = new Vector2(width, height);
+            }
+        }
+
+        // 对齐 PrismFollow 的 A1/015、A2/021、A3/022。脚底为锚点，每单位 120 像素。
+        [Header("棱镜 · 三段普攻判定")]
+        public PrismHitbox prismA1 = new PrismHitbox(1.54f, 1.58f, 2.04f, 3.02f);
+        public PrismHitbox prismA2 = new PrismHitbox(1.83f, 1.16f, 2.64f, 1.84f);
+        public PrismHitbox prismA3 = new PrismHitbox(1.97f, 1.14f, 2.58f, 0.76f);
+        Bounds lastPrismHit;
+
+        Bounds PrismBounds(int step, int facing)
+        {
+            PrismHitbox box = step == 3 ? prismA3 : step == 2 ? prismA2 : prismA1;
+            var player = GetComponent<PlayerController2D>();
+            var visual = player && player.art ? player.art.transform : transform;
+            var scale = visual.lossyScale;
+            float sx = Mathf.Abs(scale.x), sy = Mathf.Abs(scale.y);
+            var center = visual.position + new Vector3(facing * box.center.x * sx, box.center.y * sy, 0f);
+            var size = new Vector3(Mathf.Abs(box.size.x) * sx, Mathf.Abs(box.size.y) * sy, 0f);
+            return new Bounds(center, size);
+        }
+
         float frozenFrame;
         static float Ramp(float frame,float first,float last) =>
             Mathf.SmoothStep(0,1,Mathf.InverseLerp(first,last,frame));
@@ -172,25 +208,14 @@ namespace MoonTrial
             var filter=new ContactFilter2D {useTriggers=true};
             filter.SetLayerMask(hitLayers);
             if(weapon==1){Shoot();return;}
-            float range=weapon==2?1.19f:radius;
-            Vector2 center=Center(Direction);
-            if(weapon==2 && Step==3){
-                // Match the contact point, 250 source pixels in front of the foot pivot.
-                var player=GetComponent<PlayerController2D>();
-                float unit=player && player.art ? Mathf.Abs(player.art.transform.lossyScale.x)/120f : 1f/120f;
-                center=(Vector2)transform.position+new Vector2(250*unit*Direction,30*unit);
-                range=vaultRadius*120*unit;
-            }
-            else if(weapon==2)center+=new Vector2((Step==2?.81f:.67f)*Direction,Step==2?.31f:.43f);
             var fx=GetComponent<GalleryFeedback>();
-            if(fx){
-                if(weapon==0)fx.Play("Facet"+Step);
-                else if(Step==3){
-                    fx.Play("Crush");
-                    fx.BurstAt(1,new Vector3(center.x,transform.position.y,transform.position.z),Direction);
-                }else fx.Play(Step==1?"Sweep":"Reverse");
+            if(weapon==0){
+                lastPrismHit = PrismBounds(Step, Direction);
+                if(fx)fx.Play("Facet"+Step);
+                gameObject.scene.GetPhysicsScene2D().OverlapBox(
+                    lastPrismHit.center, lastPrismHit.size, 0f, filter, hits);
             }
-            Physics2D.OverlapCircle(center,range,filter,hits);
+            else StrikeHammer(filter, fx);
             victims.Clear();
             foreach(var hit in hits)
             {
@@ -199,6 +224,26 @@ namespace MoonTrial
                 if(target!=null && victims.Add(target))
                     target.TakeDamage(weapon==2?(Step==3?vaultDamage:Step==2?reverseDamage:hammerDamage):damage,Vector2.right*Direction);
             }
+        }
+        void StrikeHammer(ContactFilter2D filter, GalleryFeedback fx)
+        {
+            float range=1.19f;
+            Vector2 center=Center(Direction);
+            if(Step==3){
+                // Match the contact point, 250 source pixels in front of the foot pivot.
+                var player=GetComponent<PlayerController2D>();
+                float unit=player && player.art ? Mathf.Abs(player.art.transform.lossyScale.x)/120f : 1f/120f;
+                center=(Vector2)transform.position+new Vector2(250*unit*Direction,30*unit);
+                range=vaultRadius*120*unit;
+            }
+            else center+=new Vector2((Step==2?.81f:.67f)*Direction,Step==2?.31f:.43f);
+            if(fx){
+                if(Step==3){
+                    fx.Play("Crush");
+                    fx.BurstAt(1,new Vector3(center.x,transform.position.y,transform.position.z),Direction);
+                }else fx.Play(Step==1?"Sweep":"Reverse");
+            }
+            Physics2D.OverlapCircle(center,range,filter,hits);
         }
         // Arrows have a world-space lifetime independent of the attack clock.
         sealed class Bolt
@@ -297,6 +342,17 @@ namespace MoonTrial
         {
             var player=GetComponent<PlayerController2D>();
             if(!player || !player.showDebug)return;
+            if(IsAttacking ? weapon==0 : player.UsingPrism){
+                if(Recovering)return;
+                // 黄框预览，红框短暂保留判定瞬间的世界位置，不延长伤害时间。
+                bool struck = IsAttacking && !pending;
+                if(struck && Frame(Time.timeAsDouble) > Hit[Step] + 4f)return;
+                Bounds box = struck ? lastPrismHit :
+                    PrismBounds(IsAttacking ? Step : 1, IsAttacking ? Direction : player.Facing);
+                Gizmos.color = struck ? Color.red : Color.yellow;
+                Gizmos.DrawWireCube(box.center, box.size);
+                return;
+            }
             Gizmos.color=IsAttacking?Color.red:Color.yellow;
             Gizmos.DrawWireSphere(Center(IsAttacking?Direction:player.Facing),radius);
         }

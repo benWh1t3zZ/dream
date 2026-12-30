@@ -1705,11 +1705,20 @@ MonoBehaviour:
     m_Bits: 1
   radius: 0.78
   damage: 25
-  duration: 0.32
-  hitDelay: 0.24
   cooldown: 0.28
   comboWindow: 0.22
   showCombo: 1
+  bowDamage: 14
+  hammerDamage: 39
+  boltRange: 10
+  heavyRange: 14
+  boltSpeed: 32
+  heavySpeed: 44
+  hammerSweepPause: 2
+  hammerSlamPause: 4
+  vaultPause: 5
+  vaultDamage: 64
+  vaultRadius: 2.45
 --- !u!114 &2142171639
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1740,12 +1749,14 @@ MonoBehaviour:
   coyoteTime: 0.1
   fallSpeedMultiplier: 1.2
   inputBufferTime: 0.12
-  dashDistance: 2.5
   dashInvincibleFrames: 15
-  dashDuration: 0.48
   dashCooldown: 0.325
   allowAirDash: 1
   showDebug: 1
+  startingForm: 0
+  prismOrbit: 1
+  orbitDelay: 3
+  orbitPeriod: 3.8
 --- !u!70 &2142171640
 CapsuleCollider2D:
   m_ObjectHideFlags: 0

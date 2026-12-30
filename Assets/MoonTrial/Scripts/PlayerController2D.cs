@@ -37,8 +37,40 @@ namespace MoonTrial
         [Min(0)] public float dashCooldown = 0.325f;
         public bool allowAirDash = true;
         public bool showDebug = true;
-
-        // 保留旧版编辑器工具依赖的常量。
+        [Header("1 棱镜  2 弓  3 重锤")]
+        public int startingForm;
+        [Header("梦境棱镜 · 跟随")]
+        public bool prismOrbit=true;
+        [Min(0)] public float orbitDelay=3f;
+        [Min(.8f)] public float orbitPeriod=3.8f;
+        int form;
+        string Weapon => form==1?"Bow":form==2?"Hammer":"";
+        static readonly string[] Forms={"Prism","Bow","Hammer"};
+        int targetForm=-1;
+        double changeTime;
+        string transition;
+        bool runningChange;
+        int gaitStart;
+        float changeRate;
+        float ChangeFrame(double now)=>Mathf.Max(0,(float)((now-changeTime)*changeRate));
+        public bool ChangingForm => targetForm>=0;
+        void SelectForm(int n){
+            if(dead||IsAttacking||IsDashing||ChangingForm||view==null||!IsGrounded||form==n)return;
+            transition=Forms[form]+"To"+Forms[n];
+            targetForm=n;changeTime=Time.timeAsDouble;
+            runningChange=axis!=0 && n==(form+1)%3;
+            if(runningChange){
+                gaitStart=(7*Mathf.RoundToInt(view.RunPhase(changeTime)/7f))%42;
+                transition="Run"+transition+"_"+gaitStart;
+                changeRate=60*Mathf.Clamp(RunRate,.7f,2.2f);
+                Face(axis);
+            } else changeRate=90;
+            ClearKeyPresses();bufferedAction=ActionInput.None;
+        }
+        void CompleteForm(double now){
+            form=targetForm;targetForm=-1;view.Weapon=Weapon;
+            view.Play(axis!=0?"Run":"Idle",now,runningChange && axis!=0?gaitStart+42:0,axis!=0?RunRate:1);
+        }
         public const string Speed = "Speed", Ground = "IsGrounded";
         public const string Vertical = "VerticalVelocity", Jump = "Jump";
         public const string Dash = "IsDashing", Attack = "IsAttacking";
@@ -101,6 +133,8 @@ namespace MoonTrial
                 enabled = false;
             }
             view = new PrismPlayback(art);
+            view.Prepare();
+            form=Mathf.Clamp(startingForm,0,2);view.Weapon=Weapon;
             if(!view.Ready){enabled=false;return;}
             if(animator) animator.enabled=false;
             body.collisionDetectionMode=CollisionDetectionMode2D.Continuous;
@@ -114,9 +148,14 @@ namespace MoonTrial
 #if ENABLE_LEGACY_INPUT_MANAGER
             axis = (Input.GetKey(GameControls.Right) ? 1 : 0) - (Input.GetKey(GameControls.Left) ? 1 : 0);
             VerticalInput = (Input.GetKey(GameControls.Up) ? 1 : 0) - (Input.GetKey(GameControls.Down) ? 1 : 0);
+            UpdateExit();
+            if(Input.GetKeyDown(KeyCode.R))SelectForm((form+1)%3);
+            else if(Input.GetKeyDown(KeyCode.Alpha1))SelectForm(0);
+            else if(Input.GetKeyDown(KeyCode.Alpha2))SelectForm(1);
+            else if(Input.GetKeyDown(KeyCode.Alpha3))SelectForm(2);
             bool jump = Input.GetKeyDown(GameControls.Jump);
             bool dash = Input.GetKeyDown(GameControls.Dash);
-            bool strike = Input.GetKeyDown(GameControls.Attack);
+            bool strike = IsGrounded && Input.GetKeyDown(GameControls.Attack);
             if (!jump && !dash && !strike) return;
 
             // 仅在新按下时覆盖上一次输入。长按不会反复续期。
@@ -220,18 +259,29 @@ namespace MoonTrial
 
         PrismPlayback view;
         bool air,runExit,second,dead,interrupted;
-        float DashEnd => air?21:(runExit?36:48)-(interrupted?8:0);
+        // Commit the running exit on late direction input. Keep the attack skip offset.
+        internal static bool MovingExit(bool launchedMoving, int input, bool airborne)
+        {
+            return !airborne && (launchedMoving || input != 0);
+        }
+        void UpdateExit()
+        {
+            if (!IsDashing || air || runExit || !MovingExit(false,axis,air)) return;
+            runExit=true;
+            dashReady=System.Math.Min(dashReady,dashStart+DashEnd/60.0+dashCooldown);
+        }
+        float DashEnd => air?21:interrupted?20:26;
         double dashStart,deathStart;
         float savedY;
         float Units => Mathf.Abs(art.transform.lossyScale.x)/120f;
-        float RunRate => Mathf.Max(.1f,moveSpeed/Mathf.Max(.01f,390*Units));
+        float RunRate => Mathf.Max(.1f,moveSpeed/Mathf.Max(.01f,(form==2?335.4f:390)*Units));
         public bool IsDead => dead;
         public bool DeathFinished => dead && Time.timeAsDouble-deathStart>=6;
         [ContextMenu("Prism/Preview Death")]
         public void Die()
         {
             if(!Application.isPlaying || dead || view==null)return;
-            dead=true;deathStart=Time.timeAsDouble;
+            targetForm=-1;dead=true;deathStart=Time.timeAsDouble;
             if(attack)attack.Cancel();
             IsDashing=false;RestoreDashGravity();SetInvulnerable(false);
             ClearKeyPresses();bufferedAction=ActionInput.None;axis=0;normalX=0;
@@ -251,7 +301,7 @@ namespace MoonTrial
             runExit=axis!=0;
             if(air)airDashUsed=true;
             interrupted=IsAttacking;
-            if(interrupted || air)view.Snapshot(now,air);
+            view.Snapshot(now,air);
             if(attack)attack.Cancel();
             Face(axis);
             view.SyncFx();
@@ -263,7 +313,7 @@ namespace MoonTrial
         }
         float Travel(float f)
         {
-            float d=Mathf.SmoothStep(0,468,Mathf.InverseLerp(!air&&interrupted?0:8,!air&&interrupted?13:21,f))*Units;
+            float d=Mathf.SmoothStep(0,468,Mathf.InverseLerp(air?8:0,air?21:interrupted?14:20,f))*Units;
             if(!air&&runExit)d+=moveSpeed*Mathf.Clamp(f,0,DashEnd)/60;
             return d;
         }
@@ -307,13 +357,37 @@ namespace MoonTrial
             bool before=IsGrounded;
             UpdateJumpBudget(v.y,now);
             if(!before && IsGrounded)landPending=true;
+            if(ChangingForm){
+                if(!IsGrounded||dashKey||jumpKey){targetForm=-1;}
+                else if(ChangeFrame(now)>=(runningChange?42:72))CompleteForm(now);
+                else if(runningChange && axis==0){
+                    float progress=ChangeFrame(now)/42f;
+                    transition=Forms[form]+"To"+Forms[targetForm];
+                    runningChange=false;changeTime=now-progress*.8;changeRate=90;
+                    normalX=v.x=0;Velocity=v;ClearKeyPresses();return;
+                }
+                else{
+                    if(runningChange)Face(axis);
+                    normalX=runningChange?axis*moveSpeed:0;v.x=normalX;Velocity=v;ClearKeyPresses();bufferedAction=ActionInput.None;return;
+                }
+            }
+            UpdateExit();
             if(IsDashing && (now-dashStart)*60+.0001 >=DashEnd)
             {
                 IsDashing=false; SetInvulnerable(false);
                 if(air){RestoreDashGravity();v.y=savedY;}
-                else view.Play(runExit?"Run":"Idle",now,runExit?36:0,runExit?RunRate:1);
+                if(IsGrounded && axis!=0){
+                    landPending=false;
+                    view.Play("Run",now,air?0:36,RunRate);
+                }
+                else if(!air) view.Play("Idle",now,form==0?0:26);
             }
             ReadActionBuffer(now);
+            if(!IsGrounded){
+                attackKey=false;
+                if(bufferedAction==ActionInput.Attack)bufferedAction=ActionInput.None;
+                if(IsAttacking)attack.Cancel();
+            }
             // A dodge requested on the damage tick is processed before the hit.
             if(!IsDashing && dashKey && now+.00001>=dashReady && (IsGrounded || (allowAirDash && !airDashUsed)))
                 StartDash(now);
@@ -329,7 +403,7 @@ namespace MoonTrial
             if(held){
                 attack.Tick(now,axis,IsGrounded,attackKey);
                 if(attackKey)bufferedAction=ActionInput.None;
-                if(!IsAttacking) view.Play(attack.IntoRun?"Run":"Idle",now,attack.IntoRun?1:attack.IdleResume,attack.IntoRun?RunRate:1);
+                if(!IsAttacking) view.Play(attack.IntoRun?"Run":"Idle",now,attack.IntoRun?attack.RunStart:attack.IdleResume,attack.IntoRun?RunRate:1);
             }
             if(!IsAttacking){
                 Face(axis);
@@ -341,14 +415,14 @@ namespace MoonTrial
                     v.y=jumpSpeed; view.Play(second?"DoubleJump":"Jump",now,second?0:14);
                     bufferedAction=ActionInput.None;
                 }
-                else if(!held && attackKey && attack && attack.isActiveAndEnabled){
-                    attack.TryStart(now,Facing);
+                else if(IsGrounded && !held && attackKey && attack && attack.isActiveAndEnabled){
+                    attack.Configure(form,false);attack.TryStart(now,Facing);
                     if(IsAttacking)bufferedAction=ActionInput.None;
                 }
             }
             if(IsAttacking){
                 Face(attack.Direction);
-                v.x=attack.HorizontalSpeed(now,dt,Units);
+                v.x=attack.LandStride ? axis*moveSpeed*Mathf.SmoothStep(.28f,1,attack.Frame(now)/8f) : attack.HorizontalSpeed(now,dt,Units);
             }
             else v.x=normalX;
             if(!IsGrounded && v.y<=0){
@@ -363,13 +437,23 @@ namespace MoonTrial
         {
             if(view==null || !view.Ready)return;
             double now=Time.timeAsDouble;
+            view.UpdateOrbit(now,prismOrbit && form==0 && !dead && !ChangingForm,IsAttacking,IsDashing,IsGrounded,Velocity.x,Velocity.y,Units,orbitDelay,orbitPeriod);
             view.Effects(now);
+            if(ChangingForm){view.Show(transition,ChangeFrame(now));return;}
             if(dead){view.Show("Death",view.Elapsed(now));return;}
             if(IsDashing){
                 float f=(float)((now-dashStart)*60);
+                if(air && form!=0 && f>=10){
+                    view.Show(Weapon+"AirPose",(f-10)%60);
+                }
                 if(!air){
-                    int i=Mathf.Max(0,(int)f)+(interrupted?8:0);
-                    view.Show(interrupted && i<16?"AirDodgeFX":runExit?"DodgeRun":"Dodge",i);
+                    float transit=interrupted?14f:20f;
+                    float u=interrupted?8+f*13/14:f*21/20;
+                    if(f>transit)u=21+(f-transit)*(runExit?15:6)/6;
+                    int i=Mathf.Max(0,(int)u);
+                    if(runExit && i>=36) view.Show("Run",36+(i-36)%132);
+                    else if(form!=0) view.Show(Weapon+(runExit?"DodgeRun":"Dodge"),i);
+                    else view.Show(interrupted && i<16?"AirDodgeFX":runExit?"DodgeRun":"Dodge",i);
                 }
                 return;
             }
@@ -380,7 +464,7 @@ namespace MoonTrial
         }
         void OnDisable()
         {
-            if(view!=null && art)view.Clear();
+            targetForm=-1;if(view!=null && art)view.Clear();
             if(attack)attack.Cancel();
             RestoreDashGravity();
             SetInvulnerable(false);
@@ -395,10 +479,10 @@ namespace MoonTrial
 
         void OnGUI()
         {
-            if (!showDebug) return;
-            GUI.Box(new Rect(12, 12, 380, 52),
+            if (!showDebug || view==null) return;
+            GUI.Box(new Rect(12, 12, 510, 68),
                 $"Ground {IsGrounded}   Ground jump {(GroundJumpAvailable ? 1 : 0)}   Air jump {(AirJumpAvailable ? 1 : 0)}   Vertical {VerticalInput}\n" +
-                $"Dash {IsDashing}   Invincible {IsInvulnerable}   Attack {IsAttacking}   Facing {Facing}");
+                $"Dash {IsDashing}   Invincible {IsInvulnerable}   Attack {IsAttacking}   Facing {Facing}\n2.7.1   {Forms[form]}   Orbit {view.OrbitInfo}   R switch");
         }
 
         void OnDrawGizmos()
@@ -430,6 +514,7 @@ namespace MoonTrial
         double start;
         float rate=1;
         public bool Ready=true;
+        public string Weapon="";
         public bool Dead => state=="Death";
         public PrismPlayback(SpriteRenderer sr)
         {
@@ -463,10 +548,86 @@ namespace MoonTrial
             r.sortingOrder=art.sortingOrder+(moving?1:-1);
             return r;
         }
+        // Local offsets are expressed in source pixels at 120 PPU.
+        readonly System.Collections.Generic.Dictionary<string,Sprite[]> free =
+            new System.Collections.Generic.Dictionary<string,Sprite[]>();
+        SpriteRenderer satellite;
+        Sprite[] cores;
+        double since=-1,lastTime=-1,launch=-1,phase;
+        float lagX,lagY,handSide;
+        bool orbit;
+        internal string OrbitInfo => cores==null?"missing Core":orbit?"orbit":since<0?"off":((float)(Time.timeAsDouble-since)).ToString("F1")+"s";
+        public float RunPhase(double now)=>state=="Run"?Elapsed(now)%42:0;
+        internal void Prepare(){
+            LoadOrbit();
+            Cache("HammerReverse");Cache("HammerReverseExit");
+            foreach(string n in new[]{"PrismToBow","BowToHammer","HammerToPrism"})
+                for(int k=0;k<42;k+=7)Cache("Run"+n+"_"+k);
+            foreach(string key in new[]{"Bow","Hammer"}){
+                foreach(string suffix in new[]{"Idle","Run","Dodge","DodgeRun","AirPose"})Cache(key+suffix);
+                for(int i=1;i<=(key=="Bow"?5:2);i++){Cache(key+"A"+i);Cache(key+"Exit"+i);}
+            }
+            foreach(string n in new[]{"PrismToBow","BowToHammer","HammerToPrism","BowToPrism","HammerToBow","PrismToHammer"})Cache(n);
+        }
+        void Cache(string key){
+            var frames=Resources.LoadAll<Sprite>("PrismCombat/"+key);ArraySort(frames);
+            if(frames.Length==0){Debug.LogError("Missing PrismCombat/"+key);return;}
+            bank[key]=frames;
+        }
+        internal void LoadOrbit(){
+            cores=Resources.LoadAll<Sprite>("DreamOrbit/Core");ArraySort(cores);
+            if(cores.Length==0){cores=null;Debug.LogWarning("DreamOrbit missing. Using original frames.");return;}
+            foreach(var pair in bank){
+                string key=pair.Key;
+                bool stop=key.StartsWith("Stop_");
+                if(!stop && key!="Idle" && key!="Jump" && key!="DoubleJump" && key!="FallToRun" && key!="SecondToRun")continue;
+                var sprites=Resources.LoadAll<Sprite>("DreamOrbit/"+key);ArraySort(sprites);
+                if(sprites.Length!=(stop?20:pair.Value.Length)){Debug.LogError("DreamOrbit missing frames for "+key);continue;}
+                free[key]=sprites;
+            }
+        }
+        internal void UpdateOrbit(double now,bool allowed,bool attacking,bool dash,bool ground,float vx,float vy,float units,float delay,float period){
+            double dt=lastTime<0?0:System.Math.Max(0,System.Math.Min(.1,now-lastTime));
+            lastTime=now;
+            if(!allowed||attacking||cores==null){
+                since=-1;launch=-1;orbit=false;
+                if(satellite)satellite.enabled=false;
+                return;
+            }
+            if(since<0)since=now;
+            if(dash){
+                orbit=false;launch=-1;
+                if(satellite)satellite.enabled=false;
+                return;
+            }
+            if(launch<0){
+                if(now-since<delay)return;
+                launch=now;phase=0;lagX=lagY=0;handSide=art.flipX?1:-1;
+                if(!satellite)satellite=Copy("Dream Prism",true);
+            }
+            orbit=true;
+            float t=Mathf.SmoothStep(0,1,(float)((now-launch)/.52));
+            phase+=dt*6.283185307179586/Mathf.Max(.8f,period);
+            float c=(float)System.Math.Cos(phase),s=(float)System.Math.Sin(phase);
+            float k=(float)(1-System.Math.Exp(-dt*8));
+            float px=Mathf.Max(.0001f,units);
+            lagX+=(Mathf.Clamp(-vx*.086f/px,-76,76)-lagX)*k;
+            lagY+=(Mathf.Clamp(-vy*.026f/px,-26,26)-lagY)*k;
+            float x=handSide*74*(1-t)+(handSide*122*c+lagX)*t;
+            float y=161*(1-t)+(157-49*s+19*c+15*s*c+lagY)*t;
+            float scale=(.86f+.18f*s+.07f*c)*t+.82f*(1-t);
+            satellite.enabled=true;satellite.flipX=satellite.flipY=false;
+            satellite.transform.localPosition=new Vector3(x/120,y/120,0);
+            satellite.transform.localScale=new Vector3(scale,scale,1);
+            satellite.sortingOrder=art.sortingOrder+(s<0?-1:1);
+            satellite.sprite=cores[(int)((now-launch)*60)%cores.Length];
+        }
         public void Clear()
         {
             if(echo)Object.Destroy(echo.gameObject);
             if(fx)Object.Destroy(fx.gameObject);
+            if(satellite)Object.Destroy(satellite.gameObject);
+            satellite=null;orbit=false;since=lastTime=launch=-1;
             echo=fx=null;fxStart=-100;art.color=original;state=null;
         }
         public void SyncFx(){if(fx)fx.flipX=art.flipX;}
@@ -482,7 +643,22 @@ namespace MoonTrial
             state=name;rate=speed;start=now-offset/(60*rate);
         }
         public void Show(string name,float u){
-            var a=bank[name];
+            if(Weapon!=""){
+                if(name=="Idle"||name=="Run")name=Weapon+name;
+                else if(name=="Jump"||name=="DoubleJump"||name=="FallToRun"||name=="SecondToRun"){
+                    name=Weapon+"AirPose";u=(float)((Time.timeAsDouble*60)%60);
+                }
+            }
+            Sprite[] a;
+            if(orbit && Weapon=="" && free.TryGetValue(name,out a)){
+                int index=(int)u-(name.StartsWith("Stop_")?19:0);
+                if(index>=0){art.sprite=a[Mathf.Clamp(index,0,a.Length-1)];return;}
+            }
+            if(!bank.TryGetValue(name,out a)){
+                a=Resources.LoadAll<Sprite>("PrismCombat/"+name);ArraySort(a);
+                if(a.Length==0){Debug.LogError("Missing PrismCombat/"+name);return;}
+                bank[name]=a;
+            }
             art.sprite=a[Mathf.Clamp((int)u,0,a.Length-1)];
         }
         public float Elapsed(double now)=>Mathf.Max(0,(float)((now-start)*60*rate));
@@ -518,12 +694,13 @@ namespace MoonTrial
             }
             if(landed){
                 if(moving)Play("Run",now,0,runRate);
-                else Play(second?"DoubleJump":"Jump",now,second?51:62);
+                else if(Weapon!="")Play("Idle",now);else Play(second?"DoubleJump":"Jump",now,second?51:62);
             }
             if(moving){
                 if(state!="Run")Play("Run",now,0,runRate);
                 Show("Run",Elapsed(now)%168);return;
             }
+            if(Weapon!="" && (state=="Run"||(state!=null&&state.StartsWith("Stop_")))){Play("Idle",now);}
             if(state=="Run"){
                 int k=(Mathf.RoundToInt((Elapsed(now)%168)/21f)*21)%168;
                 Play("Stop_"+(k==0?168:k).ToString("D3"),now);

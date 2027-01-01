@@ -1,0 +1,1698 @@
+fileFormatVersion: 2
+guid: 2e904129394432349a5bb2cf32d6b6e5
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bridge_0813
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 717
+        width: 119
+        height: 189
+      alignment: 9
+      pivot: {x: 0.7352941, y: 0.6179437}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 963a0c2a8803ced47aa551b8b39ede54
+      internalID: 1126568253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0814
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 717
+        width: 118
+        height: 189
+      alignment: 9
+      pivot: {x: 0.7383966, y: 0.6187674}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23453fee47eb69e4e96af251b422b56b
+      internalID: 1315495507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0804
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 718
+        width: 120
+        height: 188
+      alignment: 9
+      pivot: {x: 0.7291667, y: 0.6185399}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0064ce18fa58b34ca97f126844eb4cb
+      internalID: 310985806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0805
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 718
+        width: 120
+        height: 188
+      alignment: 9
+      pivot: {x: 0.7261411, y: 0.6192423}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 798b3c17c35b76e409adc67285ebb97e
+      internalID: -384827097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0806
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 718
+        width: 120
+        height: 188
+      alignment: 9
+      pivot: {x: 0.7261411, y: 0.6182654}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cf2dfdcc246987468f78fab33bfac68
+      internalID: -644938751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0807
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 718
+        width: 120
+        height: 188
+      alignment: 9
+      pivot: {x: 0.7261411, y: 0.6188945}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d51d73c300fc6764cbd1f7078fac8c3a
+      internalID: -1197663875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0812
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 718
+        width: 120
+        height: 188
+      alignment: 9
+      pivot: {x: 0.7322176, y: 0.6189015}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eb0b97fbcb2ca248b3bb9fb6eafe233
+      internalID: 2132365927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0499
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 720
+        width: 164
+        height: 186
+      alignment: 9
+      pivot: {x: 0.8618765, y: 0.3865188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b899cd288a1a2f741b275a5ee7c27796
+      internalID: 613587004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0928
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 720
+        width: 116
+        height: 186
+      alignment: 9
+      pivot: {x: 0.2433201, y: 0.5042914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 416e626370b7d5a45992e2bddb76b1a2
+      internalID: -1008313545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1008
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 720
+        width: 129
+        height: 186
+      alignment: 9
+      pivot: {x: 0.2441397, y: 0.5024274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94450adb0d374ec45b25e425f259dae4
+      internalID: 1946073515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1100
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 720
+        width: 276
+        height: 186
+      alignment: 9
+      pivot: {x: 0.3633306, y: 0.4122991}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 861d69c1ede0e5d4fabf396fd341b2b7
+      internalID: -859339072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0503
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 722
+        width: 216
+        height: 184
+      alignment: 9
+      pivot: {x: 0.854558, y: 0.3225164}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8ed892b77ce84744985f966cae7068b
+      internalID: -424410483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0961
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 722
+        width: 102
+        height: 184
+      alignment: 9
+      pivot: {x: 0.2647059, y: 0.4552195}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a33ab6e681c324489a77eddf0d10b37
+      internalID: 1807351852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0981
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 722
+        width: 120
+        height: 184
+      alignment: 9
+      pivot: {x: 0.2381845, y: 0.4182535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0767443db9769b14195f6a9870114374
+      internalID: 93478433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1079
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 529
+        width: 102
+        height: 184
+      alignment: 9
+      pivot: {x: 0.274465, y: 0.5013624}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f628616d6a35a24ca61f68ce2e33d1a
+      internalID: 1313170100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1098
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 529
+        width: 280
+        height: 184
+      alignment: 9
+      pivot: {x: 0.3620546, y: 0.4045231}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5055982b81f42ad498f489070dda3109
+      internalID: -1436411060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1099
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 529
+        width: 279
+        height: 184
+      alignment: 9
+      pivot: {x: 0.3577838, y: 0.4076003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7106118341c0fe44e9817b367cd3660b
+      internalID: -632856946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1093
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 530
+        width: 280
+        height: 183
+      alignment: 9
+      pivot: {x: 0.3640891, y: 0.3989925}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 617cdb8da47d4964dbaacdb38467ddc2
+      internalID: -357167507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1097
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 530
+        width: 280
+        height: 183
+      alignment: 9
+      pivot: {x: 0.3614516, y: 0.4013713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8ee7fed4329b6f42b27c83063a1bdc5
+      internalID: 1327618041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1083
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 531
+        width: 114
+        height: 182
+      alignment: 9
+      pivot: {x: 0.2462182, y: 0.5042685}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 923cfbafa33271c44837e8b6796acb10
+      internalID: -593359956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1094
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 531
+        width: 280
+        height: 182
+      alignment: 9
+      pivot: {x: 0.3623216, y: 0.4001915}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc419c6847a6e764b9e8fbc052355967
+      internalID: 1982790389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1096
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 531
+        width: 282
+        height: 182
+      alignment: 9
+      pivot: {x: 0.3670213, y: 0.4010989}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d73f37bdc91dd934dbf292b46e25d795
+      internalID: 1439216746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1095
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 344
+        width: 282
+        height: 181
+      alignment: 9
+      pivot: {x: 0.3673977, y: 0.4005525}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08b74d8cf83a52948b3041358d7432e2
+      internalID: 151033063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0265
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 345
+        width: 95
+        height: 180
+      alignment: 9
+      pivot: {x: 0.7977488, y: 0.5022151}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d24883287a7f3a4494073598ae59799
+      internalID: -398638589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0939
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 345
+        width: 138
+        height: 180
+      alignment: 9
+      pivot: {x: 0.7126991, y: 0.6575185}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98a91d1faa955db4ebf192e159d48b37
+      internalID: -291000932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1007
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 345
+        width: 130
+        height: 180
+      alignment: 9
+      pivot: {x: 0.2262505, y: 0.5571167}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 568d4f6a0aa18354f89ab1033e9b4fdd
+      internalID: -548294407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0937
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 347
+        width: 125
+        height: 178
+      alignment: 9
+      pivot: {x: 0.7934993, y: 0.6238513}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3451571cc1e7ec74cb6a29f0a3a1d77d
+      internalID: 986162717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1080
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 347
+        width: 105
+        height: 178
+      alignment: 9
+      pivot: {x: 0.2672497, y: 0.5020519}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 563c169064111a34c80d3c16dc3977cb
+      internalID: 172951558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0500
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 348
+        width: 182
+        height: 177
+      alignment: 9
+      pivot: {x: 0.8771398, y: 0.3406996}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c853d33df627c4438f2aeac642ca730
+      internalID: -1346879675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0962
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 348
+        width: 105
+        height: 177
+      alignment: 9
+      pivot: {x: 0.2571429, y: 0.4479161}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbea587ee959f784fbc4861f0bafeb27
+      internalID: -2077890012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1081
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 349
+        width: 107
+        height: 176
+      alignment: 9
+      pivot: {x: 0.2663551, y: 0.5013355}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30dfd6f7cf5560145b924b974dd67c62
+      internalID: -910533002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1082
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 349
+        width: 109
+        height: 176
+      alignment: 9
+      pivot: {x: 0.2591192, y: 0.5029495}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55b978a1ee5df34418f90232ea90c49b
+      internalID: 1264086308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0251
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 351
+        width: 98
+        height: 174
+      alignment: 9
+      pivot: {x: 0.7924319, y: 0.5014024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3bd66fbc89c6604180669e949727a39
+      internalID: -1906167597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0502
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 351
+        width: 206
+        height: 174
+      alignment: 9
+      pivot: {x: 0.8709064, y: 0.303403}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e35d3950e3ce2e44a91e7ef857b1b36
+      internalID: -1037869428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0501
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 353
+        width: 194
+        height: 172
+      alignment: 9
+      pivot: {x: 0.883961, y: 0.3119455}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3ca0ccf79d67274db3800c36e44660b
+      internalID: -962608858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0980
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 168
+        width: 118
+        height: 172
+      alignment: 9
+      pivot: {x: 0.2340747, y: 0.4265402}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d09fef531ddb2404781412bf089cee84
+      internalID: -1975752557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0264
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 170
+        width: 99
+        height: 170
+      alignment: 9
+      pivot: {x: 0.8000741, y: 0.5006061}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c87b88b439a501e4e8692006d115eb67
+      internalID: 2015238516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0963
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 170
+        width: 108
+        height: 170
+      alignment: 9
+      pivot: {x: 0.2534562, y: 0.4403177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e47b2a395ae0ab644b3193fbe7edbdaf
+      internalID: 1855875289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0938
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 172
+        width: 136
+        height: 168
+      alignment: 9
+      pivot: {x: 0.7809765, y: 0.6901521}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 644c8670a66545043b4aa0226aef3a59
+      internalID: -249379363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0252
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 174
+        width: 102
+        height: 166
+      alignment: 9
+      pivot: {x: 0.8001843, y: 0.5013945}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91bd049948c450140ac7f286c55f7605
+      internalID: 1180598101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0263
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 174
+        width: 101
+        height: 166
+      alignment: 9
+      pivot: {x: 0.8006139, y: 0.5016438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92d6e3efbd59e0b4689537c62d30dfa5
+      internalID: -370018718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0964
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 174
+        width: 110
+        height: 166
+      alignment: 9
+      pivot: {x: 0.2488688, y: 0.4375829}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1482c03d64187a44a9fa3a4cc7b98f0
+      internalID: -1875457510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0262
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 175
+        width: 102
+        height: 165
+      alignment: 9
+      pivot: {x: 0.8034165, y: 0.5022855}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b39642cc57ae22348aecfacc1709582e
+      internalID: 67859539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0255
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 176
+        width: 103
+        height: 164
+      alignment: 9
+      pivot: {x: 0.8035856, y: 0.5008388}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 114be9097bdcd714d8a96aa7e2c579c0
+      internalID: -1682499827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0256
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 176
+        width: 103
+        height: 164
+      alignment: 9
+      pivot: {x: 0.8016834, y: 0.5020662}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2af5baa061bf0be4bae8e91c4999bb7a
+      internalID: -1060687681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0257
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 176
+        width: 103
+        height: 164
+      alignment: 9
+      pivot: {x: 0.8008956, y: 0.5017205}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 860392a2cb35326419a953c5c15497d4
+      internalID: 1002452205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0258
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 176
+        width: 102
+        height: 164
+      alignment: 9
+      pivot: {x: 0.8032712, y: 0.5013243}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3ef180bd37c13541ada375388117cfe
+      internalID: 1601415460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0259
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 176
+        width: 102
+        height: 164
+      alignment: 9
+      pivot: {x: 0.8040974, y: 0.5008782}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0468aadab9b674b48bae01a161410b59
+      internalID: 667970413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0260
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 176
+        width: 102
+        height: 164
+      alignment: 9
+      pivot: {x: 0.8046432, y: 0.5019136}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7866bd2e4ae112f4183e014350fc28cd
+      internalID: -1602152113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0261
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 176
+        width: 102
+        height: 164
+      alignment: 9
+      pivot: {x: 0.8061896, y: 0.5013607}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe00f116b3be49f4592a1efe77bf04c9
+      internalID: 2028295358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0253
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 178
+        width: 104
+        height: 162
+      alignment: 9
+      pivot: {x: 0.8018372, y: 0.5012812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a920a0e58b2002e4588734ad3c867a0c
+      internalID: 294339832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0254
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 178
+        width: 104
+        height: 162
+      alignment: 9
+      pivot: {x: 0.804597, y: 0.501089}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bef02cde0f8c70246a5ed3bb0d03b7f9
+      internalID: -2008701215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0965
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 178
+        width: 111
+        height: 162
+      alignment: 9
+      pivot: {x: 0.2477477, y: 0.4389332}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4906e38f00fbf7e489ff33e0883d1cf4
+      internalID: -430308684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0966
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 4
+        width: 110
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2443439, y: 0.4376322}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bedabeafd236465478b594e956752587
+      internalID: 1414020828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0979
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 4
+        width: 118
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2264649, y: 0.4345034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f648415a8da0afa4cbde47e2cb665478
+      internalID: 1744120731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0967
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 7
+        width: 111
+        height: 157
+      alignment: 9
+      pivot: {x: 0.2432432, y: 0.4385677}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc3a8091b3ae8b449bb950dffa72348d
+      internalID: -1537031486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0968
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 10
+        width: 112
+        height: 154
+      alignment: 9
+      pivot: {x: 0.2366071, y: 0.4400854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 088a34502846b664295c944c129587d4
+      internalID: -153785399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0969
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 11
+        width: 108
+        height: 153
+      alignment: 9
+      pivot: {x: 0.2418605, y: 0.4393765}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63a1df8576f5f9b41b57bc4445e2ef3a
+      internalID: 176616944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0970
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 12
+        width: 109
+        height: 152
+      alignment: 9
+      pivot: {x: 0.233945, y: 0.4393235}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec991ea8cb570574fb4909611fd53b00
+      internalID: -1038491736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0978
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 12
+        width: 110
+        height: 152
+      alignment: 9
+      pivot: {x: 0.237259, y: 0.43878}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9cacd63358742244912b80ae702d87a
+      internalID: -998895489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0971
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 13
+        width: 104
+        height: 151
+      alignment: 9
+      pivot: {x: 0.2392344, y: 0.4403974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c654dc4fbc1d1f409b553c4eba65e89
+      internalID: -739583175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0973
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 13
+        width: 108
+        height: 151
+      alignment: 9
+      pivot: {x: 0.2211982, y: 0.4370861}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae4c1f5dacbf5874891f029379dbf7f3
+      internalID: 1779124423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0974
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 13
+        width: 110
+        height: 151
+      alignment: 9
+      pivot: {x: 0.2100457, y: 0.4370861}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3d9c62285897264f9d522d38bc51262
+      internalID: -845443192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0972
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 14
+        width: 108
+        height: 150
+      alignment: 9
+      pivot: {x: 0.227907, y: 0.4385382}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27cacc24fa1dbf6458b14c0c2dcdc523
+      internalID: -385625850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0975
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 14
+        width: 106
+        height: 150
+      alignment: 9
+      pivot: {x: 0.2206573, y: 0.4366667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4ee1160eae08b3428d3674d07e29162
+      internalID: 418618050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0976
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 14
+        width: 106
+        height: 150
+      alignment: 9
+      pivot: {x: 0.2302168, y: 0.4365664}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e265923d13e3554699327cd21b879a8
+      internalID: 25786901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_0977
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 14
+        width: 112
+        height: 150
+      alignment: 9
+      pivot: {x: 0.2216515, y: 0.4381936}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c49a3c4dd83d6d40b56caedd668b990
+      internalID: -1891176948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1177
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 16
+        width: 98
+        height: 148
+      alignment: 9
+      pivot: {x: 0.4806649, y: 0.7668614}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f10b0233e9318e4d8c9f69844669941
+      internalID: -790318493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1178
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 160
+        width: 4
+        height: 4
+      alignment: 9
+      pivot: {x: 0.4420654, y: 0.5981934}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f714445b7e35b4e4887267c4f1e2a62a
+      internalID: -372035325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1179
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 160
+        width: 4
+        height: 4
+      alignment: 9
+      pivot: {x: 0.4420654, y: 0.5981934}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05b263b7a6295a44db30ac024561f1fc
+      internalID: -1363108713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1180
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 160
+        width: 4
+        height: 4
+      alignment: 9
+      pivot: {x: 0.4420654, y: 0.5981934}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97b69fb1c6bd5f142851879c1afbe931
+      internalID: -789414422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bridge_1181
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 160
+        width: 4
+        height: 4
+      alignment: 9
+      pivot: {x: 0.4420654, y: 0.5981934}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bb9db57da8e0e148a1476919acc4a42
+      internalID: 140159089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      bridge_0251: -1906167597
+      bridge_0252: 1180598101
+      bridge_0253: 294339832
+      bridge_0254: -2008701215
+      bridge_0255: -1682499827
+      bridge_0256: -1060687681
+      bridge_0257: 1002452205
+      bridge_0258: 1601415460
+      bridge_0259: 667970413
+      bridge_0260: -1602152113
+      bridge_0261: 2028295358
+      bridge_0262: 67859539
+      bridge_0263: -370018718
+      bridge_0264: 2015238516
+      bridge_0265: -398638589
+      bridge_0499: 613587004
+      bridge_0500: -1346879675
+      bridge_0501: -962608858
+      bridge_0502: -1037869428
+      bridge_0503: -424410483
+      bridge_0804: 310985806
+      bridge_0805: -384827097
+      bridge_0806: -644938751
+      bridge_0807: -1197663875
+      bridge_0812: 2132365927
+      bridge_0813: 1126568253
+      bridge_0814: 1315495507
+      bridge_0928: -1008313545
+      bridge_0937: 986162717
+      bridge_0938: -249379363
+      bridge_0939: -291000932
+      bridge_0961: 1807351852
+      bridge_0962: -2077890012
+      bridge_0963: 1855875289
+      bridge_0964: -1875457510
+      bridge_0965: -430308684
+      bridge_0966: 1414020828
+      bridge_0967: -1537031486
+      bridge_0968: -153785399
+      bridge_0969: 176616944
+      bridge_0970: -1038491736
+      bridge_0971: -739583175
+      bridge_0972: -385625850
+      bridge_0973: 1779124423
+      bridge_0974: -845443192
+      bridge_0975: 418618050
+      bridge_0976: 25786901
+      bridge_0977: -1891176948
+      bridge_0978: -998895489
+      bridge_0979: 1744120731
+      bridge_0980: -1975752557
+      bridge_0981: 93478433
+      bridge_1007: -548294407
+      bridge_1008: 1946073515
+      bridge_1079: 1313170100
+      bridge_1080: 172951558
+      bridge_1081: -910533002
+      bridge_1082: 1264086308
+      bridge_1083: -593359956
+      bridge_1093: -357167507
+      bridge_1094: 1982790389
+      bridge_1095: 151033063
+      bridge_1096: 1439216746
+      bridge_1097: 1327618041
+      bridge_1098: -1436411060
+      bridge_1099: -632856946
+      bridge_1100: -859339072
+      bridge_1177: -790318493
+      bridge_1178: -372035325
+      bridge_1179: -1363108713
+      bridge_1180: -789414422
+      bridge_1181: 140159089
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

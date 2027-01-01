@@ -1,0 +1,2050 @@
+fileFormatVersion: 2
+guid: 2513387d1e9a2564d998911d6840ed94
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rift4_0553
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 950
+        width: 96
+        height: 232
+      alignment: 9
+      pivot: {x: 0.241589, y: 0.4537634}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcecb145238c51046ad2fd27b668a35f
+      internalID: 233603700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0389
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 952
+        width: 62
+        height: 230
+      alignment: 9
+      pivot: {x: 0.2340693, y: 0.5116391}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b17be3d13ad761843935e8d79c1ec231
+      internalID: 112813594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0576
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 952
+        width: 98
+        height: 230
+      alignment: 9
+      pivot: {x: 0.452141, y: 0.5066193}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fed75fa357b90f04c9e4b7a5a9484d91
+      internalID: 379057088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0593
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 952
+        width: 75
+        height: 230
+      alignment: 9
+      pivot: {x: 0.7025047, y: 0.4885331}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86162108113731040840c0845482fcb7
+      internalID: 915382532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0618
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 954
+        width: 93
+        height: 228
+      alignment: 9
+      pivot: {x: 0.4913796, y: 0.4966425}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0d35ca31b9b60b40927d8aa788ddb8a
+      internalID: 1814812616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0637
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 955
+        width: 84
+        height: 227
+      alignment: 9
+      pivot: {x: 0.7919169, y: 0.4757165}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80641e5c8482d704d9468c84250bd10c
+      internalID: -265420341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0390
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 956
+        width: 65
+        height: 226
+      alignment: 9
+      pivot: {x: 0.2214656, y: 0.5145283}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b082aa8a63c48c84790aead2ec913c54
+      internalID: -598936188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0434
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 956
+        width: 87
+        height: 226
+      alignment: 9
+      pivot: {x: 0.1888561, y: 0.4702932}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 050593c125a4c354984de96bb2e75074
+      internalID: 482744604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0639
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 956
+        width: 88
+        height: 226
+      alignment: 9
+      pivot: {x: 0.7970446, y: 0.4681944}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 125bc557e4fa5484c8def1ee7e466361
+      internalID: -314853656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0410
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 958
+        width: 62
+        height: 224
+      alignment: 9
+      pivot: {x: 0.2351423, y: 0.5172845}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08de52d7f69746c49990d54ca1250109
+      internalID: -2056786712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0391
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 959
+        width: 68
+        height: 223
+      alignment: 9
+      pivot: {x: 0.2085724, y: 0.5164492}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78745ab11a0670b48ac10f572f6d9234
+      internalID: -37971552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0638
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 960
+        width: 89
+        height: 222
+      alignment: 9
+      pivot: {x: 0.8019824, y: 0.4697294}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff73fd376af4637459f6560162135986
+      internalID: -1478115630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0392
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 962
+        width: 70
+        height: 220
+      alignment: 9
+      pivot: {x: 0.1986787, y: 0.5195773}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 584c884585c0b5b40935420921ce867e
+      internalID: 322136771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0438
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 962
+        width: 94
+        height: 220
+      alignment: 9
+      pivot: {x: 0.1787149, y: 0.4611256}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 646022feb6f66f642bc42ee84200606d
+      internalID: 1249999827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0586
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 962
+        width: 108
+        height: 220
+      alignment: 9
+      pivot: {x: 0.3469778, y: 0.5196117}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b222c752b601264eb969afad48819e2
+      internalID: 675319636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0594
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 962
+        width: 99
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5965251, y: 0.4844282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e67741ddf5959244b0c4e88d1405539
+      internalID: 121646172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0632
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 962
+        width: 111
+        height: 220
+      alignment: 9
+      pivot: {x: 0.3692422, y: 0.5181446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba7a33777be69374b8d076fe341a6745
+      internalID: -1722995116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0429
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 964
+        width: 90
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5942628, y: 0.5060246}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c09070a2d9c43742a59aa46d8bf1443
+      internalID: 632917541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0606
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 964
+        width: 96
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5573241, y: 0.5009517}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74c0f2589cbde814abda16572d8719bc
+      internalID: 937190146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0393
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 966
+        width: 72
+        height: 216
+      alignment: 9
+      pivot: {x: 0.1914694, y: 0.5217567}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53dd17ec7a73f634a93ac46a9f3d5dce
+      internalID: 801317581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0394
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 968
+        width: 74
+        height: 214
+      alignment: 9
+      pivot: {x: 0.1788115, y: 0.5252054}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a66a8526e0b611940a189687e6f14f62
+      internalID: 1491935554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0413
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 968
+        width: 116
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5059242, y: 0.4866142}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84e1e7c4557df6e468ac15c4bacf1b37
+      internalID: 1025097080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0435
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 734
+        width: 98
+        height: 212
+      alignment: 9
+      pivot: {x: 0.1638493, y: 0.4559512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feec0b82af9fc2e4a9584fd835c1a498
+      internalID: -1574376256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0395
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 736
+        width: 76
+        height: 210
+      alignment: 9
+      pivot: {x: 0.174394, y: 0.5264767}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da499530809d66f42a622cd9a22f0c83
+      internalID: 1155542281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0409
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 736
+        width: 76
+        height: 210
+      alignment: 9
+      pivot: {x: 0.1634806, y: 0.5320526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6687f6f3428b50642a963b8febaf70c7
+      internalID: 1605834526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0437
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 736
+        width: 101
+        height: 210
+      alignment: 9
+      pivot: {x: 0.1633899, y: 0.4495404}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 752e0de2e4de0b7448db1cee573d7993
+      internalID: -1627709740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0577
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 736
+        width: 128
+        height: 210
+      alignment: 9
+      pivot: {x: 0.4312264, y: 0.5155282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08556e8cd4a8fb54bb8d62dd83412da2
+      internalID: 1627160850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0619
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 736
+        width: 120
+        height: 210
+      alignment: 9
+      pivot: {x: 0.4696463, y: 0.493788}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99ef234bcb402f04fa3a402f69e9391b
+      internalID: 109204116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0396
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 738
+        width: 78
+        height: 208
+      alignment: 9
+      pivot: {x: 0.1714025, y: 0.5303109}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dbfff3238fe04f45971147509fb351a
+      internalID: 1154079376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0436
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 740
+        width: 103
+        height: 206
+      alignment: 9
+      pivot: {x: 0.1591566, y: 0.4477971}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc816674686673d4595f0a2108b7146a
+      internalID: 190055328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0397
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 741
+        width: 80
+        height: 205
+      alignment: 9
+      pivot: {x: 0.1647224, y: 0.5330881}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0dd06434bd09fa40a0e8c9a107792f0
+      internalID: -1361750669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0595
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 742
+        width: 124
+        height: 204
+      alignment: 9
+      pivot: {x: 0.5566789, y: 0.4777288}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef8bea48cbf657f4eb30161346d796e8
+      internalID: -1703124136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0398
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 744
+        width: 82
+        height: 202
+      alignment: 9
+      pivot: {x: 0.1598007, y: 0.536085}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5754a16ab73be0d409d91fa7d299f9e3
+      internalID: 470097351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0631
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 744
+        width: 131
+        height: 202
+      alignment: 9
+      pivot: {x: 0.384551, y: 0.5176069}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3796508f141fab468651d1136ba616f
+      internalID: 1908262688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0399
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 746
+        width: 83
+        height: 200
+      alignment: 9
+      pivot: {x: 0.1567166, y: 0.5379811}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d157ff77620136340b602ce64db79ac5
+      internalID: -1997359533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0408
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 746
+        width: 83
+        height: 200
+      alignment: 9
+      pivot: {x: 0.1445783, y: 0.5418941}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80eedc2cc854e674dae0e32322bbb35f
+      internalID: -354354873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0400
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 748
+        width: 84
+        height: 198
+      alignment: 9
+      pivot: {x: 0.1514185, y: 0.5401021}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 923a7b7ac8408494c872d1afaa713ef9
+      internalID: 1816476575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0428
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 748
+        width: 111
+        height: 198
+      alignment: 9
+      pivot: {x: 0.5900609, y: 0.5047125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b80969b1d77ff74b8d16fe8668a396c
+      internalID: 717707272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0585
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 748
+        width: 130
+        height: 198
+      alignment: 9
+      pivot: {x: 0.3776377, y: 0.5136089}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9607af8b287a7404ba43863ab509231b
+      internalID: 1237965339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0605
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 748
+        width: 120
+        height: 198
+      alignment: 9
+      pivot: {x: 0.5645844, y: 0.496811}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2f7d4b54b32afb4e8752e02bc94fab3
+      internalID: 1910637654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0401
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 749
+        width: 84
+        height: 197
+      alignment: 9
+      pivot: {x: 0.1472923, y: 0.5410944}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11a619d460622b34a9a8c85fe077cda7
+      internalID: -1139365809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0402
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 534
+        width: 85
+        height: 196
+      alignment: 9
+      pivot: {x: 0.1462377, y: 0.5421091}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 197d7ed0dcd5bf4489578a83f4a22158
+      internalID: -1060209433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0403
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 534
+        width: 86
+        height: 196
+      alignment: 9
+      pivot: {x: 0.147485, y: 0.5433673}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83fb047ae8dd7ff45bc347817528dc8b
+      internalID: -769138888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0404
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 534
+        width: 86
+        height: 196
+      alignment: 9
+      pivot: {x: 0.1461988, y: 0.5433673}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1322855b697a00468475b2bd81d8703
+      internalID: -130159503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0405
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 534
+        width: 86
+        height: 196
+      alignment: 9
+      pivot: {x: 0.1461988, y: 0.5433673}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f7e5aa4375db8b479d4b1727840b79e
+      internalID: -1808586428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0406
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 534
+        width: 85
+        height: 196
+      alignment: 9
+      pivot: {x: 0.1411765, y: 0.5433673}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d0afa6950610db4e84b7c0383d0d2e2
+      internalID: 1635914929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0407
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 534
+        width: 85
+        height: 196
+      alignment: 9
+      pivot: {x: 0.1411765, y: 0.5433673}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 157c01a92f70aeb42855b6e808a47696
+      internalID: 1285853485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0578
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 539
+        width: 146
+        height: 191
+      alignment: 9
+      pivot: {x: 0.4113558, y: 0.5192669}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f94163201a533748adc3691c9fd5f86
+      internalID: -495084131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0620
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 539
+        width: 138
+        height: 191
+      alignment: 9
+      pivot: {x: 0.4410231, y: 0.4951362}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9e3105eb35a37f42abe1d0bb740f7fe
+      internalID: -154076668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0414
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 540
+        width: 134
+        height: 190
+      alignment: 9
+      pivot: {x: 0.542598, y: 0.4881266}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e40782932ac16974faf75ad338f33b31
+      internalID: 159141612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0596
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 542
+        width: 138
+        height: 188
+      alignment: 9
+      pivot: {x: 0.5569026, y: 0.4725471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a29773dc089b0b44b45109e48de7a85
+      internalID: -1414411079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0630
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 542
+        width: 142
+        height: 188
+      alignment: 9
+      pivot: {x: 0.4025571, y: 0.5102778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95aa512b6afe9224f9c533c51606ad6e
+      internalID: -1522246887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0427
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 546
+        width: 126
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5757223, y: 0.5032576}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a5201ffb12cd5548a340df213899e83
+      internalID: -87582608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0604
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 546
+        width: 132
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5544609, y: 0.4990411}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dfe06cdec2c99b41a0924591efbe74a
+      internalID: 2063826815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0584
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 548
+        width: 143
+        height: 182
+      alignment: 9
+      pivot: {x: 0.4027911, y: 0.4979703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb44400d53cde5c4aa2d075141f0d2e7
+      internalID: 1478187053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0629
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 549
+        width: 146
+        height: 181
+      alignment: 9
+      pivot: {x: 0.4117331, y: 0.4982022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fabf5b8bd19c1df428af6fc9fd1096da
+      internalID: 520746059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0579
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 552
+        width: 150
+        height: 178
+      alignment: 9
+      pivot: {x: 0.4002657, y: 0.5143938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37b2ff2444bc20f4094803161557cd2e
+      internalID: 736596074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0597
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 352
+        width: 142
+        height: 178
+      alignment: 9
+      pivot: {x: 0.5657267, y: 0.4768583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eded83aca7c8304478e0bf4669adcf41
+      internalID: -1890068967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0603
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 352
+        width: 136
+        height: 178
+      alignment: 9
+      pivot: {x: 0.5448876, y: 0.5077999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e39766065981a74b89e59deb9e14096
+      internalID: 29875071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0621
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 352
+        width: 147
+        height: 178
+      alignment: 9
+      pivot: {x: 0.4129352, y: 0.5014095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f1e9e927c7eaf344912686202539f10
+      internalID: -966598322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0628
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 352
+        width: 146
+        height: 178
+      alignment: 9
+      pivot: {x: 0.4118086, y: 0.4929908}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0df78aec5fd4a0648a00a1151443b62a
+      internalID: -640678476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0426
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 354
+        width: 136
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5652871, y: 0.5036625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e256ef00914ca3d4fbd581956499ab36
+      internalID: -660974262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0627
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 354
+        width: 146
+        height: 176
+      alignment: 9
+      pivot: {x: 0.4079061, y: 0.4906761}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13557f1a251b9864996f84dccb2b2a55
+      internalID: -1641747698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0602
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 355
+        width: 138
+        height: 175
+      alignment: 9
+      pivot: {x: 0.5509877, y: 0.5165016}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0351b2ab0bb2d364283919ae8105985f
+      internalID: -1526269886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0583
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 356
+        width: 147
+        height: 174
+      alignment: 9
+      pivot: {x: 0.41483, y: 0.4851165}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d44eac7f9c5fc324b853fc835c6d1a2d
+      internalID: -558387478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0626
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 356
+        width: 148
+        height: 174
+      alignment: 9
+      pivot: {x: 0.4039027, y: 0.4975754}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c775c5a98ba035f40ac626f3cd2cad20
+      internalID: -511656920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0415
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 358
+        width: 140
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5638316, y: 0.4927536}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c913cf89f2fde24b8004ef952d6a9b3
+      internalID: 753309727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0424
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 358
+        width: 138
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5585305, y: 0.5012273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e2fb7c5e9d80d049b17ad0cfaebfaba
+      internalID: -904300396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0425
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 358
+        width: 138
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5568366, y: 0.5009186}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50265606e07f64444b205250a6447bc8
+      internalID: 1440575649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0580
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 358
+        width: 151
+        height: 172
+      alignment: 9
+      pivot: {x: 0.4005796, y: 0.5011648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4b632451bf9be04388b2d759d57912e
+      internalID: -1267855060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0582
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 176
+        width: 148
+        height: 172
+      alignment: 9
+      pivot: {x: 0.4114525, y: 0.4808584}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e23b2cc9b4147048b6ffb25eb374645
+      internalID: -495580302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0598
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 176
+        width: 141
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5643562, y: 0.4900441}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6734b15e7b356bb4bacf289a7f986e07
+      internalID: -428450319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0600
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 176
+        width: 139
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5557877, y: 0.5180938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1f6ed8046c757d428164ba2abd3eb60
+      internalID: 978471000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0601
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 176
+        width: 140
+        height: 172
+      alignment: 9
+      pivot: {x: 0.557254, y: 0.5221235}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9698488ef61469f4fa2cd8ff068e1cd2
+      internalID: 350816985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0622
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 176
+        width: 152
+        height: 172
+      alignment: 9
+      pivot: {x: 0.3994169, y: 0.5105356}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 255a45eda64e35149b199e7cc9bcbf8b
+      internalID: 139828153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0625
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 176
+        width: 150
+        height: 172
+      alignment: 9
+      pivot: {x: 0.3975769, y: 0.5047385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 545dee5d4af2f8342a9e34265e9d8ec9
+      internalID: -1848859902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0423
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 177
+        width: 139
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5620209, y: 0.5028319}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17c0e5e28c93c8341b019e97e57e6f17
+      internalID: 537973534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0599
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 177
+        width: 139
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5563126, y: 0.5066937}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8368cf756456fcd4aa7b8828058167e3
+      internalID: 441213932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0421
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 178
+        width: 140
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5633624, y: 0.5029296}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f817929922237140b850dd150cae55c
+      internalID: -1959484281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0422
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 178
+        width: 138
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5600311, y: 0.5014323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 400edaca3d33c42439ff48e8d2c38d72
+      internalID: -97251163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0581
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 178
+        width: 149
+        height: 170
+      alignment: 9
+      pivot: {x: 0.4057914, y: 0.4867308}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faaeb13fcfbf1b147a9f6da2ddb38573
+      internalID: 1263887993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0623
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 178
+        width: 153
+        height: 170
+      alignment: 9
+      pivot: {x: 0.3959907, y: 0.5154711}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0042aeb2f7ac2a349b61570ea8d6edb8
+      internalID: -1552911544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0624
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 178
+        width: 152
+        height: 170
+      alignment: 9
+      pivot: {x: 0.3948256, y: 0.5127243}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46ed55e8c04d19d4bbb6550d77189ad0
+      internalID: -679746224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0420
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 4
+        width: 140
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5649835, y: 0.5044474}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e56f9f0eabff0834dada7e9c464f22d5
+      internalID: -937467511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0419
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 5
+        width: 140
+        height: 167
+      alignment: 9
+      pivot: {x: 0.5658889, y: 0.5029929}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62ac5ef1dd6869c45bb37f4536152028
+      internalID: 1846000729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0416
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 7
+        width: 143
+        height: 165
+      alignment: 9
+      pivot: {x: 0.5741498, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 172a8ace8aceae44584f3755048827ff
+      internalID: 1930893764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0418
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 7
+        width: 142
+        height: 165
+      alignment: 9
+      pivot: {x: 0.5686989, y: 0.50303}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b61e2e845a1812743944566e12024f25
+      internalID: -83433796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rift4_0417
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 8
+        width: 142
+        height: 164
+      alignment: 9
+      pivot: {x: 0.5705061, y: 0.501529}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17e0ca8b059236e4d9e3980e9bc80430
+      internalID: -1760270275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      rift4_0389: 112813594
+      rift4_0390: -598936188
+      rift4_0391: -37971552
+      rift4_0392: 322136771
+      rift4_0393: 801317581
+      rift4_0394: 1491935554
+      rift4_0395: 1155542281
+      rift4_0396: 1154079376
+      rift4_0397: -1361750669
+      rift4_0398: 470097351
+      rift4_0399: -1997359533
+      rift4_0400: 1816476575
+      rift4_0401: -1139365809
+      rift4_0402: -1060209433
+      rift4_0403: -769138888
+      rift4_0404: -130159503
+      rift4_0405: -1808586428
+      rift4_0406: 1635914929
+      rift4_0407: 1285853485
+      rift4_0408: -354354873
+      rift4_0409: 1605834526
+      rift4_0410: -2056786712
+      rift4_0413: 1025097080
+      rift4_0414: 159141612
+      rift4_0415: 753309727
+      rift4_0416: 1930893764
+      rift4_0417: -1760270275
+      rift4_0418: -83433796
+      rift4_0419: 1846000729
+      rift4_0420: -937467511
+      rift4_0421: -1959484281
+      rift4_0422: -97251163
+      rift4_0423: 537973534
+      rift4_0424: -904300396
+      rift4_0425: 1440575649
+      rift4_0426: -660974262
+      rift4_0427: -87582608
+      rift4_0428: 717707272
+      rift4_0429: 632917541
+      rift4_0434: 482744604
+      rift4_0435: -1574376256
+      rift4_0436: 190055328
+      rift4_0437: -1627709740
+      rift4_0438: 1249999827
+      rift4_0553: 233603700
+      rift4_0576: 379057088
+      rift4_0577: 1627160850
+      rift4_0578: -495084131
+      rift4_0579: 736596074
+      rift4_0580: -1267855060
+      rift4_0581: 1263887993
+      rift4_0582: -495580302
+      rift4_0583: -558387478
+      rift4_0584: 1478187053
+      rift4_0585: 1237965339
+      rift4_0586: 675319636
+      rift4_0593: 915382532
+      rift4_0594: 121646172
+      rift4_0595: -1703124136
+      rift4_0596: -1414411079
+      rift4_0597: -1890068967
+      rift4_0598: -428450319
+      rift4_0599: 441213932
+      rift4_0600: 978471000
+      rift4_0601: 350816985
+      rift4_0602: -1526269886
+      rift4_0603: 29875071
+      rift4_0604: 2063826815
+      rift4_0605: 1910637654
+      rift4_0606: 937190146
+      rift4_0618: 1814812616
+      rift4_0619: 109204116
+      rift4_0620: -154076668
+      rift4_0621: -966598322
+      rift4_0622: 139828153
+      rift4_0623: -1552911544
+      rift4_0624: -679746224
+      rift4_0625: -1848859902
+      rift4_0626: -511656920
+      rift4_0627: -1641747698
+      rift4_0628: -640678476
+      rift4_0629: 520746059
+      rift4_0630: -1522246887
+      rift4_0631: 1908262688
+      rift4_0632: -1722995116
+      rift4_0637: -265420341
+      rift4_0638: -1478115630
+      rift4_0639: -314853656
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,5394 @@
+fileFormatVersion: 2
+guid: 751de73a675d3364494580c10c3a3bde
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: motion_0000
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1039
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5003658}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdaea36f1b79bc64ba03ed9f2947810f
+      internalID: 279343563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0001
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4972067, y: 0.5003658}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d285b8246d115644bba529750b4498f6
+      internalID: 1780483640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0002
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4972067, y: 0.4996342}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a5bead90fdb89e408b5fc8db9d3c8d6
+      internalID: 865727576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0003
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4972067, y: 0.4992679}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da7381182a7970e49a2456d293a8341b
+      internalID: 2137998135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0004
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4972067, y: 0.4989027}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f5c8bfa21a33f44290a3b30da4bf4c3
+      internalID: -2101814575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0005
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4972067, y: 0.4985359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e1563bcd35b47d468a669f532914fff
+      internalID: -1061379810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0006
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4972067, y: 0.4981712}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 162efe2e15b53fd45905129624a39e04
+      internalID: 515801863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0007
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4972067, y: 0.4978038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c6eced5445912c409c874466da351d0
+      internalID: -247492822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0008
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.494382, y: 0.4974396}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 801b79385512d1645a28359aa5cdb4ff
+      internalID: -1376932522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0009
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.494382, y: 0.4967081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a539db8d1b8dd10499407bbf494b87c2
+      internalID: -1634664238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0010
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.494382, y: 0.4967081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5170a6535b789564984bcfe341ea03a0
+      internalID: -1790020307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0011
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.494382, y: 0.4959766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 366c3ddca6271d649a41950aa967e19c
+      internalID: 497124154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0012
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.494382, y: 0.4959766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 173e78576cfbadf46813ad9cfe623cf8
+      internalID: -819967222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0013
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4915254, y: 0.4952451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fb9e023e1521814ead82c47e2ee6746
+      internalID: 1393568753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0014
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4915254, y: 0.4952451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8da9b803754aa9744a76d869a6b48a1d
+      internalID: -617692175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0015
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4915254, y: 0.4945135}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad8cfb94453884e49a13d88e5b864c4a
+      internalID: -1917766450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0016
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4915254, y: 0.4945135}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a2f3476562885641bff2cfff41a8423
+      internalID: 1695193098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0017
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4915254, y: 0.493782}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 502002218c96e314c9595681d02a0a6a
+      internalID: -176430888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0018
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4886364, y: 0.493782}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a81a1ac504b0fd4e9660ea9ded20e2b
+      internalID: -247894966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0019
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4886364, y: 0.4930505}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a794aa5c139c88640baefb6ccbc52a21
+      internalID: 734110743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0020
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4886364, y: 0.4930505}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b9ff545a00314244a50e7f2ca7942de
+      internalID: -1886088939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0021
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4886364, y: 0.4923189}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef53fe2683ab6ef488d743dc966e3b82
+      internalID: -437762529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0022
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4886364, y: 0.4923189}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96280c52d50f4b344a7345e959068fd7
+      internalID: 2106219081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0023
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1039
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4857143, y: 0.4915874}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8619f09f04dad5d4ebc8eb4744504f77
+      internalID: -812102758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0024
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4885057, y: 0.4915874}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abacf868a31f3bf42be119b16dbd8090
+      internalID: -587097212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0025
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4885057, y: 0.4912152}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 697a4999962e81c42bc97d65b9791466
+      internalID: -957548162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0026
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4885057, y: 0.4908559}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4682989e9ed9b7a4fb5b2b1b9da9c9cd
+      internalID: 725014903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0027
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4885057, y: 0.4904832}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b1a1c3c1b9ad9c459f11ceff15214ea
+      internalID: -203142485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0028
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4855491, y: 0.4901244}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed65329893f7e0243bf7b421783f5fb0
+      internalID: -315079993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0029
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4855491, y: 0.4901244}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c718157ce5ee804995836ba4d3d279f
+      internalID: -1580548732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0030
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4855491, y: 0.4893928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33d30132a36c9ba42bc11d8fefe83a45
+      internalID: 893032257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0031
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4855491, y: 0.4893928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa9d01c8f3d2c464e893353d00c82d18
+      internalID: 1881950219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0032
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4855491, y: 0.4893928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f4bfc73e3fe354b83d28b16ede011f
+      internalID: -392867859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0033
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4825581, y: 0.4886613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94a99e61190e339419ea7a9d46d8f9e8
+      internalID: -1844072987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0034
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4825581, y: 0.4886613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38f0fac611221124d885608f6bacb547
+      internalID: -768184159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0035
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4825581, y: 0.488287}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ee01bc39dae9f3488416dd1f5204363
+      internalID: 1649585449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0036
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4825581, y: 0.4879298}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74496185052061a44835343ce5beae09
+      internalID: -1427853679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0037
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4853801, y: 0.4879298}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a130b43131b92ea4b854b498e13819fe
+      internalID: 956462736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0038
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4853801, y: 0.4879298}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60d06db4038eac742a40e1a09464df32
+      internalID: 320080573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0039
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4853801, y: 0.4871982}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dba042ef651ea345b0149f77771b96d
+      internalID: -2031189894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0040
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4853801, y: 0.4871982}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20bf64b2d94f5994bb6adbd0f3cd4323
+      internalID: 2055187551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0041
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4853801, y: 0.4871982}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a5f5cbeb1dd52d4b97d90e33bffa758
+      internalID: 1087660326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0042
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4883721, y: 0.4868228}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 494da685d3f519845accd8eae5acdb96
+      internalID: 1265154334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0043
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4883721, y: 0.4864667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fb14af7e4431a54d85266147b9e490d
+      internalID: -1296123154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0044
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4883721, y: 0.4864667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b5cabda4ce797145a2d6a3291fd2dba
+      internalID: 1102071596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0045
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4883721, y: 0.4864667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa79a1c5cebcf5648952d5ee605bacdf
+      internalID: 1736554384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0046
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4883721, y: 0.4864667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 543ba361c50a9914eb3ade70cde5d3c3
+      internalID: -991299449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0047
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4883721, y: 0.4860908}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ff187fe9ffa98e42b58b2b6fabbb8a6
+      internalID: 1972856253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0048
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4913295, y: 0.4857352}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aadfff29e72cf7443bdecd2a33077ef0
+      internalID: 2146205856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0049
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4913295, y: 0.4857352}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39fa978bf5cb1fb43b1099f6ebba79e0
+      internalID: 1327402433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0050
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4913295, y: 0.4857352}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28fa0c934bea9bf4a83197e15561e93b
+      internalID: -215119495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0051
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4913295, y: 0.4857352}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c297f1fce07afe418d1ff94913ba47f
+      internalID: 1761867163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0052
+      rect:
+        serializedVersion: 2
+        x: 1899
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4913295, y: 0.4857352}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 659d43d82540ad643a9eef22d55705b7
+      internalID: -53347346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0053
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4913295, y: 0.4853587}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d06df105af915d478ad7f3249f3b4f1
+      internalID: -41344365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0054
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4913295, y: 0.4853587}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0490b3292762f6468676cca8d310d37
+      internalID: 114030736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0055
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 1039
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4913295, y: 0.4853587}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cb9c397cbb08124e83e2317972d0964
+      internalID: -164959027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0056
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4913295, y: 0.4850037}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d636c87f9448b140a3bf6833ec83105
+      internalID: -520396527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0057
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4850037}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99333d86b9ee0a643a55f8caa05a325d
+      internalID: -1294589141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0058
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4850037}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6bc5e5dccff6b84fba9aaeb585ab235
+      internalID: 189598028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0059
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4850037}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 119fc1b237b2eed4f9addd46b31f4478
+      internalID: 1492706702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0060
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4850037}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd860cbb21b6fb949bc61cec59dee879
+      internalID: 1773071622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0061
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4850037}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a27730bf3ceb3cb42b4faa1ff8dafd38
+      internalID: -969568036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0062
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4850037}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75b754410e6ac1f4b830b6a4c76accef
+      internalID: 212405704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0063
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4850037}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27621b5e74d11b64992f35a63793d0d5
+      internalID: 703469571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0064
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4850037}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f03a6b494f9e52a429d002cc185c1a02
+      internalID: -92619644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0065
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4853587}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b977b28969af9d245b72abaf1f03e677
+      internalID: -703875087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0066
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4853587}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 009ff80dd7356b74cad4beec4b27cf2c
+      internalID: -471560763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0067
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4853587}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 605819fab4afb1f4597e182428db0411
+      internalID: 1583804358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0068
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4857352}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb8d2d0a98e2e7479edfc5cc6cdc3cd
+      internalID: 793875452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0069
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4857352}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c11168690e5bb674e8e3ba35cfd2c339
+      internalID: 2130940822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0070
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 780
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4942529, y: 0.4857352}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e41f0c773ecc5b49aaaf700c8d0cccf
+      internalID: 1488054587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0071
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4971429, y: 0.4857352}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbc70ce125486b448947448a59403151
+      internalID: -1605259522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0072
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4971429, y: 0.4857352}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fa7101f73c083a409e523d0dc97563f
+      internalID: 2102493217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0073
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.4971429, y: 0.4860908}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da517a7ba63d7054594ed94e953a7d06
+      internalID: 191876851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0074
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4864667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1723a3e08f8146d4aa626c8c5793cd55
+      internalID: 1894540250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0075
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4864667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8cb37408b74f4845ab68351729e4415
+      internalID: -422710667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0076
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4864667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ca2c548d967d734c85ff57abac77691
+      internalID: -376720441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0077
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4864667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f97cc8d49612c034eb03a383c272cc61
+      internalID: -764879184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0078
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5028249, y: 0.4868228}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 875e543c2fb2ae84b9c495fb7a12420b
+      internalID: 800241666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0079
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5028249, y: 0.4871982}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f641082ebc0fd14dbc056866791a7f6
+      internalID: -1660483563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0080
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5028249, y: 0.4871982}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7991b92a53b4ccc4f89f5f06bb0e6810
+      internalID: 666856526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0081
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5028249, y: 0.4871982}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ade80873d45119344824ce8a5440482d
+      internalID: 1015170862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0082
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4879298}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d919eb887f7614a468c52ae4be5722ff
+      internalID: 1816934939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0083
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.4879298}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcef7f71f95c296459b2fe7cb485fe28
+      internalID: -1455381522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0084
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.4879298}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 427aefbbba5c33e4e9b2f4dcdab5d702
+      internalID: -2133498204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0085
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.488287}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8208539491d3e7a43b5630cc8d4f34e8
+      internalID: -1134317106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0086
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.4886613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1337b22ff7bb0243a5bb9679ae92033
+      internalID: -177142278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0087
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.4886613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68e4dc62810569f48b6a45350cd0d2ac
+      internalID: 160521710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0088
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5055556, y: 0.4893928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94e632631c5783e49971d4a08e8398f9
+      internalID: 1408108465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0089
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5055556, y: 0.4893928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12e2e2d647d95534c90dfaca57b45e46
+      internalID: -1849690064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0090
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5055556, y: 0.4893928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a60c5fb37cabbb49870a2d980316840
+      internalID: 767889966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0091
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5055556, y: 0.4901244}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffcbc3048f66df54d80020738487899a
+      internalID: 760053586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0092
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5055556, y: 0.4901244}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 182d346dcc6166744ba18167fd47ec5e
+      internalID: 1994364922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0093
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5055556, y: 0.4904832}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f9fd87255588fe479744d169746f266
+      internalID: -1156205875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0094
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5055556, y: 0.4908559}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f320396aee1690041b9ee94896b9d50f
+      internalID: -1021085055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0095
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5083799, y: 0.4912152}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a15eb80ad74b59478bcfc8dee279b4e
+      internalID: -1867541207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0096
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5111111, y: 0.4915874}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 592e81fa0c77fb04da70948fc0f7a293
+      internalID: -1631727876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0097
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5111111, y: 0.4915874}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69f98310e6d91b147bb101e653cec3ab
+      internalID: -1631987090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0098
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5111111, y: 0.4923189}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab98bf6987264104daf9970e585fa2c5
+      internalID: -1489601434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0099
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5111111, y: 0.4923189}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56131fa673230714a8780e3b558b8daa
+      internalID: 800773969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0100
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5111111, y: 0.4930505}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa3d0e99bc2b04943829777521c43955
+      internalID: 1387367756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0101
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5111111, y: 0.4930505}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f120311c326c7eb4da35d9d13258d26c
+      internalID: -1954872678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0102
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5111111, y: 0.493782}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da6869e01da793849b854abc8419687c
+      internalID: 256256453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0103
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5111111, y: 0.493782}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c969acc18091c74f9b3ac3047171295
+      internalID: 229173917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0104
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5111111, y: 0.4945135}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86eb058cd577a4548999a179c423ab25
+      internalID: 1539911865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0105
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5111111, y: 0.4945135}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b9800a9ee255a04fa48a39f4bad5d51
+      internalID: 210477772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0106
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 780
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5111111, y: 0.4952451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e6361f4d49904a428683d4be965cfb2
+      internalID: -903589589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0107
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5139665, y: 0.4952451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f000ce3600335f4192eb452635690ea
+      internalID: 206062659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0108
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5139665, y: 0.4959766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7011d35c48478c94ebfd3a6eaf60d868
+      internalID: -1338194317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0109
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5139665, y: 0.4959766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c085aac6501c914fabd3746b738cf77
+      internalID: 1164726800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0110
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 780
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5139665, y: 0.4967081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe42b558f7180544a9b3870978c0042d
+      internalID: 622650809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0111
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5139665, y: 0.4967081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a014d113bd8fc86439aa47a496c43cc9
+      internalID: -1435827977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0112
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5139665, y: 0.4974396}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a87195c0195de994d833b3ef31d38972
+      internalID: 621345825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0113
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5168539, y: 0.4978038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df4470d9c99937b4f989275dd6536a5e
+      internalID: 1067566571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0114
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5168539, y: 0.4981712}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59594c7b509b1804c834d23247af49ff
+      internalID: -1774465124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0115
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5168539, y: 0.4985359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc011cefd5803944aa1fd695211c8933
+      internalID: 2083087214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0116
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5168539, y: 0.4989027}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2850f867b5c1454e8f7674625bc3492
+      internalID: 1196912794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0117
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5168539, y: 0.4992679}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17847344fb79fe24785bbf2aab15fd7b
+      internalID: 1622239555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0118
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.519774, y: 0.4996342}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57099a0ee584afe47983bbfc01be2216
+      internalID: -213859340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0119
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.519774, y: 0.5003658}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a8d0e5dae33e3c429d7d00394d3d6f7
+      internalID: -479613785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0120
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.519774, y: 0.5003658}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 687db4e8a92f3e5468e9085d6389ceb6
+      internalID: 89213164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0121
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.519774, y: 0.5010973}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c92702bdf31f1c4c828058aa4810c30
+      internalID: -1849539188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0122
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.519774, y: 0.5010973}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04f05d6d8f62e9245b86bef806201796
+      internalID: 1528980201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0123
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5227273, y: 0.5018288}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c56336171776c0e4bb3a6ad20cbb8146
+      internalID: 1928252122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0124
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5227273, y: 0.5021962}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44e451d1ad9da2745ab84ba38c2cc035
+      internalID: -1636040545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0125
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5227273, y: 0.5025604}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c75745e3accdb17469baf71bc43672b0
+      internalID: 756300852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0126
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5257143, y: 0.5029283}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96bca7c091de02340b2d1a52d72e6778
+      internalID: 1185480065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0127
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5229885, y: 0.5032919}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0ebf6245bfcdb040883ebe1d9152d1b
+      internalID: 1432566540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0128
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5229885, y: 0.5036603}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e33a850f4f028ad44a2a57c568c6db75
+      internalID: -402341072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0129
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5260116, y: 0.5040234}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d89b08420098044394b05c57f710b02
+      internalID: -923805473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0130
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5260116, y: 0.5047549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abe0fa20a82ae7d47b6b92d0534426bc
+      internalID: -1052199210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0131
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5232558, y: 0.5047549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74ddea3815466244aac6a3b77ff8aa2c
+      internalID: 1427201471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0132
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5263158, y: 0.5054865}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abdc679efc4f8b646a6c7c1a6172bac4
+      internalID: 82618149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0133
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5266272, y: 0.5054865}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c8491c748f9f534382715851aa4b47d
+      internalID: 412871340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0134
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 521
+        width: 31
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5238095, y: 0.506218}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28d6a265e8f31fd4f97b0e1a2e509c62
+      internalID: 989267645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0135
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 521
+        width: 31
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5240964, y: 0.506218}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0efb68c80567d44c9229b4e153e0de6
+      internalID: 1380195942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0136
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 521
+        width: 31
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5212121, y: 0.5069495}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ed68d56c6a8fbe448546c609e17f1e5
+      internalID: -1003595830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0137
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 521
+        width: 31
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5243902, y: 0.5069495}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a362d4ed235564444b9d4bc0e656ed2f
+      internalID: 140415114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0138
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 521
+        width: 31
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5243902, y: 0.5076811}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51604aa93bafd5b4592191b2bfc8e0f7
+      internalID: 350053912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0139
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 521
+        width: 31
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5243902, y: 0.5076811}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d18b94536dd235e499e2676a3cddee1d
+      internalID: -46478863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0140
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 521
+        width: 31
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5243902, y: 0.5084126}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cf60022c6993364782f978ed70196cb
+      internalID: -657018728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0141
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 521
+        width: 31
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5272727, y: 0.5084126}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0aa575a25bdf0948ae70f511579fd8f
+      internalID: -788313440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0142
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 521
+        width: 31
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5301205, y: 0.5091441}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13f753dfc4128bc4ea132c22569c8aed
+      internalID: -538344878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0143
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 521
+        width: 31
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5357143, y: 0.5091441}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e4336787d815aa4ab831ba720485503
+      internalID: -1396301099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0144
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5352941, y: 0.5095168}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5f91a47b7a7cb44a80541f5e89af93f
+      internalID: 952985480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0145
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5352941, y: 0.5098756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22fe37c9f35aef04588a642803c057a6
+      internalID: -1463249980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0146
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5380117, y: 0.5102489}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb72ca6ffcd599f408aca184e84711e8
+      internalID: -372858017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0147
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5411765, y: 0.5106072}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77f67d201e759d045bfa1996b3332fcd
+      internalID: 1493254992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0148
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5380117, y: 0.5106072}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ed5688e1091fdb43a801fb3f987a381
+      internalID: -427401599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0149
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5352941, y: 0.5113387}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b07c634b9d9e2524780402c1d898b504
+      internalID: -929779832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0150
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5352941, y: 0.5113387}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab108896726e3d047a2c257b7bbce824
+      internalID: -383365815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0151
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5352941, y: 0.511713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7491ee035e3edae40b62460698229c5f
+      internalID: 1314593495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0152
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5352941, y: 0.5120702}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50bbfb1b0b008d648ba81ed66bc952dc
+      internalID: -1588214281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0153
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5352941, y: 0.5120702}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43f4c87614427aa4f93ba1249139d6af
+      internalID: 1149193407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0154
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5352941, y: 0.5124451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed11fd42a3b901c478e8587901834592
+      internalID: -1018180897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0155
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5352941, y: 0.5128018}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a69e9c33e97751d4687305f1bd5e18d5
+      internalID: -387587047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0156
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5321637, y: 0.5128018}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4392e9b859d5f7b4985026ef32ba4393
+      internalID: -213939513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0157
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5348837, y: 0.5131772}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c276f9e6881d74b8ebdb3aaa5509ae
+      internalID: -727780270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0158
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5348837, y: 0.5135333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4579ca8ec1800294eaed8da582e1b755
+      internalID: -297793290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0159
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5348837, y: 0.5135333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfab8509b53dbe5458700bac4dc9bcad
+      internalID: -876310782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0160
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5317919, y: 0.5139092}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68aba15780095cc49bccaad8a4e0c798
+      internalID: -1376515711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0161
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5317919, y: 0.5142648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1664b6fcff254f439f0dfb9f9e406bd
+      internalID: -1115056392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0162
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.5142648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cad17421682a2cc40aa20650618c3982
+      internalID: -972393668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0163
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5317919, y: 0.5142648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67871f1339aeec649aef030ead910891
+      internalID: 789907194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0164
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 521
+        width: 32
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.5146413}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ade7eefdbcfff94ba5aaede9f30b9b8
+      internalID: 1972145084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0165
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5314286, y: 0.5149963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ba93404aeab3ef40ba1d2d1e485dfce
+      internalID: -631732172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0166
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 521
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5314286, y: 0.5149963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f14f366f327a174d9dee520bb595858
+      internalID: -2015294293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0167
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5314286, y: 0.5149963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f4f81c8d54673b4193c425816e1c26a
+      internalID: 3104476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0168
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5314286, y: 0.5149963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddeb31c40e5c1a044a5456ebf27f9fb2
+      internalID: 644312194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0169
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5284091, y: 0.5149963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 928d8955d20cb164aa530d53b63c3cdc
+      internalID: -671501535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0170
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5284091, y: 0.5153734}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 224ffe0b172e7a341bd9b05bd78cdc9e
+      internalID: 406341659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0171
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5284091, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a67bc9e0a2408a94eabfcc729e9e7b35
+      internalID: 1345717159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0172
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5284091, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd34dd604938d444b98efb412fb57216
+      internalID: -967703438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0173
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5314286, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 476ac1c810a45914e803b19dd6c0b6c8
+      internalID: -1013381874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0174
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5254237, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82c667b83ca95164d9557bd3323153fc
+      internalID: -321236727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0175
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5254237, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b8c37ba94215164990d3f1db69f0177
+      internalID: -434443993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0176
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5254237, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bbf832eb41b66446bfd01b0973c4dfa
+      internalID: 832028843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0177
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5254237, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 771240c777f86d64da68c8709bd92851
+      internalID: -888950316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0178
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5224719, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f82df3fcab064df49af9f1c0b09d243e
+      internalID: 256917143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0179
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5224719, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6567bf1c9225c344bf71fb5177494fe
+      internalID: -2029492811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0180
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5224719, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9030ba2f24062a4c8a0389e0ba0d91d
+      internalID: 1902045151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0181
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.519774, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 109e349d8e5070c42ad4d9f35899e459
+      internalID: -828042462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0182
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5168539, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 448470a79fc5f4e4e8e029d79e839b4d
+      internalID: -735797870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0183
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5195531, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d9882bfaa087fb4abb090ce62ac7834
+      internalID: 1791659860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0184
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5195531, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 447d6b1c5a0ccaa4abdbf37b374828a6
+      internalID: -1504544888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0185
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5168539, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7aa42d30cb6c7947b1d71c939c2edf8
+      internalID: -535670250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0186
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5168539, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad264c78500c0a946bb284251d851d4b
+      internalID: -2117048280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0187
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5168539, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53d8c20ed13d2cc4a98872b1e0522407
+      internalID: 198430816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0188
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5139665, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0829ad47204e6744cacac123e3568e1a
+      internalID: 1514661248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0189
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5139665, y: 0.5157279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4755f4d1edf5e64bbb4ded2412b6e59
+      internalID: -2094635869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0190
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.511236, y: 0.5153734}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 753023a892a983d48bf4a06e3bd46310
+      internalID: 26255945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0191
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.511236, y: 0.5149963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fde4363e1aeaf24582fe20ecc9494c1
+      internalID: -622737476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0192
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.505618, y: 0.5149963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 707b509407e125e49bf234315955b13d
+      internalID: 420652555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0193
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.505618, y: 0.5149963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bbd7d29ae3ac984da783e467228bf69
+      internalID: -1407127468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0194
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.505618, y: 0.5149963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee09a3ceaed9c8a409178ec0126011c2
+      internalID: 1562342285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0195
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.505618, y: 0.5149963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d034a011dfd7824da37c2fe0ea36bfd
+      internalID: -1102392330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0196
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.505618, y: 0.5146413}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e8631ef885594849bdea3d844a6100a
+      internalID: 1935241313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0197
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.505618, y: 0.5142648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: accdb22c20874ae42b64f8a06577a309
+      internalID: -1161773540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0198
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.505618, y: 0.5142648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66a6957c61a105940a94997cf681defb
+      internalID: -22429833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0199
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5142648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 008cbd1ccf699c845be525b4bbc2fe43
+      internalID: 1095805214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0200
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5139092}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ca15cb4dd099b542a344c72e7cf20ad
+      internalID: -1302845970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0201
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5135333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baff47c7687e16f46a8e53f2b06ec432
+      internalID: -959031140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0202
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5135333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffc71c1a8c9203d4b8bce74965bba4a5
+      internalID: 621458610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0203
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5131772}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d67ceda0ca90e246b90a3710be5f455
+      internalID: -1072993037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0204
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5128018}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc505c5a400da6e4bb776c75a39e8bb6
+      internalID: -1624129872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0205
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5028249, y: 0.5128018}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 315bd30f452ceff46bc595ab62bf0351
+      internalID: -1475784549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0206
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5124451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb1bac3a6c3a6e74e9dfc4b30b56faf9
+      internalID: -1813119530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0207
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5120702}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59b02db855f4ed74181d1cc9f71e6e5c
+      internalID: -1352405106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0208
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5120702}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f25516f4820afcf4bbca150342de9946
+      internalID: -2091341888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0209
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.511713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d29eceba67fcc864eb053082423b7cd6
+      internalID: -438346611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0210
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5113387}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fea583760d8f2a3499246f6c437798d8
+      internalID: 1470839874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0211
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5113387}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f13271519a84e3b4f85109e73fb61b1b
+      internalID: 698678698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0212
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5106072}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e834a8ae0f73a241869a3229d6ea52b
+      internalID: -324414953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0213
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.505618, y: 0.5106072}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ab28b5a524ad014ba094ab7d980d35a
+      internalID: -1348396012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0214
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5102489}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c00a28faddeaa444ad4afb8d7e4f1a3
+      internalID: -151729278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0215
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5098756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95d02875c82932f49b3bfe31fb931bd5
+      internalID: -1926332445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0216
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5095168}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15b5f73431ba6d94e9a0c5523b74703d
+      internalID: 1544129083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0217
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5091441}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1cb61fee79c062419d0f10eb96b44c5
+      internalID: 225031063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0218
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5091441}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c6e9e686337da64e8801c8182c09711
+      internalID: -261381770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0219
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5084126}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae89ce1999551dd4f87487a7c18d5d19
+      internalID: -1380001684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0220
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5084126}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0f680c03636c5544bc70899ad2ba58e
+      internalID: -486193413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0221
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 262
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5076811}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af77aeefe27239b4ea7288c50f0c136c
+      internalID: -2059873366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0222
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5076811}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a135117dab4fc894badfc965aad6ca21
+      internalID: -1796578003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0223
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5069495}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4396148ddb9e2eb4e985bfc75112542c
+      internalID: -1462845942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0224
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5069495}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1abe82d33dd0216499e2e9c1e4a8c53d
+      internalID: 1994311485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0225
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.506218}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11db9a05384ad5a4c83620544c223216
+      internalID: -1970029690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0226
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.506218}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bdc7b92cd943ac44b048036e0ac8752
+      internalID: -1950906098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0227
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5054865}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba9474c350412054b8171a6ebd5760da
+      internalID: 670795214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0228
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.505618, y: 0.5054865}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79005dd46694f8945b8c6cf002e24f8c
+      internalID: -884212468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0229
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.505618, y: 0.5047549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8607a18b99a71a645a274bae2744eddb
+      internalID: 1843621418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0230
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.505618, y: 0.5047549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a57c80d460fae2645b8871facb2a8957
+      internalID: 547116865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0231
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5040234}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 547fb88a1fc4e8141889a33e0cc4f13c
+      internalID: 1550365885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0232
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5036603}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa4787775a818d846a7f94088e9e7b90
+      internalID: 249837105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0233
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5032919}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80542f10a6fc6154b9a298afda6818b8
+      internalID: -1523559008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0234
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5029283}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2b349e03d2a1b54ba5f03103b90634a
+      internalID: -1786504111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0235
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5025604}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89671770047031e498239a02c869fa35
+      internalID: -1784809263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0236
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5021962}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1f0f48baaf36ad44b45f0ab1380ba44
+      internalID: -652452948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0237
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5018288}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1bfefbd95db9dd4786e04ce04e3ca3e
+      internalID: -617452120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0238
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 3
+        width: 33
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5027933, y: 0.5010973}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89d883744942877449f6ac7ae908ac65
+      internalID: 1182442262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motion_0239
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 3
+        width: 34
+        height: 255
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5010973}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b02a704bdf9493749a888c06d423e58c
+      internalID: 1981093706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      motion_0000: 279343563
+      motion_0001: 1780483640
+      motion_0002: 865727576
+      motion_0003: 2137998135
+      motion_0004: -2101814575
+      motion_0005: -1061379810
+      motion_0006: 515801863
+      motion_0007: -247492822
+      motion_0008: -1376932522
+      motion_0009: -1634664238
+      motion_0010: -1790020307
+      motion_0011: 497124154
+      motion_0012: -819967222
+      motion_0013: 1393568753
+      motion_0014: -617692175
+      motion_0015: -1917766450
+      motion_0016: 1695193098
+      motion_0017: -176430888
+      motion_0018: -247894966
+      motion_0019: 734110743
+      motion_0020: -1886088939
+      motion_0021: -437762529
+      motion_0022: 2106219081
+      motion_0023: -812102758
+      motion_0024: -587097212
+      motion_0025: -957548162
+      motion_0026: 725014903
+      motion_0027: -203142485
+      motion_0028: -315079993
+      motion_0029: -1580548732
+      motion_0030: 893032257
+      motion_0031: 1881950219
+      motion_0032: -392867859
+      motion_0033: -1844072987
+      motion_0034: -768184159
+      motion_0035: 1649585449
+      motion_0036: -1427853679
+      motion_0037: 956462736
+      motion_0038: 320080573
+      motion_0039: -2031189894
+      motion_0040: 2055187551
+      motion_0041: 1087660326
+      motion_0042: 1265154334
+      motion_0043: -1296123154
+      motion_0044: 1102071596
+      motion_0045: 1736554384
+      motion_0046: -991299449
+      motion_0047: 1972856253
+      motion_0048: 2146205856
+      motion_0049: 1327402433
+      motion_0050: -215119495
+      motion_0051: 1761867163
+      motion_0052: -53347346
+      motion_0053: -41344365
+      motion_0054: 114030736
+      motion_0055: -164959027
+      motion_0056: -520396527
+      motion_0057: -1294589141
+      motion_0058: 189598028
+      motion_0059: 1492706702
+      motion_0060: 1773071622
+      motion_0061: -969568036
+      motion_0062: 212405704
+      motion_0063: 703469571
+      motion_0064: -92619644
+      motion_0065: -703875087
+      motion_0066: -471560763
+      motion_0067: 1583804358
+      motion_0068: 793875452
+      motion_0069: 2130940822
+      motion_0070: 1488054587
+      motion_0071: -1605259522
+      motion_0072: 2102493217
+      motion_0073: 191876851
+      motion_0074: 1894540250
+      motion_0075: -422710667
+      motion_0076: -376720441
+      motion_0077: -764879184
+      motion_0078: 800241666
+      motion_0079: -1660483563
+      motion_0080: 666856526
+      motion_0081: 1015170862
+      motion_0082: 1816934939
+      motion_0083: -1455381522
+      motion_0084: -2133498204
+      motion_0085: -1134317106
+      motion_0086: -177142278
+      motion_0087: 160521710
+      motion_0088: 1408108465
+      motion_0089: -1849690064
+      motion_0090: 767889966
+      motion_0091: 760053586
+      motion_0092: 1994364922
+      motion_0093: -1156205875
+      motion_0094: -1021085055
+      motion_0095: -1867541207
+      motion_0096: -1631727876
+      motion_0097: -1631987090
+      motion_0098: -1489601434
+      motion_0099: 800773969
+      motion_0100: 1387367756
+      motion_0101: -1954872678
+      motion_0102: 256256453
+      motion_0103: 229173917
+      motion_0104: 1539911865
+      motion_0105: 210477772
+      motion_0106: -903589589
+      motion_0107: 206062659
+      motion_0108: -1338194317
+      motion_0109: 1164726800
+      motion_0110: 622650809
+      motion_0111: -1435827977
+      motion_0112: 621345825
+      motion_0113: 1067566571
+      motion_0114: -1774465124
+      motion_0115: 2083087214
+      motion_0116: 1196912794
+      motion_0117: 1622239555
+      motion_0118: -213859340
+      motion_0119: -479613785
+      motion_0120: 89213164
+      motion_0121: -1849539188
+      motion_0122: 1528980201
+      motion_0123: 1928252122
+      motion_0124: -1636040545
+      motion_0125: 756300852
+      motion_0126: 1185480065
+      motion_0127: 1432566540
+      motion_0128: -402341072
+      motion_0129: -923805473
+      motion_0130: -1052199210
+      motion_0131: 1427201471
+      motion_0132: 82618149
+      motion_0133: 412871340
+      motion_0134: 989267645
+      motion_0135: 1380195942
+      motion_0136: -1003595830
+      motion_0137: 140415114
+      motion_0138: 350053912
+      motion_0139: -46478863
+      motion_0140: -657018728
+      motion_0141: -788313440
+      motion_0142: -538344878
+      motion_0143: -1396301099
+      motion_0144: 952985480
+      motion_0145: -1463249980
+      motion_0146: -372858017
+      motion_0147: 1493254992
+      motion_0148: -427401599
+      motion_0149: -929779832
+      motion_0150: -383365815
+      motion_0151: 1314593495
+      motion_0152: -1588214281
+      motion_0153: 1149193407
+      motion_0154: -1018180897
+      motion_0155: -387587047
+      motion_0156: -213939513
+      motion_0157: -727780270
+      motion_0158: -297793290
+      motion_0159: -876310782
+      motion_0160: -1376515711
+      motion_0161: -1115056392
+      motion_0162: -972393668
+      motion_0163: 789907194
+      motion_0164: 1972145084
+      motion_0165: -631732172
+      motion_0166: -2015294293
+      motion_0167: 3104476
+      motion_0168: 644312194
+      motion_0169: -671501535
+      motion_0170: 406341659
+      motion_0171: 1345717159
+      motion_0172: -967703438
+      motion_0173: -1013381874
+      motion_0174: -321236727
+      motion_0175: -434443993
+      motion_0176: 832028843
+      motion_0177: -888950316
+      motion_0178: 256917143
+      motion_0179: -2029492811
+      motion_0180: 1902045151
+      motion_0181: -828042462
+      motion_0182: -735797870
+      motion_0183: 1791659860
+      motion_0184: -1504544888
+      motion_0185: -535670250
+      motion_0186: -2117048280
+      motion_0187: 198430816
+      motion_0188: 1514661248
+      motion_0189: -2094635869
+      motion_0190: 26255945
+      motion_0191: -622737476
+      motion_0192: 420652555
+      motion_0193: -1407127468
+      motion_0194: 1562342285
+      motion_0195: -1102392330
+      motion_0196: 1935241313
+      motion_0197: -1161773540
+      motion_0198: -22429833
+      motion_0199: 1095805214
+      motion_0200: -1302845970
+      motion_0201: -959031140
+      motion_0202: 621458610
+      motion_0203: -1072993037
+      motion_0204: -1624129872
+      motion_0205: -1475784549
+      motion_0206: -1813119530
+      motion_0207: -1352405106
+      motion_0208: -2091341888
+      motion_0209: -438346611
+      motion_0210: 1470839874
+      motion_0211: 698678698
+      motion_0212: -324414953
+      motion_0213: -1348396012
+      motion_0214: -151729278
+      motion_0215: -1926332445
+      motion_0216: 1544129083
+      motion_0217: 225031063
+      motion_0218: -261381770
+      motion_0219: -1380001684
+      motion_0220: -486193413
+      motion_0221: -2059873366
+      motion_0222: -1796578003
+      motion_0223: -1462845942
+      motion_0224: 1994311485
+      motion_0225: -1970029690
+      motion_0226: -1950906098
+      motion_0227: 670795214
+      motion_0228: -884212468
+      motion_0229: 1843621418
+      motion_0230: 547116865
+      motion_0231: 1550365885
+      motion_0232: 249837105
+      motion_0233: -1523559008
+      motion_0234: -1786504111
+      motion_0235: -1784809263
+      motion_0236: -652452948
+      motion_0237: -617452120
+      motion_0238: 1182442262
+      motion_0239: 1981093706
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1082 @@
+fileFormatVersion: 2
+guid: 9988635b14159e1409917bca8513ad07
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rage_0565
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1752
+        width: 268
+        height: 290
+      alignment: 9
+      pivot: {x: 0.1038164, y: 0.5593455}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00463d3b9ca6f9a4883c3206d2fe7efb
+      internalID: -1112552524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0572
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1752
+        width: 292
+        height: 290
+      alignment: 9
+      pivot: {x: 0.1229099, y: 0.5586922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab2f92053ea576c4f9f0983bdac9bc0f
+      internalID: 2125211127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0573
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1752
+        width: 295
+        height: 290
+      alignment: 9
+      pivot: {x: 0.1270478, y: 0.5590557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba58ef9dbfe20f0429cf96b1e4387462
+      internalID: 1243293200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0578
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 1752
+        width: 303
+        height: 290
+      alignment: 9
+      pivot: {x: 0.1204373, y: 0.5594646}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac7af31d32bb83e4288c35cadf503c1c
+      internalID: -1024505250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0582
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1752
+        width: 306
+        height: 290
+      alignment: 9
+      pivot: {x: 0.1238627, y: 0.558328}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4384cba16a5aee342a8b4c674843ec3d
+      internalID: -1423907364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0592
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 1752
+        width: 314
+        height: 290
+      alignment: 9
+      pivot: {x: 0.108408, y: 0.5600978}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c71cf201f8fd07646a5172da299b9dfb
+      internalID: -1122193953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0830
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1458
+        width: 286
+        height: 290
+      alignment: 9
+      pivot: {x: 0.8047971, y: 0.5680525}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb6300afaddb9f54a8c94e109e5b8e88
+      internalID: -1371964794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0839
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1458
+        width: 253
+        height: 290
+      alignment: 9
+      pivot: {x: 0.896732, y: 0.5599585}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af4dcbb7caab9414fafd06071e1e8baf
+      internalID: -469805452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0253
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1459
+        width: 310
+        height: 289
+      alignment: 9
+      pivot: {x: 0.7895177, y: 0.5575762}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05cb3ab1e441cd6469295a30ed91db2f
+      internalID: -379681074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0284
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 1459
+        width: 331
+        height: 289
+      alignment: 9
+      pivot: {x: 0.4931661, y: 0.5058988}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dcb77ea2f5c7f241abb585cc215e3da
+      internalID: -310457687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0553
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1459
+        width: 275
+        height: 289
+      alignment: 9
+      pivot: {x: 0.1870018, y: 0.5715057}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3d1de6763fb80f4a8c639ae4b786b5d
+      internalID: -1993674783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0579
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 1459
+        width: 305
+        height: 289
+      alignment: 9
+      pivot: {x: 0.1237109, y: 0.5583324}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 704a87eae11fe124d9ba8f96fb17ca5e
+      internalID: 1783476179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0233
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1166
+        width: 298
+        height: 288
+      alignment: 9
+      pivot: {x: 0.8704, y: 0.5552905}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6ecab5313edcfb4299cd212b0079948
+      internalID: -2021892077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0237
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1166
+        width: 335
+        height: 288
+      alignment: 9
+      pivot: {x: 0.7795549, y: 0.5552336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd60fe3162768f0409be28aed94b9589
+      internalID: 449438956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0252
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 1166
+        width: 318
+        height: 288
+      alignment: 9
+      pivot: {x: 0.7674852, y: 0.5561008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7f68cde79b760343867a46bebac4d03
+      internalID: -1385901416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0286
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 1166
+        width: 311
+        height: 288
+      alignment: 9
+      pivot: {x: 0.5110128, y: 0.4635733}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18e05c1ae3aff1448ba85f582e6098cf
+      internalID: -123960703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0583
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1166
+        width: 304
+        height: 288
+      alignment: 9
+      pivot: {x: 0.1090843, y: 0.5570429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23e52c1b2d5119648a0cbb9c4258d157
+      internalID: -860494412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0835
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 1166
+        width: 262
+        height: 288
+      alignment: 9
+      pivot: {x: 0.8690433, y: 0.5568405}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b2a289706689d844942b09769ad9a14
+      internalID: -1314699076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0841
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 874
+        width: 255
+        height: 288
+      alignment: 9
+      pivot: {x: 0.9013663, y: 0.5561339}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 412677fe8d29fac48b565af3c25a5365
+      internalID: 1246779304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0248
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 875
+        width: 298
+        height: 287
+      alignment: 9
+      pivot: {x: 0.8014727, y: 0.5614214}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 521d68d35cdd6224e9d6cb2476277dd1
+      internalID: 399239973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0250
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 875
+        width: 317
+        height: 287
+      alignment: 9
+      pivot: {x: 0.7636334, y: 0.55805}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 922dd365c4617874f8b6ad8c3a4a473f
+      internalID: -1792593119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0559
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 875
+        width: 262
+        height: 287
+      alignment: 9
+      pivot: {x: 0.1604039, y: 0.5714343}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6ff90eafb2e1e647bfae730898f8ff3
+      internalID: -649669342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0593
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 875
+        width: 318
+        height: 287
+      alignment: 9
+      pivot: {x: 0.1271536, y: 0.5542495}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be02ab1573de0414da3922ba00fef2d7
+      internalID: -1841424559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0595
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 875
+        width: 244
+        height: 287
+      alignment: 9
+      pivot: {x: 0.1352127, y: 0.5547509}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3857020240e2dbc48b770cc849319f87
+      internalID: 573466087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0831
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 875
+        width: 284
+        height: 287
+      alignment: 9
+      pivot: {x: 0.816218, y: 0.5599153}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f74d40cad5fed4f4d9ac12a4745f91cf
+      internalID: -384206072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0241
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 584
+        width: 356
+        height: 286
+      alignment: 9
+      pivot: {x: 0.7500255, y: 0.5524627}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f2a1de365003c04585be334f445514d
+      internalID: 682033760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0242
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 584
+        width: 338
+        height: 286
+      alignment: 9
+      pivot: {x: 0.6877025, y: 0.5551664}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d0c81456d78a7e49bb6a9e1d7e1f82e
+      internalID: -998587426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0247
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 584
+        width: 308
+        height: 286
+      alignment: 9
+      pivot: {x: 0.7789124, y: 0.5617963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e59705bc4bcb699489ac6b162b129684
+      internalID: -1133922664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0251
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 584
+        width: 322
+        height: 286
+      alignment: 9
+      pivot: {x: 0.7602779, y: 0.5549291}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69f5e660a94042e4fbfb86a9ea581152
+      internalID: -1494441951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0295
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 584
+        width: 316
+        height: 286
+      alignment: 9
+      pivot: {x: 0.5272065, y: 0.4477241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7df5c05d12bd55543a65dfc03e565b60
+      internalID: 78394510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0296
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 584
+        width: 307
+        height: 286
+      alignment: 9
+      pivot: {x: 0.5180764, y: 0.4481282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf720b77527aa6242ae2799f319a19ac
+      internalID: 1507921176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0552
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 294
+        width: 272
+        height: 286
+      alignment: 9
+      pivot: {x: 0.199288, y: 0.5565722}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aa664d1fea81eb458bf234db0c5b52b
+      internalID: -1626470087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0575
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 294
+        width: 301
+        height: 286
+      alignment: 9
+      pivot: {x: 0.1479955, y: 0.5534919}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21b0008f36f707c4da409b8580089b4b
+      internalID: 1041988592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0580
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 294
+        width: 306
+        height: 286
+      alignment: 9
+      pivot: {x: 0.1339404, y: 0.5547935}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d34809d8e6c5cd458ce15a2acbcb054
+      internalID: -902928871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0581
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 294
+        width: 306
+        height: 286
+      alignment: 9
+      pivot: {x: 0.129782, y: 0.551637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0ddef3ec33d8e04798340043f4ae67c
+      internalID: 1327344573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0596
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 294
+        width: 242
+        height: 286
+      alignment: 9
+      pivot: {x: 0.1169699, y: 0.5527895}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91dea2c05fd94ad409dd58159a14efd8
+      internalID: 816845257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0597
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 294
+        width: 242
+        height: 286
+      alignment: 9
+      pivot: {x: 0.1091886, y: 0.5527738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 676684c21c5673840baf295f0d847223
+      internalID: 1513603191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0615
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 294
+        width: 254
+        height: 286
+      alignment: 9
+      pivot: {x: 0.0973924, y: 0.5757929}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2b8bdc24e0f6a0419fd39130d48f3fa
+      internalID: 753613462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0619
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 4
+        width: 258
+        height: 286
+      alignment: 9
+      pivot: {x: 0.1129163, y: 0.5650377}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d99ac94e21e8aaa47b3c0563f690e336
+      internalID: 1013739799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0210
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 5
+        width: 291
+        height: 285
+      alignment: 9
+      pivot: {x: 0.7462954, y: 0.5516231}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d060358891c39ab4f9674bba0d4eecb8
+      internalID: -1625799565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0213
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 5
+        width: 304
+        height: 285
+      alignment: 9
+      pivot: {x: 0.7356366, y: 0.553992}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c148d259fcd45d42af7d5467e2611fe
+      internalID: 1697260467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0230
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 5
+        width: 329
+        height: 285
+      alignment: 9
+      pivot: {x: 0.7699887, y: 0.5514476}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d72373c19f60939449334a4a53ee3f11
+      internalID: -705786991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0238
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 5
+        width: 338
+        height: 285
+      alignment: 9
+      pivot: {x: 0.783252, y: 0.5509824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7409eee3ccd9c94dbd7be325178b746
+      internalID: -55294980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rage_0243
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 5
+        width: 349
+        height: 285
+      alignment: 9
+      pivot: {x: 0.6708228, y: 0.5558202}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4be003e1368ffc24eaa2abc9236a4581
+      internalID: 1659268995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      rage_0210: -1625799565
+      rage_0213: 1697260467
+      rage_0230: -705786991
+      rage_0233: -2021892077
+      rage_0237: 449438956
+      rage_0238: -55294980
+      rage_0241: 682033760
+      rage_0242: -998587426
+      rage_0243: 1659268995
+      rage_0247: -1133922664
+      rage_0248: 399239973
+      rage_0250: -1792593119
+      rage_0251: -1494441951
+      rage_0252: -1385901416
+      rage_0253: -379681074
+      rage_0284: -310457687
+      rage_0286: -123960703
+      rage_0295: 78394510
+      rage_0296: 1507921176
+      rage_0552: -1626470087
+      rage_0553: -1993674783
+      rage_0559: -649669342
+      rage_0565: -1112552524
+      rage_0572: 2125211127
+      rage_0573: 1243293200
+      rage_0575: 1041988592
+      rage_0578: -1024505250
+      rage_0579: 1783476179
+      rage_0580: -902928871
+      rage_0581: 1327344573
+      rage_0582: -1423907364
+      rage_0583: -860494412
+      rage_0592: -1122193953
+      rage_0593: -1841424559
+      rage_0595: 573466087
+      rage_0596: 816845257
+      rage_0597: 1513603191
+      rage_0615: 753613462
+      rage_0619: 1013739799
+      rage_0830: -1371964794
+      rage_0831: -384206072
+      rage_0835: -1314699076
+      rage_0839: -469805452
+      rage_0841: 1246779304
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

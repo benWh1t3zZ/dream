@@ -211,6 +211,9 @@ namespace MoonTrial
             var fx=GetComponent<GalleryFeedback>();
             if(weapon==0){
                 lastPrismHit = PrismBounds(Step, Direction);
+#if UNITY_EDITOR
+                WNB.NuIntegration.CombatOverlay.Record(lastPrismHit.center,lastPrismHit.size);
+#endif
                 if(fx)fx.Play("Facet"+Step);
                 gameObject.scene.GetPhysicsScene2D().OverlapBox(
                     lastPrismHit.center, lastPrismHit.size, 0f, filter, hits);
@@ -243,6 +246,9 @@ namespace MoonTrial
                     fx.BurstAt(1,new Vector3(center.x,transform.position.y,transform.position.z),Direction);
                 }else fx.Play(Step==1?"Sweep":"Reverse");
             }
+#if UNITY_EDITOR
+            WNB.NuIntegration.CombatOverlay.Record(center,Vector2.one*(2*range),range);
+#endif
             Physics2D.OverlapCircle(center,range,filter,hits);
         }
         // Arrows have a world-space lifetime independent of the attack clock.
@@ -307,6 +313,19 @@ namespace MoonTrial
                 if(next<=b.distance)continue;
                 bool done=next>=b.range;
                 Physics2D.CircleCast(b.origin+b.dir*b.distance,.095f,b.dir,b.filter,arrows,next-b.distance);
+#if UNITY_EDITOR
+                float end=next;
+                foreach(var h in arrows){
+                    if(!h.collider || h.collider.transform.IsChildOf(transform))continue;
+                    if((b.wall&(1<<h.collider.gameObject.layer))!=0 ||
+                       (!b.pierce && h.collider.GetComponentInParent<IDamageable>()!=null)){
+                        end=b.distance+h.distance;
+                        break;
+                    }
+                }
+                WNB.NuIntegration.CombatOverlay.Record(b.origin+b.dir*((b.distance+end)*.5f),
+                    new Vector2(end-b.distance+.19f,.19f),.095f,Mathf.Atan2(b.dir.y,b.dir.x)*Mathf.Rad2Deg,life:.1f);
+#endif
                 foreach(var entry in arrows){
                     var col=entry.collider;
                     if(!col || col.transform.IsChildOf(transform))continue;

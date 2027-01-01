@@ -1,0 +1,1280 @@
+fileFormatVersion: 2
+guid: f291b124ca91c8a46a6ee854b10e4938
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hit_0575
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1286
+        width: 343
+        height: 216
+      alignment: 9
+      pivot: {x: 0.7688657, y: 0.5768098}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88556275f146d2c47a66e8555df9f91d
+      internalID: 50579817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0652
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 1286
+        width: 84
+        height: 216
+      alignment: 9
+      pivot: {x: 0.2821874, y: 0.4843546}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba896c023c4de6b4489813799d954eff
+      internalID: -1747379007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0668
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 1286
+        width: 137
+        height: 216
+      alignment: 9
+      pivot: {x: 0.1458931, y: 0.6487003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ff097a618184e44e8f2530034b62eb1
+      internalID: 1573874062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0674
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1286
+        width: 149
+        height: 216
+      alignment: 9
+      pivot: {x: 0.1420461, y: 0.6408068}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75ccc58364bd8f847822fee6993a996a
+      internalID: 991319535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0678
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1286
+        width: 159
+        height: 216
+      alignment: 9
+      pivot: {x: 0.1496287, y: 0.6357666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2bfed08b22b5c340adde1e48fa844a4
+      internalID: -662122992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0680
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 1286
+        width: 164
+        height: 216
+      alignment: 9
+      pivot: {x: 0.1529018, y: 0.6264294}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bdf1dc583b66684d859298b411d1ebd
+      internalID: 586039033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0544
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 1287
+        width: 265
+        height: 215
+      alignment: 9
+      pivot: {x: 0.6928535, y: 0.5516516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bac8da53aa1a9394993e9f46f839db76
+      internalID: -1829230473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0665
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 1287
+        width: 131
+        height: 215
+      alignment: 9
+      pivot: {x: 0.1361014, y: 0.6487835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 967313ba3d773e947916e1b9327afaa2
+      internalID: 775775654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0666
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1287
+        width: 134
+        height: 215
+      alignment: 9
+      pivot: {x: 0.141597, y: 0.6477742}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa6491b6777682142800f8abca05e036
+      internalID: 585735067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0675
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 1287
+        width: 152
+        height: 215
+      alignment: 9
+      pivot: {x: 0.1453931, y: 0.6375419}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d6000bdafd9ae94abb209a5b5d11c5b
+      internalID: 1368815799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0676
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 1287
+        width: 154
+        height: 215
+      alignment: 9
+      pivot: {x: 0.1452564, y: 0.6360721}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66abcdde0b23e9948bc665e63cc4e71a
+      internalID: 1264566629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0679
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1067
+        width: 162
+        height: 215
+      alignment: 9
+      pivot: {x: 0.1513343, y: 0.6286241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 391e96f8298acf84ba97d203d4b688cd
+      internalID: 2042532815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0559
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1068
+        width: 314
+        height: 214
+      alignment: 9
+      pivot: {x: 0.7518668, y: 0.5720666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 298b8202354bd104192d1915196e3673
+      internalID: -391003915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0565
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 1068
+        width: 327
+        height: 214
+      alignment: 9
+      pivot: {x: 0.762359, y: 0.5738366}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0648390c673169489c5baff12ec7235
+      internalID: 217026839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0578
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 1068
+        width: 344
+        height: 214
+      alignment: 9
+      pivot: {x: 0.7723856, y: 0.5666837}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fe36baa6ded1e5459c5d9c9f58602b4
+      internalID: -665841309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0664
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1068
+        width: 128
+        height: 214
+      alignment: 9
+      pivot: {x: 0.1361489, y: 0.6488663}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 932eb42d51396a74e913006827faf8ee
+      internalID: 433535268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0574
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 1069
+        width: 342
+        height: 213
+      alignment: 9
+      pivot: {x: 0.7690461, y: 0.5724873}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3be36c01dd887e54a9c6434c655b0375
+      internalID: 1307548718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0545
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 1070
+        width: 271
+        height: 212
+      alignment: 9
+      pivot: {x: 0.6984262, y: 0.5541589}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e87ba6dc6ece55443acd18ced4239c7b
+      internalID: 1653705306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0553
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 851
+        width: 300
+        height: 212
+      alignment: 9
+      pivot: {x: 0.7334599, y: 0.5711463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db5ce443edd782e47b407360cb7e0a3e
+      internalID: -1502328704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0556
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 851
+        width: 307
+        height: 212
+      alignment: 9
+      pivot: {x: 0.7428685, y: 0.5699947}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7d9714e9c74c3b45a8644fc07845365
+      internalID: 1990608356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0567
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 851
+        width: 333
+        height: 212
+      alignment: 9
+      pivot: {x: 0.7659204, y: 0.5696921}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea885ac0eaf02a24ba4334bd67615c13
+      internalID: 1454611425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0568
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 851
+        width: 335
+        height: 212
+      alignment: 9
+      pivot: {x: 0.7670216, y: 0.5710012}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e0ec5ccf6ea39b479f277c49ee3bca3
+      internalID: 876953280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0571
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 851
+        width: 339
+        height: 212
+      alignment: 9
+      pivot: {x: 0.7680638, y: 0.5733198}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bb428804f77a8d4c91b798729eafc72
+      internalID: 1822269652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0546
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 852
+        width: 277
+        height: 211
+      alignment: 9
+      pivot: {x: 0.7031469, y: 0.5580229}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ff9ced39f4b97c4f86f888259a8c255
+      internalID: 123311087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0552
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 636
+        width: 298
+        height: 211
+      alignment: 9
+      pivot: {x: 0.7302323, y: 0.5709788}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4de2f3b6c15dd3244b7ef47dbecda465
+      internalID: 693336887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0554
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 636
+        width: 303
+        height: 211
+      alignment: 9
+      pivot: {x: 0.736301, y: 0.5679792}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75b61003a040d574f83301f58b746989
+      internalID: 904953410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0558
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 636
+        width: 312
+        height: 211
+      alignment: 9
+      pivot: {x: 0.7483166, y: 0.5644528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18aa0105109476c4ca857d9de1ab4734
+      internalID: -1244435090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0560
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 636
+        width: 316
+        height: 211
+      alignment: 9
+      pivot: {x: 0.7540276, y: 0.5645172}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4ccbb2fe98187a428b302daf98f0951
+      internalID: 793493469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0564
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 636
+        width: 325
+        height: 211
+      alignment: 9
+      pivot: {x: 0.7610945, y: 0.5663448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1f75b4a4950b7b4cbf145946bc76037
+      internalID: 295239356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0663
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 636
+        width: 125
+        height: 211
+      alignment: 9
+      pivot: {x: 0.1339313, y: 0.6438266}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f330c0920dab134aa5158a8b773c052
+      internalID: 517530581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0667
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 636
+        width: 135
+        height: 211
+      alignment: 9
+      pivot: {x: 0.1437436, y: 0.6424432}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d99963ffcda2dc4c8d483de69d7b035
+      internalID: 1762274708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0557
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 423
+        width: 310
+        height: 209
+      alignment: 9
+      pivot: {x: 0.7457172, y: 0.5621028}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d38818cac842d045b543c426432bbf7
+      internalID: -965494536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0563
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 423
+        width: 322
+        height: 209
+      alignment: 9
+      pivot: {x: 0.7582986, y: 0.5611291}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9e768ac4b37f1e4cbc85094caaae7b0
+      internalID: -1987149513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0547
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 424
+        width: 282
+        height: 208
+      alignment: 9
+      pivot: {x: 0.7079071, y: 0.563859}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11077f6f5be18834ea1c2f7c3ea7c9e7
+      internalID: 1368390349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0555
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 424
+        width: 305
+        height: 208
+      alignment: 9
+      pivot: {x: 0.7397215, y: 0.5617708}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b731072ebb1cb5f4fa79522cc6afc239
+      internalID: -898387149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0561
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 424
+        width: 318
+        height: 208
+      alignment: 9
+      pivot: {x: 0.7553014, y: 0.5581065}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c4f7751c600de44fabfe6ae6a8deaf9
+      internalID: 1441603025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0562
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 424
+        width: 320
+        height: 208
+      alignment: 9
+      pivot: {x: 0.7572588, y: 0.5588092}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d059fd291c040a4b9c75f20a985924d
+      internalID: -1757928953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0569
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 211
+        width: 336
+        height: 208
+      alignment: 9
+      pivot: {x: 0.7671832, y: 0.5637366}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34944dfedac919e4382d9f92ee45f047
+      internalID: 508481571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0548
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 212
+        width: 285
+        height: 207
+      alignment: 9
+      pivot: {x: 0.7133073, y: 0.5655531}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 566f365925d7021478ec1d8f093376b4
+      internalID: -1931942272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0549
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 212
+        width: 289
+        height: 207
+      alignment: 9
+      pivot: {x: 0.718123, y: 0.5644667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4faa548af82887c409fe935efa1ead80
+      internalID: 2009130460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0550
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 212
+        width: 293
+        height: 207
+      alignment: 9
+      pivot: {x: 0.722355, y: 0.5642733}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc5400967f4af3c45874ddead6180d8f
+      internalID: -155958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0551
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 212
+        width: 295
+        height: 207
+      alignment: 9
+      pivot: {x: 0.7260122, y: 0.5636756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 142db6c833ec5d24d9070799b87971bf
+      internalID: 1318040628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0570
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 213
+        width: 338
+        height: 206
+      alignment: 9
+      pivot: {x: 0.7673881, y: 0.5603457}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e02bb6a8eba84240bfe4b0755ddd98a
+      internalID: -1164631225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0653
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 214
+        width: 90
+        height: 205
+      alignment: 9
+      pivot: {x: 0.2508673, y: 0.4833418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b18ba1b53dd94f4087cad625b77d2f0
+      internalID: 1206435995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0662
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 121
+        height: 205
+      alignment: 9
+      pivot: {x: 0.1332673, y: 0.6341516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ee289b3d81a8a747862d24da7412a30
+      internalID: 2034324666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0661
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 9
+        width: 116
+        height: 198
+      alignment: 9
+      pivot: {x: 0.1343283, y: 0.6210148}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9afced7c9c0afc64bad70163d8b203c7
+      internalID: -1398908970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0654
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 14
+        width: 93
+        height: 193
+      alignment: 9
+      pivot: {x: 0.2087417, y: 0.4858871}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32d8b56521628a74ea3953c8f250f67e
+      internalID: -351189284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0660
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 16
+        width: 112
+        height: 191
+      alignment: 9
+      pivot: {x: 0.142177, y: 0.6069837}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3fee231e34365d41ba9490a847c826f
+      internalID: -403160950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0659
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 20
+        width: 108
+        height: 187
+      alignment: 9
+      pivot: {x: 0.1505556, y: 0.5916779}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b2db00eb546f249be4f56b7f19a99b
+      internalID: -2135337836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0658
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 23
+        width: 104
+        height: 184
+      alignment: 9
+      pivot: {x: 0.1624664, y: 0.5728875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab5378c413de30642917d16842ec48e7
+      internalID: 478380373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0655
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 24
+        width: 95
+        height: 183
+      alignment: 9
+      pivot: {x: 0.1917848, y: 0.4942245}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05f7ae790d690724c8147cf49a033e99
+      internalID: -514881419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0657
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 25
+        width: 101
+        height: 182
+      alignment: 9
+      pivot: {x: 0.1717772, y: 0.5486547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b60b33e1910f5b8449c844ae4b76d78c
+      internalID: -1712868522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_0656
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 26
+        width: 99
+        height: 181
+      alignment: 9
+      pivot: {x: 0.1817499, y: 0.5203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dab7e90bb4bc0e47b4055fdd84ae955
+      internalID: -846959623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      hit_0544: -1829230473
+      hit_0545: 1653705306
+      hit_0546: 123311087
+      hit_0547: 1368390349
+      hit_0548: -1931942272
+      hit_0549: 2009130460
+      hit_0550: -155958
+      hit_0551: 1318040628
+      hit_0552: 693336887
+      hit_0553: -1502328704
+      hit_0554: 904953410
+      hit_0555: -898387149
+      hit_0556: 1990608356
+      hit_0557: -965494536
+      hit_0558: -1244435090
+      hit_0559: -391003915
+      hit_0560: 793493469
+      hit_0561: 1441603025
+      hit_0562: -1757928953
+      hit_0563: -1987149513
+      hit_0564: 295239356
+      hit_0565: 217026839
+      hit_0567: 1454611425
+      hit_0568: 876953280
+      hit_0569: 508481571
+      hit_0570: -1164631225
+      hit_0571: 1822269652
+      hit_0574: 1307548718
+      hit_0575: 50579817
+      hit_0578: -665841309
+      hit_0652: -1747379007
+      hit_0653: 1206435995
+      hit_0654: -351189284
+      hit_0655: -514881419
+      hit_0656: -846959623
+      hit_0657: -1712868522
+      hit_0658: 478380373
+      hit_0659: -2135337836
+      hit_0660: -403160950
+      hit_0661: -1398908970
+      hit_0662: 2034324666
+      hit_0663: 517530581
+      hit_0664: 433535268
+      hit_0665: 775775654
+      hit_0666: 585735067
+      hit_0667: 1762274708
+      hit_0668: 1573874062
+      hit_0674: 991319535
+      hit_0675: 1368815799
+      hit_0676: 1264566629
+      hit_0678: -662122992
+      hit_0679: 2042532815
+      hit_0680: 586039033
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

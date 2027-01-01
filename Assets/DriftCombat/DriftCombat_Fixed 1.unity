@@ -2466,7 +2466,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1140406373}
   - component: {fileID: 1140406377}
-  - component: {fileID: 1140406376}
+  - component: {fileID: 177400003}
   - component: {fileID: 1140406375}
   - component: {fileID: 1140406374}
   - component: {fileID: 3900001}
@@ -2494,6 +2494,7 @@ Transform:
   - {fileID: 1915665616}
   - {fileID: 932922866}
   - {fileID: 2028016302}
+  - {fileID: 177400002}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1140406374
@@ -2582,13 +2583,58 @@ MonoBehaviour:
   testMaxHP: 100
   testHP: 57
   footing: 0
+--- !u!114 &177400003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1140406372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3ca679ea8ab47dbb28cfa0d127a7652, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  prefab: {fileID: 1798567619192119622, guid: 0f9db373c9d1cec4bab9fcffbcc1b554, type: 3}
+--- !u!1 &177400001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 177400002}
+  - component: {fileID: 1140406376}
+  m_Layer: 0
+  m_Name: Hurtbox
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &177400002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 177400001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1140406373}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1140406376
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1140406372}
+  m_GameObject: {fileID: 177400001}
   m_Enabled: 1
   m_Density: 1
   m_Material: {fileID: 6200000, guid: 2265b53ecbf5b5c4eb90791cd7297930, type: 2}

@@ -139,6 +139,7 @@ namespace MoonTrial
         public bool useTestHealth=true;
         [Min(1)] public int testMaxHP=100;
         public int testHP=57;
+        public bool showHealthBar;
         public enum Footing { Dust, Metal, Water }
         public Footing footing;
         readonly AudioClip[] groundSounds=new AudioClip[3];
@@ -148,6 +149,7 @@ namespace MoonTrial
         public bool GroundingLocked => GroundingActive && !loadedFoot;
         bool loadedFoot,stepIn,runOut;
         double groundStart,refillAt;
+        const int RefillSeconds=18;
         AudioSource groundAudio;
         Sprite[][] skillArt;
         SpriteRenderer groundEffect;
@@ -181,7 +183,7 @@ namespace MoonTrial
             groundStart=now;normalX=0;ClearKeyPresses();bufferedAction=ActionInput.None;
         }
         void TickGrounding(double now,bool dodgePressed,bool jumpPressed,bool strikePressed){
-            while(GroundingCharges<2 && now>=refillAt){GroundingCharges++;refillAt+=18;}
+            while(GroundingCharges<2 && now>=refillAt){GroundingCharges++;refillAt+=RefillSeconds;}
             if(!GroundingActive)return;
             if(dead || !IsGrounded || HP<=0){InterruptGrounding();return;}
             double elapsed=now-groundStart;
@@ -193,7 +195,7 @@ namespace MoonTrial
                 if(Health!=null)Health.RestoreHP(amount);else testHP+=amount;
                 if(HP<=before){InterruptGrounding();return;}
                 loadedFoot=true;
-                if(GroundingCharges==2)refillAt=now+18;
+                if(GroundingCharges==2)refillAt=now+RefillSeconds;
                 GroundingCharges--;
                 runOut=axis==Facing;
                 int material=Mathf.Clamp((int)footing,0,2);
@@ -269,7 +271,12 @@ namespace MoonTrial
             VerticalInput = (Input.GetKey(GameControls.Up) ? 1 : 0) - (Input.GetKey(GameControls.Down) ? 1 : 0);
             UpdateExit();
             if(Input.GetKeyDown(KeyCode.R))SelectForm((form+1)%3);
-            else if(Input.GetKeyDown(KeyCode.Alpha1))SelectForm(0);
+            else if(Input.GetKeyDown(KeyCode.Alpha1) || Input.GetKeyDown(KeyCode.Keypad1))
+            {
+                if (TryGetComponent<WNB.NuIntegration.NuSpawner>(out var spawner) && spawner.isActiveAndEnabled)
+                    spawner.Spawn(this);
+                else if (Input.GetKeyDown(KeyCode.Alpha1)) SelectForm(0);
+            }
             else if(Input.GetKeyDown(KeyCode.Alpha2))SelectForm(1);
             else if(Input.GetKeyDown(KeyCode.Alpha3))SelectForm(2);
             bool jump = Input.GetKeyDown(GameControls.Jump);
@@ -430,6 +437,7 @@ namespace MoonTrial
         {
             if(!Application.isPlaying || !dead)return;
             dead=false;dashReady=0;second=false;
+            if (!groundingHealth && useTestHealth && testHP<=0) testHP=testMaxHP;
             SetInvulnerable(false);
             ClearKeyPresses();bufferedAction=ActionInput.None;
             view.Clear();view.Play("Idle",Time.timeAsDouble);
@@ -738,8 +746,46 @@ namespace MoonTrial
             IsDashing = false;
         }
 
+        GUIStyle healthText;
+        void DrawHealthBar()
+        {
+            int max=Mathf.Max(1,Cap), hp=dead?0:Mathf.Clamp(HP,0,max);
+            float w=Mathf.Clamp(Screen.width*.24f,196,300);
+            Rect safe=Screen.safeArea;
+            float x=safe.xMin+16, y=Screen.height-safe.yMax+(showDebug?144:16);
+            var old=GUI.color;
+            void Fill(float left,float top,float width,float height,Color color)
+            {
+                if(width<=0)return;
+                GUI.color=color;
+                GUI.DrawTexture(new Rect(x+left,y+top,width,height),Texture2D.whiteTexture);
+            }
+            Color gold=new Color32(248,207,143,255);
+            Fill(-2,-2,w+4,28,new Color32(15,10,33,220));
+            Fill(0,0,w,24,gold);
+            Fill(1,1,w-2,22,new Color32(34,20,52,255));
+            float length=(w-6)*hp/max;
+            Fill(3,3,length,18,new Color32(172,35,70,255));
+            Fill(3,3,length,3,new Color32(255,113,109,255));
+            for(int i=1;i<10;i++)Fill(3+(w-6)*i/10,16,1,5,gold);
+            GUI.color=Color.white;
+            if(healthText==null)healthText=new GUIStyle(GUI.skin.label){
+                fontSize=13,fontStyle=FontStyle.Bold,alignment=TextAnchor.MiddleCenter,
+                normal={textColor=Color.white}
+            };
+            GUI.Label(new Rect(x,y-1,w,24),$"HP   {hp} / {max}",healthText);
+            float remaining=GroundingCharges<2 ? Mathf.Max(0,(float)(refillAt-Time.timeAsDouble)) : 0;
+            Fill(-2,29,w+4,29,new Color32(15,11,34,225));
+            Fill(0,55,w*(1-remaining/RefillSeconds),2,new Color32(111,239,220,255));
+            GUI.color=Color.white;
+            string cooldown=GroundingCharges==2 ? "已充满" : $"下次 {Mathf.CeilToInt(remaining)}秒";
+            GUI.Label(new Rect(x,y+29,w,24),$"U  感官着地   {GroundingCharges}/2   {cooldown}",healthText);
+            GUI.color=old;
+        }
+
         void OnGUI()
         {
+            if(showHealthBar && Event.current.type==EventType.Repaint)DrawHealthBar();
             if (!showDebug || view==null) return;
             GUI.Box(new Rect(12,106,380,28),$"U   HP {HP}/{Cap}   Charges {GroundingCharges}/2   {(GroundingLocked ? "PRESS" : GroundingActive ? "PLANTED" : "")}");
             GUI.Box(new Rect(12, 12, 510, 68),

@@ -37,9 +37,15 @@ namespace MoonTrial
         public float inputBufferTime = 0.12f;
 
         [Header("棱镜闪避 · 冷却按秒，无敌按物理步")]
+        [Min(0f), Tooltip("地面和空中闪避共用的水平距离（Unity 单位），不叠加跑步位移。")]
+        public float dashDistance = 3.9f;
         [Min(0)] public int dashInvincibleFrames = 15;
         [Min(0)] public float dashCooldown = 0.325f;
         public bool allowAirDash = true;
+        [Tooltip("地面闪避跨过缝隙时，仅在前方有可达的同高平台时保持高度。")]
+        public bool dashAcrossGaps = true;
+        [Range(0f, 0.1f), Tooltip("允许跨越的两个平台顶面高度差（Unity 单位）。")]
+        public float dashHeightTolerance = 0.05f;
         public bool showDebug = true;
         [Header("1 棱镜  2 弓  3 重锤")]
         public int startingForm;
@@ -106,7 +112,10 @@ namespace MoonTrial
         double dashReady;
         int dashFrame;
         
-        float? gravityBeforeAirDash;
+        float? gravityBeforeDash;
+        float dashStartY, dashFloorY;
+        Collider2D lastSupport, dashLanding;
+        readonly Collider2D[] dashSurfaces = new Collider2D[8];
         float soleHalfWidth;
         int hurtboxLayer;
         int ignoredLayer;
@@ -352,8 +361,8 @@ namespace MoonTrial
                     continue;
 
                 // 以物理引擎的支撑接触为准，避免几何边界与接触容差不一致而误判离地。
-                var platform = contact.collider == bodyCollider ? contact.otherCollider : contact.collider;
-                lastPlatform = platform.bounds;
+                lastSupport = contact.collider == bodyCollider ? contact.otherCollider : contact.collider;
+                lastPlatform = lastSupport.bounds;
                 return true;
             }
             return false;
@@ -366,8 +375,9 @@ namespace MoonTrial
             IsGrounded = OnFloor(vy, foot);
             if (IsGrounded)
             {
-                // 只在落地那一帧刷新，站在地面上连续闪避仍要等冷却。
-                if (!wasGrounded) dashReady = now;
+                // 跨缝后的接地属于同一次地面闪避，保留其冷却。
+                if (dashLanding && lastSupport == dashLanding) RestoreDashGravity();
+                else if (!wasGrounded) dashReady = now;
                 JumpCount = 0;
                 airJumpUsed = airDashUsed = false;
                 GroundJumpAvailable = true;
@@ -438,20 +448,133 @@ namespace MoonTrial
             dashStart=now;
             IsDashing=true;dashFrame=0;
             dashReady=now+DashEnd/60.0+dashCooldown;
-            if(air){savedY=Velocity.y;gravityBeforeAirDash=body.gravityScale;body.gravityScale=0;}
+            if(air){savedY=Velocity.y;gravityBeforeDash=body.gravityScale;body.gravityScale=0;}
+            else {dashStartY=body.position.y;dashFloorY=lastPlatform.max.y;}
             bufferedAction=ActionInput.None;
         }
         float Travel(float f)
         {
-            float d=Mathf.SmoothStep(0,468,Mathf.InverseLerp(air?8:0,air?21:interrupted?14:20,f))*Units;
-            if(!air&&runExit)d+=moveSpeed*Mathf.Clamp(f,0,DashEnd)/60;
-            return d;
+            float progress = Mathf.InverseLerp(air ? 8f : 0f, air ? 21f : interrupted ? 14f : 20f, f);
+            return Mathf.SmoothStep(0f, dashDistance, progress);
         }
+        bool TryFindDashLanding(float edge, float reach, out Collider2D landing)
+        {
+            landing = null;
+            if (reach <= 0f) return false;
+
+            // 从出发平台边缘查到闪避结束时脚底能踩到的位置，墙和高台也要参与遮挡。
+            float bottom = dashFloorY - dashHeightTolerance - Physics2D.defaultContactOffset;
+            float height = bodyCollider.bounds.max.y - bottom;
+            var center = new Vector2(edge + Facing * reach * 0.5f, bottom + height * 0.5f);
+            var filter = new ContactFilter2D { useTriggers = false };
+            filter.SetLayerMask(groundLayer);
+            int count = gameObject.scene.GetPhysicsScene2D().OverlapBox(
+                center, new Vector2(reach, height), 0f, filter, dashSurfaces);
+            if (count == dashSurfaces.Length) return false;
+
+            float nearest = reach;
+            for (int i = 0; i < count; i++)
+            {
+                var surface = dashSurfaces[i];
+                if (surface == lastSupport || surface.attachedRigidbody == body) continue;
+                Bounds bounds = surface.bounds;
+                float gap = (bounds.center.x - edge) * Facing - bounds.extents.x;
+                if (gap >= nearest) continue;
+                nearest = gap;
+                landing = surface;
+            }
+            // 当前关卡的平台均为水平矩形。斜坡或其他形状继续使用正常物理碰撞。
+            if (nearest <= 0f || !(landing is BoxCollider2D) ||
+                Mathf.Abs(landing.transform.up.y) < 0.9999f ||
+                Mathf.Abs(landing.bounds.max.y - dashFloorY) > dashHeightTolerance + 0.00001f)
+            {
+                landing = null;
+                return false;
+            }
+            return true;
+        }
+
+        bool TryClearDashEdge(float lift, float step)
+        {
+            if (lift <= 0.00001f) return true;
+            // 第一步就贴着平台时，先检查头顶和本步前方，再补足微小的高度差。
+            if (lift > dashHeightTolerance + 2f * Physics2D.defaultContactOffset) return false;
+            Bounds bounds = bodyCollider.bounds;
+            float height = lift + 2f * Physics2D.defaultContactOffset;
+            var center = new Vector2(bounds.center.x + Facing * step * 0.5f, bounds.max.y + height * 0.5f);
+            var filter = new ContactFilter2D { useTriggers = false };
+            filter.SetLayerMask(groundLayer);
+            if (gameObject.scene.GetPhysicsScene2D().OverlapBox(center,
+                new Vector2(bounds.size.x + step, height), 0f, filter, dashSurfaces) != 0) return false;
+
+            body.position += Vector2.up * lift;
+            return true;
+        }
+
+        void UpdateDashHeight(float frame, float dt, ref Vector2 velocity)
+        {
+            if (!dashAcrossGaps) { RestoreDashGravity(); return; }
+            float remaining = Travel(DashEnd) - Travel(frame);
+            float step = velocity.x * Facing * dt;
+            float skin = Physics2D.defaultContactOffset;
+            float front = step + bodyCollider.bounds.extents.x + skin;
+            if (!dashLanding)
+            {
+                if (gravityBeforeDash.HasValue) RestoreDashGravity();
+                if (!IsGrounded || !(lastSupport is BoxCollider2D) ||
+                    Mathf.Abs(lastSupport.transform.up.y) < 0.9999f) return;
+                float edge = Facing > 0 ? lastPlatform.max.x : lastPlatform.min.x;
+                float toEdge = (edge - body.position.x) * Facing;
+                // 窄缝中前脚可能先于角色中心碰到对岸。
+                if (toEdge > front ||
+                    !TryFindDashLanding(edge, remaining - toEdge + soleHalfWidth, out dashLanding)) return;
+            }
+
+            Bounds target = dashLanding.bounds;
+            float distance = (target.center.x - body.position.x) * Facing - target.extents.x;
+            float rise = target.max.y - dashFloorY;
+            if (!dashLanding.isActiveAndEnabled || distance > remaining + soleHalfWidth ||
+                Mathf.Abs(rise) > dashHeightTolerance + 0.00001f)
+            {
+                RestoreDashGravity();
+                return;
+            }
+
+            // 前脚已越过平台边缘，恢复下落，等真实接触再结算接地。
+            float toeGap = distance - soleHalfWidth;
+            if (toeGap < -skin)
+            {
+                ResumeGravity();
+                return;
+            }
+            if (distance <= front)
+            {
+                float holdY = dashStartY + rise;
+                // 脚尖恰好停在边角时避开两个碰撞体的接触容差，防止解算出斜向冲量。
+                if (Mathf.Abs(toeGap) <= 2f * skin || Mathf.Abs(toeGap - step) <= 2f * skin)
+                    holdY = Mathf.Max(holdY, target.max.y + 2f * skin + 0.001f);
+                if (!TryClearDashEdge(holdY - body.position.y, step))
+                {
+                    RestoreDashGravity();
+                    return;
+                }
+            }
+            if (!gravityBeforeDash.HasValue) gravityBeforeDash = body.gravityScale;
+            body.gravityScale = 0f;
+            velocity.y = 0f;
+        }
+
         void RestoreDashGravity()
         {
-            if (!gravityBeforeAirDash.HasValue) return;
-            if (body) body.gravityScale = gravityBeforeAirDash.Value;
-            gravityBeforeAirDash = null;
+            dashLanding = null;
+            ResumeGravity();
+        }
+
+        void ResumeGravity()
+        {
+            if (!gravityBeforeDash.HasValue) return;
+            if (body) body.gravityScale = gravityBeforeDash.Value;
+            gravityBeforeDash = null;
         }
 
         void SetInvulnerable(bool active)
@@ -508,7 +631,8 @@ namespace MoonTrial
                     gallery.BurstAt(2,transform.position+new Vector3(0,122*Units,0),Facing);
                 }
                 IsDashing=false; SetInvulnerable(false);
-                if(air){RestoreDashGravity();v.y=savedY;}
+                RestoreDashGravity();
+                if(air)v.y=savedY;
                 if(IsGrounded && axis!=0){
                     landPending=false;
                     view.Play("Run",now,air?0:36,RunRate);
@@ -530,6 +654,7 @@ namespace MoonTrial
                 SetInvulnerable(dashFrame++ < dashInvincibleFrames);
                 v.x=Facing*(Travel(f+60*dt)-Travel(f))/dt;
                 if(air)v.y=0;
+                else UpdateDashHeight(f,dt,ref v);
                 Velocity=v;ClearKeyPresses();return;
             }
             bool held=IsAttacking;

@@ -19,17 +19,27 @@ namespace WNB.NuIntegration
         static readonly Color friendly = new Color32(255,220,87,255), danger = new Color32(255,82,66,255);
         static bool visible;
         static string result;
+        static string lastWeapon;
+        public static void WeaponContact(int form,int step,Vector2 point,string target)
+        {
+            if(!visible)return;
+            lastWeapon=$"{(form==0?"棱镜":form==1?"弓":"重锤")} {step}  →  {target}";
+            Record(point,new Vector2(.32f,.025f));
+            Record(point,new Vector2(.025f,.32f));
+        }
         static GUIStyle label;
 
         public static void Reset(bool enabled)
         {
             marks.Clear();
             visible=enabled;
+            lastWeapon=null;
             result="等待出招";
         }
         public static void Toggle()
         {
             visible=!visible;
+            lastWeapon=null;
             marks.Clear();
             result="等待出招";
         }
@@ -95,7 +105,7 @@ namespace WNB.NuIntegration
             float x=Screen.safeArea.xMin+16,y=Screen.height-Screen.safeArea.yMax+
                 (player.showDebug?210:player.showHealthBar?82:16);
             GUI.color=new Color32(15,11,34,218);
-            GUI.DrawTexture(new Rect(x,y,visible?262:174,visible?100:30),Texture2D.whiteTexture);
+            GUI.DrawTexture(new Rect(x,y,visible?292:174,visible?148:30),Texture2D.whiteTexture);
             GUI.color=Color.white;
             GUI.Label(new Rect(x+10,y+3,240,24),visible?
                 "<b>F2  判定框   <color=#72FFC0>开启</color></b>":
@@ -104,6 +114,9 @@ namespace WNB.NuIntegration
                 GUI.Label(new Rect(x+10,y+26,245,23),"<color=#4EF0FF>主角受击</color>      <color=#FF75C9>怒受击</color>",label);
                 GUI.Label(new Rect(x+10,y+49,245,23),"<color=#FFDC57>主角攻击</color>      <color=#FF5242>怒攻击</color>",label);
                 GUI.Label(new Rect(x+10,y+72,245,23),result,label);
+                GUI.Label(new Rect(x+10,y+120,275,23),lastWeapon??"等待武器命中",label);
+                GUI.Label(new Rect(x+10,y+96,275,23),
+                    $"{player.LastHit}  硬直 {player.StunLeft:F2}  保护 {player.ProtectionLeft:F2}",label);
             }
             GUI.color=old;
         }

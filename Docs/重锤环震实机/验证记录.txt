@@ -1,0 +1,13 @@
+Logs/RingCheck.log:Ring frame 005 pit 005 pose 025
+Logs/RingCheck.log:Ring frame 014 pit 005 pose 034
+Logs/RingCheck.log:Ring frame 026 pit 005 pose 046
+Logs/RingCheck.log:Ring frame 040 pit 005 pose 009
+Logs/RingCheck.log:Ring frame 048 pit 048 pose 017
+Logs/RingCheck.log:Ring world lock + lifetime PASS
+Logs/NightV3Test.log:Slam timeline PASS: 41 frames x 2 directions
+Logs/NightV3Test.log:AirCombo + HammerAnchor + EnemyHP PASS
+Logs/NightV3Test.log:WeaponChecks PASS
+Logs/NightV3Test.log:PlayerHitSmoke PASS
+命中 RingSingleHit，方向 1，剩余生命 36
+Single damage PASS: final HP 36
+Ring world lock + lifetime PASS

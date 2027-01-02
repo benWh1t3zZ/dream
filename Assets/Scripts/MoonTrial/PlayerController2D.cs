@@ -94,7 +94,98 @@ namespace MoonTrial
         public bool AirJumpAvailable => allowAirJump && !airJumpUsed;
         public bool IsGrounded { get; private set; }
         public bool IsDashing { get; private set; }
-        public bool IsInvulnerable { get; private set; }
+        bool dashProtected;
+        public bool IsInvulnerable => dashProtected || Time.timeAsDouble < protectedUntil;
+
+        [Header("受击 · 硬直与保护按秒，击退按世界单位")]
+        [Min(.02f)] public float lightStun=.12f, heavyStun=.30f, airStun=.18f;
+        [Min(0)] public float lightPush=.4f, heavyPush=1.2f, airPush=.6f;
+        [Min(0)] public float hitProtection=.25f, heavyProtection=.4f;
+        [Tooltip("按播放顺序填写，留空时使用当前武器的内置受击帧")]
+        public Sprite[] lightHitFrames,heavyHitFrames,airHitFrames;
+        readonly Sprite[][] builtInHits=new Sprite[9][];
+        void LoadHitFrames(){
+            string[] types={"Light","Heavy","Air"};
+            for(int w=0;w<Forms.Length;w++)for(int k=0;k<types.Length;k++){
+                var frames=Resources.LoadAll<Sprite>("PrismFollow/Hit/"+Forms[w]+"/"+types[k]);
+                System.Array.Sort(frames,(a,b)=>string.CompareOrdinal(a.name,b.name));
+                builtInHits[3*w+k]=frames;
+            }
+        }
+        double hitStart,hitEnd,protectedUntil;
+        float pushDistance,hitAngle;
+        Sprite[] hitFrames;
+        Quaternion restRotation;
+        Color restColor;
+        bool reacting;
+        public string LastHit {get;private set;}="未受击";
+        public float StunLeft => Mathf.Max(0,(float)(hitEnd-Time.timeAsDouble));
+        public float ProtectionLeft => Mathf.Max(0,(float)(protectedUntil-Time.timeAsDouble));
+
+        public bool ReceiveHit(int damage,int direction,bool heavy)
+        {
+            if(!isActiveAndEnabled || dead || IsInvulnerable || damage<=0 || view==null)return false;
+            int sign=direction==0?-Facing:System.Math.Sign(direction);
+            int before=HP;
+            if(groundingHealth){
+                if(!(groundingHealth is IDamageable receiver))return false;
+                receiver.TakeDamage(damage,Vector2.right*sign);
+            }else if(useTestHealth)testHP=Mathf.Max(0,testHP-damage);
+            else return false;
+            if(!dead && HP>=before)return false;
+            bool airHit=!IsGrounded;
+            if(gallery && hurtbox){
+                var box=hurtbox.bounds;
+                gallery.PlayerImpact(box.center+new Vector3(-sign*box.extents.x*.7f,box.extents.y*.23f,0),sign,heavy,airHit);
+            }
+            LastHit=(airHit?"空中":heavy?"重击":"轻击")+" -"+(before-HP);
+            if(dead || HP<=0){Die();return true;}
+            EndReaction();
+            InterruptGrounding();
+            targetForm=-1;
+            if(attack)attack.Cancel();
+            RestoreDashGravity();
+            IsDashing=false;
+            ClearKeyPresses();
+            bufferedAction=ActionInput.None;
+            normalX=0;
+            hitStart=Time.timeAsDouble;
+            float duration=Mathf.Max(.02f,airHit?airStun:heavy?heavyStun:lightStun);
+            hitEnd=hitStart+duration;
+            protectedUntil=hitStart+Mathf.Max(duration,heavy?heavyProtection:hitProtection);
+            SetInvulnerable(false);
+            pushDistance=sign*(airHit?airPush:heavy?heavyPush:lightPush);
+            hitAngle=-sign*(airHit?16f:heavy?22f:10f);
+            hitFrames=airHit?airHitFrames:heavy?heavyHitFrames:lightHitFrames;
+            if(hitFrames==null || hitFrames.Length==0)
+                hitFrames=builtInHits[3*form+(airHit?2:heavy?1:0)];
+            Face(-sign);
+            view.Clear();
+            restRotation=art.transform.localRotation;
+            restColor=art.color;
+            reacting=true;
+            DrawReaction(hitStart);
+            return true;
+        }
+        void EndReaction()
+        {
+            if(!reacting)return;
+            if(art){art.transform.localRotation=restRotation;art.color=restColor;}
+            reacting=false;
+        }
+        void DrawReaction(double now)
+        {
+            float t=Mathf.Clamp01((float)((now-hitStart)/(hitEnd-hitStart)));
+            int count=hitFrames?.Length??0;
+            if(count>0){
+                var frame=hitFrames[Mathf.Min(count-1,(int)(t*count))];
+                if(frame)art.sprite=frame;
+            }else{
+                float lean=t<.22f?Mathf.Lerp(.35f,1,t/.22f):1-Mathf.SmoothStep(0,1,(t-.22f)/.78f);
+                art.transform.localRotation=restRotation*Quaternion.Euler(0,0,hitAngle*lean);
+            }
+            art.color=Color.Lerp(new Color(1,.35f,.38f,restColor.a),restColor,t*2.5f);
+        }
         public bool IsAttacking => attack && attack.isActiveAndEnabled && attack.IsAttacking;
 
         PlayerAttack2D attack;
@@ -254,7 +345,7 @@ namespace MoonTrial
             ignoredLayer = LayerMask.NameToLayer("Ignore Raycast");
             CacheSoleWidth();
             view = new PrismPlayback(art);
-            view.Prepare();LoadGrounding();
+            view.Prepare();LoadGrounding();LoadHitFrames();
             form=Mathf.Clamp(startingForm,0,2);view.Weapon=Weapon;
             if(!view.Ready){enabled=false;return;}
             if(animator) animator.enabled=false;
@@ -266,6 +357,11 @@ namespace MoonTrial
 
         void Update()
         {
+            if(protectedUntil>0 && Time.timeAsDouble>=protectedUntil){
+                protectedUntil=0;
+                SetInvulnerable(dashProtected);
+            }
+            if(StunLeft>0){ClearKeyPresses();return;}
 #if ENABLE_LEGACY_INPUT_MANAGER
             axis = (Input.GetKey(GameControls.Right) ? 1 : 0) - (Input.GetKey(GameControls.Left) ? 1 : 0);
             VerticalInput = (Input.GetKey(GameControls.Up) ? 1 : 0) - (Input.GetKey(GameControls.Down) ? 1 : 0);
@@ -281,7 +377,7 @@ namespace MoonTrial
             else if(Input.GetKeyDown(KeyCode.Alpha3))SelectForm(2);
             bool jump = Input.GetKeyDown(GameControls.Jump);
             bool dash = Input.GetKeyDown(GameControls.Dash);
-            bool strike = IsGrounded && Input.GetKeyDown(GameControls.Attack);
+            bool strike = Input.GetKeyDown(GameControls.Attack);
             double skillNow=Time.timeAsDouble;
             TickGrounding(skillNow,dash,jump,strike);
             if(!dash && !jump && !strike && Input.GetKeyDown(KeyCode.U))TryGrounding(skillNow);
@@ -425,6 +521,8 @@ namespace MoonTrial
         public void Die()
         {
             if(!Application.isPlaying || dead || view==null)return;
+            RestoreSlamPose();
+            EndReaction();hitEnd=protectedUntil=0;
             InterruptGrounding();targetForm=-1;dead=true;deathStart=Time.timeAsDouble;
             if(attack)attack.Cancel();
             IsDashing=false;RestoreDashGravity();SetInvulnerable(false);
@@ -587,12 +685,12 @@ namespace MoonTrial
 
         void SetInvulnerable(bool active)
         {
-            IsInvulnerable = active;
+            dashProtected = active;
             if (!hurtbox) return;
 
             // 不增删刚体的碰撞形状，避免在平台边缘丢失接触。
             // 层过滤攻击查询，excludeLayers 过滤触发器接触。
-            bool hittable = !active && !dead && isActiveAndEnabled;
+            bool hittable = !IsInvulnerable && !dead && isActiveAndEnabled;
             int layer = hittable ? hurtboxLayer : ignoredLayer;
             int excluded = hittable ? groundLayer.value : ~0;
             if (hurtbox.gameObject.layer != layer) hurtbox.gameObject.layer = layer;
@@ -609,8 +707,16 @@ namespace MoonTrial
             Vector2 v=Velocity;
             bool before=IsGrounded;
             UpdateJumpBudget(v.y,now);
+            if(now<hitEnd){
+                float duration=(float)(hitEnd-hitStart);
+                float t=Mathf.Clamp01((float)(now-hitStart)/duration);
+                float next=Mathf.Clamp01(t+dt/duration);
+                v.x=pushDistance*(next-t)*(2-t-next)/dt;
+                Velocity=v;
+                ClearKeyPresses();
+                return;
+            }
             if(!before && IsGrounded){landPending=true;if(gallery && v.y<-.5f)gallery.Play("Land",.75f);}
-            if(gallery)gallery.Steps(IsGrounded && !IsAttacking && !IsDashing && !GroundingLocked?Mathf.Abs(v.x):0,form==2);
             if(GroundingActive && !IsGrounded)InterruptGrounding();
             if(GroundingLocked){
                 float fraction=Mathf.Clamp01((float)((now-groundStart+dt*.5)*2));
@@ -648,11 +754,6 @@ namespace MoonTrial
                 else if(!air) view.Play("Idle",now,form==0?0:26);
             }
             ReadActionBuffer(now);
-            if(!IsGrounded){
-                attackKey=false;
-                if(bufferedAction==ActionInput.Attack)bufferedAction=ActionInput.None;
-                if(IsAttacking)attack.Cancel();
-            }
             // A dodge requested on the damage tick is processed before the hit.
             if(!IsDashing && dashKey && now+.00001>=dashReady && (IsGrounded || (allowAirDash && !airDashUsed)))
                 StartDash(now);
@@ -682,14 +783,16 @@ namespace MoonTrial
                     v.y=jumpSpeed; view.Play(second?"DoubleJump":"Jump",now,second?0:14);
                     bufferedAction=ActionInput.None;
                 }
-                else if(IsGrounded && !held && attackKey && attack && attack.isActiveAndEnabled){
-                    attack.Configure(form,false);attack.TryStart(now,Facing);
+                else if(!held && attackKey && attack && attack.isActiveAndEnabled){
+                    attack.Configure(form,!IsGrounded);attack.TryStart(now,Facing);
                     if(IsAttacking)bufferedAction=ActionInput.None;
                 }
             }
             if(IsAttacking){
                 Face(attack.Direction);
-                v.x=attack.LandStride ? axis*moveSpeed*Mathf.SmoothStep(.28f,1,attack.Frame(now)/8f) : attack.HorizontalSpeed(now,dt,Units);
+                if(!IsGrounded){if(allowAirControl)normalX=axis*moveSpeed;v.x=normalX;}
+                else v.x=attack.LandStride ? axis*moveSpeed*Mathf.SmoothStep(.28f,1,attack.Frame(now)/8f) : attack.HorizontalSpeed(now,dt,Units);
+                if(IsGrounded && v.x!=0f)v.x=attack.LimitApproach(v.x,dt,hurtbox.bounds);
             }
             else v.x=normalX;
             if(!IsGrounded && v.y<=0){
@@ -699,15 +802,36 @@ namespace MoonTrial
             }
             Velocity=v;ClearKeyPresses();
         }
+        Vector3 slamRest;
+        bool shiftedSlam;
+        void RestoreSlamPose(){
+            if(shiftedSlam && art)art.transform.localPosition=slamRest;
+            shiftedSlam=false;
+        }
         bool landPending;
+        int runSoundFrame;
         void LateUpdate()
         {
+            runSoundFrame=-1;
+            DrawPlayer();
+            if(gallery)gallery.Steps(runSoundFrame,form==2);
+        }
+        void DrawPlayer()
+        {
+            RestoreSlamPose();
             if(view==null || !view.Ready)return;
             double now=Time.timeAsDouble;
+            if(reacting && now<hitEnd){DrawReaction(now);return;}
+            EndReaction();
             view.UpdateOrbit(now,prismOrbit && !GroundingActive && form==0 && !dead && !ChangingForm,IsAttacking,IsDashing,IsGrounded,Velocity.x,Velocity.y,Units,orbitDelay,orbitPeriod);
             view.Effects(now);
             if(ShowGrounding(now))return;
-            if(ChangingForm){view.Show(transition,ChangeFrame(now));return;}
+            if(ChangingForm){
+                float frame=ChangeFrame(now);
+                view.Show(transition,frame);
+                if(runningChange && IsGrounded)runSoundFrame=(gaitStart+Mathf.Min(41,(int)frame))%42;
+                return;
+            }
             if(dead){view.Show("Death",view.Elapsed(now));return;}
             if(IsDashing){
                 float f=(float)((now-dashStart)*60);
@@ -725,13 +849,31 @@ namespace MoonTrial
                 }
                 return;
             }
-            if(IsAttacking){view.Show(attack.Clip,attack.Frame(now));landPending=false;return;}
+            if(IsAttacking){
+                float frame=attack.DisplayFrame(now);
+                view.Show(attack.Clip,frame);
+                if(attack.SlamPose(frame,art.sprite,out Vector2 shift))
+                    view.Show("HammerExit2",attack.CleanExitFrame(frame));
+                else {
+                    // Calculate anchoring with the original rig before switching to the matching clean pose.
+                    if(gallery && attack.weapon==2 && attack.Step==3)
+                        art.sprite=gallery.HammerPose(attack.Recovering,frame,art.sprite);
+                    if(shift!=Vector2.zero && art.transform!=transform){
+                        shiftedSlam=true;slamRest=art.transform.localPosition;
+                        art.transform.position+=(Vector3)shift;
+                    }
+                }
+                landPending=false;return;
+            }
             view.Locomotion(now,IsGrounded,axis!=0,Velocity.y,second,landPending,RunRate);
+            if(IsGrounded && axis!=0)runSoundFrame=(int)view.RunPhase(now);
             if(IsGrounded)second=false;
             landPending=false;
         }
         void OnDisable()
         {
+            RestoreSlamPose();
+            EndReaction();hitEnd=protectedUntil=0;
             InterruptGrounding();if(groundEffect)Object.Destroy(groundEffect.gameObject);
             targetForm=-1;if(view!=null && art)view.Clear();
             if(attack)attack.Cancel();

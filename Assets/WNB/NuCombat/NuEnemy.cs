@@ -6,7 +6,7 @@ using MoonTrial;
 namespace WNB.NuCombat
 {
     [RequireComponent(typeof(SpriteRenderer),typeof(CapsuleCollider2D))]
-    public sealed class NuEnemy : MonoBehaviour, IDamageable
+    public sealed class NuEnemy : MonoBehaviour, IConfirmedDamageable
     {
         [Serializable] public sealed class Track {
             public string id;
@@ -26,7 +26,6 @@ namespace WNB.NuCombat
         SpriteRenderer art;
         CapsuleCollider2D hurt;
         float clock;
-        bool warned;
         int previous=-1;
         string last;
         Vector2 lastKnown;
@@ -46,13 +45,28 @@ namespace WNB.NuCombat
             if(attacks&&(attacks.hitLayers.value&(1<<gameObject.layer))==0)
                 Debug.LogWarning("玩家 hitLayers 未包含怒所在层。",this);
         }
-        public void TakeDamage(int amount,Vector2 dir){
-            if(!enabled||Brain==null||Brain.Dead||amount<=0)return;
+        public void TakeDamage(int amount,Vector2 dir)=>TryTakeDamage(amount,dir);
+        // Total world distance over seven stagger ticks, before terrain clipping.
+        static readonly float[][] PushDistance={
+            new[]{.60f,.65f,.78f},
+            new[]{.55f,.56f,.55f,.58f,.68f},
+            new[]{.70f,.78f,.94f}
+        };
+        float pushDistance=.532f;
+        public bool TryTakeDamage(int amount,Vector2 dir)=>TryTakeDamage(amount,dir,-1,0);
+        internal bool TryTakeDamage(int amount,Vector2 dir,int form,int stage){
+            if(!isActiveAndEnabled||Brain==null||Brain.Dead||amount<=0)return false;
             int before=Brain.DamageStage;
             if(player)lastKnown=Target();
+            bool wasStaggered=Brain.State==Mode.Stagger;
             Brain.Damage(amount,Math.Sign(dir.x));
+            if(!wasStaggered && Brain.State==Mode.Stagger){
+                pushDistance=form>=0 && form<PushDistance.Length && stage>=1 && stage<=PushDistance[form].Length
+                    ? PushDistance[form][stage-1] : .532f;
+            }
             if(Brain.Dead)hurt.enabled=false;
             for(int i=before+1;i<=Brain.DamageStage;i++)Broken?.Invoke(i);
+            return true;
         }
         Vector2 Target(){return player.hurtbox?(Vector2)player.hurtbox.bounds.center:(Vector2)player.transform.position+Vector2.up;}
         bool Visible(Vector2 p){
@@ -67,6 +81,7 @@ namespace WNB.NuCombat
                 if(!gameObject.activeSelf)return;
             }
         }
+        internal bool AccentPush;
         void Step(){
             bool alive=player&&player.isActiveAndEnabled&&!player.IsDead;
             Vector2 here=transform.position,target=alive?Target():here;
@@ -88,13 +103,18 @@ namespace WNB.NuCombat
                 Vector2 toward=lastKnown-here;
                 if(toward.magnitude>.1f)step=Vector2.ClampMagnitude(toward,pursuitSpeed/60);
             }
-            else if(Brain.State==Mode.Stagger)step=Vector2.right*(Brain.Move*.038f);
+            else if(Brain.State==Mode.Stagger)step=Vector2.right*(Brain.Move*pushDistance/14f);
             else if(Brain.State==Mode.Attack||Brain.State==Mode.Frenzy||Brain.State==Mode.Dying){
                 if(last==t.id&&previous==i-1&&i>0){
                     step=(t.offsets[i]-t.offsets[i-1])*scale;step.x*=Brain.Face;
                     if (Brain.Skill==8 && Brain.State==Mode.Attack)
                         step.y += (Leap(i)-Leap(i-1))*scale;
                 }
+            }
+            // Redistribute the same seven push steps before the existing terrain sweep.
+            if(AccentPush){
+                if(Brain.State!=Mode.Stagger || i>=ImpactFeel.Push.Length)AccentPush=false;
+                else step.x*=ImpactFeel.Push[i];
             }
             previous=i;last=t.id;
             if(step.sqrMagnitude>0){
@@ -115,9 +135,39 @@ namespace WNB.NuCombat
                 if(logHits)Debug.Log(Brain.Clip+" #"+i+" 命中="+landed,this);
             }
         }
+        GUIStyle hpStyle;
+        int lastHP=-1;
+        readonly GUIContent hpLabel=new GUIContent();
+        void OnGUI(){
 #if UNITY_EDITOR
-        void OnGUI(){WNB.NuIntegration.CombatOverlay.DrawEnemy(hurt);}
+            WNB.NuIntegration.CombatOverlay.DrawEnemy(hurt);
 #endif
+            if(Event.current.type!=EventType.Repaint || Brain==null || Brain.Dead || !hurt.enabled)return;
+            var cam=Camera.main;
+            if(!cam)return;
+            var b=hurt.bounds;
+            var point=cam.WorldToScreenPoint(new Vector3(b.center.x,b.max.y+.16f,b.center.z));
+            if(point.z<=0 || !cam.pixelRect.Contains(point))return;
+            int font=Mathf.Clamp(Mathf.RoundToInt(Screen.height/65f),13,21);
+            if(hpStyle==null)hpStyle=new GUIStyle(GUI.skin.label){
+                alignment=TextAnchor.MiddleCenter,fontStyle=FontStyle.Bold,padding=new RectOffset()};
+            hpStyle.fontSize=font;
+            if(lastHP!=Brain.HP){
+                lastHP=Brain.HP;
+                hpLabel.text=lastHP+" / "+Brain.MaxHP;
+            }
+            float width=Mathf.Max(92,hpStyle.CalcSize(hpLabel).x+18);
+            var rect=new Rect(Mathf.Round(point.x-width*.5f),Mathf.Round(Screen.height-point.y-font-8),width,font+8);
+            var saved=GUI.color;
+            GUI.color=new Color(.065f,.035f,.09f,.94f);
+            GUI.DrawTexture(rect,Texture2D.whiteTexture);
+            GUI.color=new Color(.69f,.115f,.19f);
+            GUI.DrawTexture(new Rect(rect.x+2,rect.y+2,(width-4)*lastHP/Brain.MaxHP,rect.height-4),Texture2D.whiteTexture);
+            GUI.color=Color.white;
+            hpStyle.normal.textColor=Color.white;
+            GUI.Label(rect,hpLabel,hpStyle);
+            GUI.color=saved;
+        }
         static float Leap(int frame){
             float t=Mathf.InverseLerp(29,67,frame);
             return .55f*4*t*(1-t);
@@ -135,17 +185,7 @@ namespace WNB.NuCombat
             float scale=transform.lossyScale.x;
             Vector2 relative=(bounds.center-transform.position)/scale;
             if(!NuContact.Overlaps(hit,Brain.Face,relative.x,relative.y,bounds.extents.x/scale,bounds.extents.y/scale))return false;
-            if(player.groundingHealth){
-                var receiver=player.groundingHealth as IDamageable;
-                if(receiver==null){if(!warned)Debug.LogWarning("自定义 groundingHealth 需实现 MoonTrial.IDamageable。",this);warned=true;return false;}
-                receiver.TakeDamage(hit.Damage,Vector2.right*(relative.x>=0?1:-1));
-            }
-            else if(player.useTestHealth){
-                player.testHP=Mathf.Max(0,player.testHP-hit.Damage);
-                if(player.testHP==0)player.Die();
-            } else return false;
-            if(hit.Heavy&&player.GroundingLocked)player.InterruptGrounding();
-            return true;
+            return player.ReceiveHit(hit.Damage,relative.x>=0?1:-1,hit.Heavy);
         }
     }
 }

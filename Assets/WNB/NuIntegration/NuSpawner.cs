@@ -11,7 +11,17 @@ namespace WNB.NuIntegration
         PlayerController2D owner;
         void OnEnable(){owner=GetComponent<PlayerController2D>();CombatOverlay.Reset(true);}
         void OnDisable(){CombatOverlay.Reset(false);}
-        void Update(){if(Input.GetKeyDown(KeyCode.F2))CombatOverlay.Toggle();}
+        DummyTarget2D previewDummy;
+        void Update(){
+            if(Input.GetKeyDown(KeyCode.F2))CombatOverlay.Toggle();
+            if(!Input.GetKeyDown(KeyCode.F6) || !owner)return;
+            if(previewDummy){Destroy(previewDummy.gameObject);return;}
+            var source=FindObjectOfType<DummyTarget2D>();
+            if(!source || !owner.IsGrounded)return;
+            var position=owner.transform.position+new Vector3(owner.Facing*1.65f,.75f,0);
+            previewDummy=Instantiate(source,position,Quaternion.identity);
+            previewDummy.name="试击靶";
+        }
         void OnGUI(){CombatOverlay.Draw(owner);}
 #endif
         // Idle silhouettes are 239/120 and 255/128 world units respectively.

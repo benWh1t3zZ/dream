@@ -7,4 +7,8 @@ namespace MoonTrial
     {
         void TakeDamage(int amount, Vector2 direction);
     }
+    public interface IConfirmedDamageable : IDamageable
+    {
+        bool TryTakeDamage(int amount, Vector2 direction);
+    }
 }

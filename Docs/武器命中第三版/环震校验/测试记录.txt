@@ -1,0 +1,8 @@
+Logs/AirFlow.log:Controller landing combo PASS 0 clip=A2
+Logs/AirFlow.log:Controller landing combo PASS 1 clip=BowA2
+Logs/AirFlow.log:Controller landing combo PASS 2 clip=HammerReverse
+Logs/AirFlow.log:AirFlow PASS
+Logs/NightV3Test.log:Slam timeline PASS: 41 frames x 2 directions
+Logs/NightV3Test.log:AirCombo + HammerAnchor + EnemyHP PASS
+Logs/NightV3Test.log:WeaponChecks PASS
+Logs/NightV3Test.log:PlayerHitSmoke PASS

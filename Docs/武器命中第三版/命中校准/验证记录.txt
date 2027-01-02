@@ -1,0 +1,15 @@
+PrismCut 1 contact gap=0 scale=1.2
+PrismCross 2 contact gap=0 scale=1.2
+PrismBreak 3 contact gap=0 scale=1.2
+BowPierce 1 contact gap=0 scale=1.2
+BowPierce 2 contact gap=0 scale=1.2
+BowPierce 3 contact gap=0 scale=1.2
+BowPierce 4 contact gap=0 scale=1.2
+BowThrough 5 contact gap=0 scale=1.2
+BowThrough 5 contact gap=0 scale=1.2
+HammerSweep 1 contact gap=0 scale=1.2
+HammerReverse 2 contact gap=5.960464E-08 scale=1.2
+HammerCrush 3 contact gap=0 scale=1.2
+AirCombo + HammerAnchor + EnemyHP PASS
+WeaponChecks PASS
+PlayerHitSmoke PASS
